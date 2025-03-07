@@ -11,7 +11,7 @@ const HomeServiceSection = () => {
   ];
   return (
     <div className="max-w-7xl mx-auto">
-        <h1 className="text-center text-5xl py-12">OUR SERVICES</h1>
+        <h1 className="text-center text-white text-5xl py-12">OUR SERVICES</h1>
         <div className=" grid grid-cols-3 gap-12">
         
         {services.map((item, index) => (
