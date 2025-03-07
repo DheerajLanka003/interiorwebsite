@@ -1,0 +1,47 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-server-version1
+  namespace: sample-node
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: react-app
+  template:
+    metadata:
+      labels:
+        app: react-app
+    spec:
+      containers: 
+      - name: react-app
+        image: frontend/react-server-v1:${version}
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80
+        volumeMounts:
+          - name: config-volume
+            mountPath: /usr/share/nginx/html/src/config
+
+      volumes:
+        - name: config-volume
+          configMap:
+            name: react-backend-apis
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend-server-v1
+  namespace: sample-node
+spec:
+  selector:
+    app: react-app
+  type: NodePort 
+  ports:
+    - name : react
+      protocol: TCP
+      port: 80
+      targetPort: 80
+      nodePort: 30111
