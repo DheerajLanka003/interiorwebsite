@@ -4,6 +4,7 @@ import NotFound from "./pages/NotFound";
 import Header from "./pages/Header";
 import HomePage from "./pages/HomePage";
 import Footer from "./pages/Footer";
+import AboutPage from "./pages/AboutPage";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Header/>
       <Routes>
         <Route path="/" element={<HomePage/>} />
+        <Route path="/about-us" element={<AboutPage/>} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer/>
