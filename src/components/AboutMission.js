@@ -71,7 +71,7 @@ const AboutMission = () => {
       </div>
 
       {/* Call-to-action Button */}
-      <Link to="/service">
+      <Link to="/portfolio">
         <button className="bg-white text-black font-semibold px-6 py-2 rounded hover:bg-gray-200 transition">
           View Services
         </button>

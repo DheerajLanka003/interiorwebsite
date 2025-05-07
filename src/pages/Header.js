@@ -8,7 +8,7 @@ const Header = () => {
 
   const leftLinks = [
     { label: "About", href: "/about-us" },
-    { label: "Portfolio", href: "/protfolio" },
+    { label: "Portfolio", href: "/portfolio" },
     { label: "Collab", href: "/collab" },
   ];
 
