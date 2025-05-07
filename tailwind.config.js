@@ -5,13 +5,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        customColor: '#1c1c1c', // Example of custom color
+        customColor: '#1c1c1c', 
       },
       spacing: {
-        72: '18rem', // Example of custom spacing
+        72: '18rem',
       },
       fontFamily: {
         sans: ['Roboto', 'Arial', 'sans-serif'],
+        josefin: ['"Josefin Sans"', 'sans-serif'],
+        tangerine: ['"Tangerine"', 'cursive'],
       },
     },
   },

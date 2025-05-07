@@ -47,9 +47,8 @@ const Header = () => {
                 >
                   {item}
                   <MdKeyboardArrowDown
-                    className={`ml-1 text-white transition-transform duration-300 ${
-                      openDropdown === item.toLowerCase() ? "rotate-180" : ""
-                    }`}
+                    className={`ml-1 text-white transition-transform duration-300 ${openDropdown === item.toLowerCase() ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
@@ -91,13 +90,22 @@ const Header = () => {
               >
                 Market
                 <MdKeyboardArrowDown
-                  className={`ml-1 text-white transition-transform duration-300 ${
-                    openDropdown === "market" ? "rotate-180" : ""
-                  }`}
+                  className={`ml-1 text-white transition-transform duration-300 ${openDropdown === "market" ? "rotate-180" : ""
+                    }`}
                 />
               </button>
+
               {openDropdown === "market" && (
                 <div className="absolute left-1/2 transform -translate-x-1/2 mt-2 w-48 bg-white rounded-md shadow-lg py-2 z-50 transition-all duration-300 ease-in-out">
+                  {/* Market Page Link */}
+                  <a
+                    href="/market"
+                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-600 hover:text-white transition-colors duration-300"
+                  >
+                    Market Home
+                  </a>
+
+                  {/* Dynamic Dropdown Items */}
                   {dropdownItems.market.map(({ label, href }) => (
                     <a
                       key={label}

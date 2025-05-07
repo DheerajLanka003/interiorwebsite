@@ -2,7 +2,7 @@ import React from "react";
 import HeroSection from "../components/HeroSection";
 import HomeServiceSection from "../components/HomeServiceSection";
 import BrandsLandingSection from "../components/BrandsLandingSection";
-import AtSetSpaceLandingSection from "../components/AtSetSpaceLandingSection";
+import ImageGrid from "../components/ImageGrid";
 
 const HomePage = () => {
   return (
@@ -10,7 +10,7 @@ const HomePage = () => {
       <HeroSection />
       <HomeServiceSection />
       <BrandsLandingSection />
-      <AtSetSpaceLandingSection />
+      <ImageGrid />
     </section>
   );
 };
