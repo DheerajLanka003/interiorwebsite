@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 
+
 body {
   background: linear-gradient(180deg, #020B23 35%, #000000 91%);
 }

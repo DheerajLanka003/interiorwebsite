@@ -1,7 +1,5 @@
 module.exports = {
-  content: [
-    './src/**/*.{js,jsx,ts,tsx}',
-  ],
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
   theme: {
     extend: {
       colors: {
@@ -14,6 +12,10 @@ module.exports = {
         sans: ['Roboto', 'Arial', 'sans-serif'],
         josefin: ['"Josefin Sans"', 'sans-serif'],
         tangerine: ['"Tangerine"', 'cursive'],
+        customColor: "#1c1c1c", 
+        sans: ["Roboto", "Arial", "sans-serif"],
+        megrim: ['"Megrim"', "cursive"],
+        macondo: ['"Macondo Swash Caps"', "cursive"],
       },
     },
   },
