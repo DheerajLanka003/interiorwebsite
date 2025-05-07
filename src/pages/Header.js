@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaInstagram, FaYoutube } from "react-icons/fa";
 import { MdMenu, MdClose } from "react-icons/md";
 
 const Header = () => {
@@ -20,11 +20,10 @@ const Header = () => {
 
   const navLinkClass = ({ isActive }) =>
     `relative text-sm font-semibold p-2 
-     ${
-       isActive
-         ? "text-[#020B23] after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-1 after:h-[3px] after:bg-[#020B23] after:rounded-full"
-         : "text-white hover:text-[#020B23]"
-     }
+     ${isActive
+      ? "text-[#020B23] after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-1 after:h-[3px] after:bg-[#020B23] after:rounded-full"
+      : "text-white hover:text-[#020B23]"
+    }
      transition`;
 
   return (
