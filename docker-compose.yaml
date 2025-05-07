@@ -1,0 +1,7 @@
+version: '3.4'
+services:
+  react-server:    
+    container_name: frontend-server-v1
+    image: frontend:latest
+    ports:
+    - 9000:80
