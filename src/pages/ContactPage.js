@@ -4,7 +4,7 @@ const ContactPage = () => {
   return (
     <div className="bg-[#020B23] text-white min-h-screen px-4 py-28">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-[44px] font-bold font-Josefin Sans text-center mb-8 mt-10">GET IN TOUCH</h2>
+        <h2 className="text-[44px] font-bold font-Josefin Sans text-center mb-6 mt-1">GET IN TOUCH</h2>
         <p className="text-start mb-12 max-w-2xl font-Josefin Sans font-sm mt-8 mx-auto">
           I'm a paragraph. Click here to add your own text and edit me. It's easy.
           Just click "Edit Text" or double click me to add your own content and
