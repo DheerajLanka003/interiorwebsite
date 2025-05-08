@@ -11,9 +11,9 @@ const GalleryGrid = () => {
   ];
 
   return (
-    <div className= "py-16">
+    <div className= "pt-16 ">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="hidden md:grid grid-cols-6 grid-rows-4 gap-4">
+        <div className="hidden md:grid grid-cols-6  gap-4 ">
           {/* Desktop layout (shown on md and up) */}
 
           <div className="col-span-1 row-span-2 overflow-hidden rounded">
@@ -21,7 +21,7 @@ const GalleryGrid = () => {
           </div>
 
           <div className="col-span-3 row-span-4 overflow-hidden rounded">
-            <img src={images[1]} alt="" className="w-full h-[620px] object-cover transition-transform duration-300 hover:scale-105" />
+            <img src={images[1]} alt="" className="w-full h-[420px] object-cover transition-transform duration-300 hover:scale-105" />
           </div>
 
           <div className="col-span-2 row-span-2 overflow-hidden rounded">

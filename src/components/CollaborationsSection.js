@@ -3,12 +3,12 @@ import Collabdata from "../data/Collabdata.json";
 
 const CollaborationsSection = () => {
     return (
-        <div className="min-h-screen py-4 text-white px-4 flex flex-col items-center">
+        <div className="pt-12 text-white px-4 flex flex-col items-center">
             <h2 className="text-2xl md:text-3xl font-semibold text-center mb-2 md:mb-12 font-josefin">
                COLLABORATIONS
             </h2>
 
-            <div className="p-2 grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full">
+            <div className=" grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full">
                 {Collabdata.imagegallery[0].collaboration.map((item, index) => (
                     <div
                         key={index}
