@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { FaInstagram, FaYoutube } from "react-icons/fa";
 import { MdMenu, MdClose } from "react-icons/md";
 
@@ -20,10 +20,11 @@ const Header = () => {
 
   const navLinkClass = ({ isActive }) =>
     `relative text-sm font-semibold p-2 
-     ${isActive
-      ? "text-[#020B23] after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-1 after:h-[3px] after:bg-[#020B23] after:rounded-full"
-      : "text-white hover:text-[#020B23]"
-    }
+     ${
+       isActive
+         ? "text-[#020B23] after:content-[''] after:absolute after:left-0 after:right-0 after:-bottom-1 after:h-[3px] after:bg-[#020B23] after:rounded-full"
+         : "text-white hover:text-[#020B23]"
+     }
      transition`;
 
   return (
@@ -53,7 +54,9 @@ const Header = () => {
 
           {/* Logo */}
           <div className="flex justify-center flex-1 lg:static absolute left-1/2 transform -translate-x-1/2 lg:translate-x-0 lg:left-0">
-            <img src="/logo.png" alt="Logo" className="w-20 h-16" />
+            <Link to="/">
+              <img src="/logo.png" alt="Logo" className="w-20 h-16" />
+            </Link>
           </div>
 
           {/* Right nav (desktop) */}
