@@ -41,7 +41,7 @@ const InteriorDesign = () => {
                     </div>
 
                     {/* Paragraph */}
-                    <div className="max-w-[300px] w-full text-sm leading-relaxed mx-auto md:mx-0">
+                    <div className="max-w-[300px] w-full text-lg leading-relaxed mx-auto md:mx-0">
                         I’m a paragraph. Click here to add your own text and edit me. It’s easy.
                         Just click “Edit Text” or double click me to add your own content and
                         make changes to the font. Feel free to drag and drop me anywhere you like
@@ -52,7 +52,7 @@ const InteriorDesign = () => {
 
                 {/* Bottom layout: [Text][Image 3][Image 4] */}
                 <div className="flex flex-col md:flex-row justify-center items-start gap-10 px-2">
-                    <div className="max-w-[300px] w-full text-sm leading-relaxed mx-auto md:mx-0">
+                    <div className="max-w-[300px] w-full text-lg leading-relaxed mx-auto md:mx-0">
                         I’m a paragraph. Click here to add your own text and edit me. It’s easy.
                         Just click “Edit Text” or double click me to add your own content and
                         make changes to the font. Feel free to drag and drop me anywhere you like
