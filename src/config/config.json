@@ -1,0 +1,232 @@
+{
+  "homePage": {
+    "heroSection": {
+      "backgroundImageUrl": "/images/homeImages/home-hero.jpg",
+      "headlinePrimary": "Style, Function, and Flow — All in One Space",
+      "headlineSecondary": "Home Today",
+      "descriptionPrimary": " From modular kitchens to stone-clad walls, we design spaces that reflect how you live and work.",
+      "descriptionSecondary": "Browse our listings and find the perfect property for you."
+    },
+    "ourServices": [
+      {
+        "title": "Hall Decoration",
+        "description": " Your hall isn’t just a walkway it’s your home’s first impression. We design it to stand out with thoughtful layouts, eye-catching accents, and lighting that sets the mood. From artistic panels and seating nooks to mirror work and unique textures, every detail is chosen to elevate everyday life. Whether bold or understated, your hall becomes a curated space that feels warm, intentional, and exclusively yours.",
+        "image": "/images/homeImages/our-service-1.jpg"
+      },
+      {
+        "title": "Portrait",
+        "description": "Forget generic wall art; your story deserves the spotlight. We create custom portraits that bring emotion, personality, and depth to your space. Whether it’s a stylized sketch, modern digital art, or a painted statement piece, our portraits do more than decorate they speak. Ideal for hallways, living rooms, or workspaces, each piece is designed to feel personal, meaningful, and timeless. Because walls with soul? They start with the faces of your love.",
+        "image": "/images/homeImages/our-service-2.jpg"
+      },
+      {
+        "title": "Balcony Décor",
+        "description": "A balcony should feel like a breath of fresh air, not just look like one. We transform dull outdoor corners into personal sanctuaries with smart seating, planters, textiles, and even cozy cradles or swings. Whether you're sipping coffee, journaling, or just soaking up the view, your balcony becomes an extension of your lifestyle. Designed for comfort, mood, and personality, it’s your little getaway, just steps from your living room.",
+        "image": "/images/homeImages/our-service-3.jpg"
+      },
+      {
+        "title": "Lighting",
+        "description": " Lighting does more than brighten it sets the entire vibe. From soft glows to dramatic highlights, we design lighting that transforms how your space feels after dark. Be it warm balcony lamps, recessed hall lights, or ambient corners inside your home, we match mood with function. Want cozy? Clean? Cinematic? We’ve got you. Our lighting solutions turn ordinary rooms into experiences because how it feels matters as much as how it looks. ",
+        "image": "/images/homeImages/our-service-4.jpg"
+      },
+      {
+        "title": "Painting",
+        "description": " We don’t just place plants, we curate living designs. From lush corners to vertical gardens, we add greenery that transforms how your space feels and breathes. Think calming, air-purifying, energy-lifting without losing style. Whether indoors or balcony-based, our plant styling brings balance, texture, and life to your interiors. Every leaf is chosen for beauty and vibe. Because when nature is placed right, it changes everything.",
+        "image": "/images/homeImages/our-service-5.jpg"
+      }
+    ],
+    "brandData": {
+      "sectionTitle": "Brands & Designers",
+      "brands": [
+        {
+          "image": "/brand1.jpg",
+          "alt": "Brand 1"
+        },
+        {
+          "image": "/brand2.jpg",
+          "alt": "Brand 2"
+        },
+        {
+          "image": "/brand3.jpg",
+          "alt": "Brand 3"
+        },
+        {
+          "image": "/brand4.jpg",
+          "alt": "Brand 4"
+        }
+      ]
+    },
+    "galleryData": {
+      "title": "#ATSETSPACE",
+      "images": [
+        {
+          "src": "/images/homeImages/space6.png",
+          "alt": "Left Top Image"
+        },
+        {
+          "src": "/images/homeImages/space4.png",
+          "alt": "Large Center Image"
+        },
+        {
+          "src": "/images/homeImages/space3.png",
+          "alt": "Right Top Image"
+        },
+        {
+          "src": "/images/homeImages/space5.png",
+          "alt": "Left Bottom Image"
+        },
+        {
+          "src": "/images/homeImages/space2.png",
+          "alt": "Right Mid Image"
+        },
+        {
+          "src": "/images/homeImages/space1.png",
+          "alt": "Right Bottom Image"
+        }
+      ]
+    }
+  },
+  "portfolioPage": {
+    "interiorDesignSection": {
+      "title": "INTERIOR DESIGN",
+      "paragraphs": [
+        "I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+        "I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+      ],
+      "images": [
+        {
+          "src": "/images/portfolioImages/interior-design-1.jpg",
+          "alt": "Interior 1"
+        },
+        {
+          "src": "/images/portfolioImages/interior-design-2.jpg",
+          "alt": "Interior 2"
+        },
+        {
+          "src": "/images/portfolioImages/interior-design-3.jpg",
+          "alt": "Interior 3"
+        },
+        {
+          "src": "/images/portfolioImages/interior-design-4.jpg",
+          "alt": "Interior 4"
+        }
+      ]
+    },
+    "portfolioGallery": {
+      "title": "GALLERY",
+      "designers": [
+        {
+          "alt": "Modern Living Room",
+          "image": "/images/portfolioImages/portfolio-gallery-1.png"
+        },
+        {
+          "alt": "Elegant Bedroom",
+          "image": "/images/portfolioImages/portfolio-gallery-2.png"
+        },
+        {
+          "alt": "Contemporary Kitchen",
+          "image": "/images/portfolioImages/portfolio-gallery-3.png"
+        },
+        {
+          "alt": "Luxury Bathroom",
+          "image": "/images/portfolioImages/portfolio-gallery-4.png"
+        },
+        {
+          "alt": "Stylish Office",
+          "image": "/images/portfolioImages/portfolio-gallery-5.png"
+        },
+        {
+          "alt": "Minimalist Design",
+          "image": "/images/portfolioImages/portfolio-gallery-6.png"
+        }
+      ]
+    }
+  },
+  "collabPage": {
+    "heroBanner": [
+      {
+        "images": [
+          {
+            "src": "/gallery1.jpg",
+            "alt": "Image 1"
+          },
+          {
+            "src": "/gallery2.jpg",
+            "alt": "Image 2",
+            "background": "#531818",
+            "title": "Recent Work, A gentleman's retreat"
+          },
+          {
+            "src": "/gallery3.jpg",
+            "alt": "Image 3",
+            "background": "#030303",
+            "title": "Recent Work, A gentleman's retreat"
+          },
+          {
+            "src": "/gallery4.jpg",
+            "alt": "Image 4"
+          }
+        ]
+      }
+    ],
+    "artsSection": {
+      "contentBlocks": [
+        {
+          "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+          "image": "/arts1.jpg",
+          "reverse": false
+        },
+        {
+          "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+          "image": "/arts2.jpg",
+          "reverse": true
+        }
+      ],
+      "gallery": {
+        "images": [
+          "/artsright1.jpg",
+          "/artsright2.jpg",
+          "/artsright3.jpg",
+          "/artsright4.jpg",
+          "/artsleft1.jpg",
+          "/artsleft2.jpg",
+          "/artsleft3.jpg",
+          "/artsleft4.jpg"
+        ]
+      }
+    },
+    "collaboration": [
+      {
+        "image": "/colab1.jpg",
+        "text": null
+      },
+      {
+        "image": null,
+        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+      },
+      {
+        "image": "/colab2.jpg",
+        "text": null
+      },
+      {
+        "image": null,
+        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+      },
+      {
+        "image": null,
+        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+      },
+      {
+        "image": "/colab3.jpg",
+        "text": null
+      },
+      {
+        "image": null,
+        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+      },
+      {
+        "image": "/colab4.jpg",
+        "text": null
+      }
+    ]
+  }
+}
