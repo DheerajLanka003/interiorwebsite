@@ -6,33 +6,14 @@ import DecorProductsSection from '../components/DecorProductsSection';
 import WhyWeSection from '../components/WhyWeSection';
 
 const DecorPage = () => {
-  const decorData = config.pages.decorPage;
+  const { hero, promotions, decorSection, whyWeSection } = config?.decorPage || {};
 
   return (
     <>
-      {decorData?.hero && (
-        <DecorSection
-          title={decorData.hero.title}
-          description={decorData.hero.description}
-          image={decorData.hero.image}
-        />
-      )}
-
-      {decorData?.promotions && (
-        <PromotionsSection
-          heading={decorData.promotions.heading}
-          items={decorData.promotions.items}
-        />
-      )}
-
-      {decorData?.decorSection && <DecorProductsSection />}
-
-      {decorData?.whyWeSection && (
-        <WhyWeSection
-          title={decorData.whyWeSection.title}
-          description={decorData.whyWeSection.description}
-        />
-      )}
+      <DecorSection hero={hero} />
+      <PromotionsSection promotions={promotions} />
+      <DecorProductsSection decorSection={decorSection} />
+      <WhyWeSection whyWeSection={whyWeSection} />
     </>
   );
 };

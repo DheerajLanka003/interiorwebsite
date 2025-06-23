@@ -1,6 +1,7 @@
 import React from 'react';
 
-const PromotionsSection = ({ heading, items }) => {
+const PromotionsSection = ({ promotions }) => {
+  const { heading, items } = promotions || {};
   return (
     <section className="bg-[#010822] text-white py-10">
       <div className="max-w-7xl mx-auto px-4">

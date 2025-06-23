@@ -1,8 +1,7 @@
 import React from "react";
-import config from "../config/config.json";
 
-const PlantingHeroSection = () => {
-  const { title, description, image } = config.pages.plantingPage.hero;
+const PlantingHeroSection = ({ planthero }) => {
+  const { image, title, description } = planthero || {};
 
   return (
     <div
