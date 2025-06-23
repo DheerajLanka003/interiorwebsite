@@ -359,409 +359,270 @@
   },
   "marketPage": {
     "featuresSection": {
-      "introText": "Discover design stories for different areas of the house. Browse by room or category to see the best styling ideas and furniture combinations.",
+      "introText": "Discover design stories for different areas of the house...",
       "features": [
         {
-          "title": "Materials",
-          "description": "Explore textures and finishes that suit your interiors — wood, marble, metal, and more.",
-          "image": "url-to-materials-image"
+          "title": "Mechanisms",
+          "description": "Explore textures and finishes that suit your interiors...",
+          "image": "/mechanismsimg.svg",
+          "link": "/mechanism"
         },
         {
           "title": "Decor",
-          "description": "Add personality with curated decorative pieces like vases, candles, and sculptures.",
-          "image": "url-to-decor-image"
+          "description": "Add personality with curated decorative pieces...",
+          "image": "/decorimg.svg",
+          "link": "/decor"
         },
         {
-          "title": "Plants",
-          "description": "Bring the outdoors in with indoor plant ideas for style and freshness.",
-          "image": "url-to-plants-image"
-        }
-      ]
-    },
-    "curatedSpotlight": {
-      "title": "MODERN DESIGN MEETS COZY COMFORT",
-      "description": "Browse this month's pick",
-      "image": "url-to-spotlight-image"
-    },
-    "designProcessSection": {
-      "title": "Explore the process",
-      "description": "Our experts assist in creating a seamless design journey for your home — from conceptualization to execution, combining functionality with style.",
-      "image": "url-to-process-image",
-      "steps": [
-        {
-          "heading": "Step Templates",
-          "images": [
-            { "image": "url-to-template-image-1" },
-            { "image": "url-to-template-image-2" },
-            { "image": "url-to-template-image-3" }
-          ]
-        }
-      ]
-    },
-    "flooringOptions": {
-      "title": "Style Your Foundation",
-      "options": [
-        {
-          "title": "Hardwood",
-          "description": "Classic and durable, available in various shades and grains.",
-          "image": "url-to-hardwood-image"
-        },
-        {
-          "title": "Tile",
-          "description": "Moisture-resistant and versatile for all types of rooms.",
-          "image": "url-to-tile-image"
-        },
-        {
-          "title": "Vinyl",
-          "description": "Budget-friendly, water-resistant, and easy to maintain.",
-          "image": "url-to-vinyl-image"
-        },
-        {
-          "title": "Carpets",
-          "description": "Warm, soft, and perfect for bedrooms or lounges.",
-          "image": "url-to-carpets-image"
-        },
-        {
-          "title": "Cork",
-          "description": "Eco-friendly and provides excellent insulation and comfort.",
-          "image": "url-to-cork-image"
-        },
-        {
-          "title": "Concrete Finish",
-          "description": "Contemporary and raw look that suits industrial styles.",
-          "image": "url-to-concrete-image"
-        }
-      ]
-    },
-    "whyChooseUs": {
-      "title": "Why Choose Us?",
-      "points": [
-        {
-          "title": "AI",
-          "description": "Leverage artificial intelligence to preview designs before execution."
-        },
-        {
-          "title": "VR",
-          "description": "Visualize room setups in 3D with our virtual reality experience."
-        },
-        {
-          "title": "Expert Support",
-          "description": "Our team of designers and consultants guide you through every step."
-        }
-      ]
-    },
-    "inspirationGallery": {
-      "title": "What's your vision?",
-      "description": "Pick from our sample room designs to draw inspiration. Whether you love cozy, minimal, or maximalist styles, we've got it covered.",
-      "images": [
-        { "image": "url-to-inspiration-image-1" },
-        { "image": "url-to-inspiration-image-2" }
-      ]
-    },
-    "newsletter": {
-      "title": "Need a design for your room?",
-      "description": "Let us know your space and preferences. We'll send tailored ideas to your inbox.",
-      "inputPlaceholder": "Email*",
-      "buttonText": "Subscribe"
-    },
-    "footer": {
-      "address": "121 Interior Street, New York, NY 10013",
-      "email": "contact@interior.com",
-      "phone": "+123 456 7890",
-      "columns": [
-        {
-          "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
-        },
-        {
-          "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
-        },
-        {
-          "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "title": "Planting",
+          "description": "Bring the outdoors in with indoor plant ideas...",
+          "image": "/plantingimg.svg",
+          "link": "/planting"
         }
       ]
     }
   },
-  "mechanisms": {
-    "header": {
-      "title": "MECHANISMS"
-    },
-    "heroSection": {
-      "headline": "Building Better",
-      "description": "From concept to completion, we ensure spaces reflect style and functionality through curated processes and expert insight.",
-      "image": "url-to-hero-image"
-    },
-    "designProcess": {
-      "title": "Our Design Process",
-      "description": "We blend innovative ideas with practical execution. Our team uses 3D visualization and high-touch consultation to develop custom interiors that work for every lifestyle. From sketches to final installation, we craft spaces that stand the test of time.",
-      "supportingImages": [
-        { "image": "url-to-process-image-1" },
-        { "image": "url-to-process-image-2" }
-      ]
-    },
-    "toolsAndTech": {
-      "title": "Tools & Technologies We Use",
-      "images": [
-        { "image": "url-to-tool-image-1" },
-        { "image": "url-to-tool-image-2" }
-      ]
-    },
-    "trademarksSection": {
-      "title": "Trademarks",
-      "items": [
-        {
-          "title": "Material Integrity",
-          "description": "Only sustainable and quality-assured materials make it to your home.",
-          "image": "url-to-trademark-image-1"
-        },
-        {
-          "title": "Signature Details",
-          "description": "We believe in statement finishes — artisanal, elegant, and lasting.",
-          "image": "url-to-trademark-image-2"
-        },
-        {
-          "title": "Balanced Composition",
-          "description": "Every room is an experience — layered, thoughtful, and holistic.",
-          "image": "url-to-trademark-image-3"
-        }
-      ]
-    },
-    "newsletter": {
-      "title": "Sign up for the Newsletter",
-      "placeholder": "Email*",
-      "buttonText": "Subscribe"
-    },
-    "footer": {
-      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
-      "email": "contact@interior.com",
-      "phone": "+123 456 7890",
-      "columns": [
-        {
-          "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
-        },
-        {
-          "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
-        },
-        {
-          "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
-        }
-      ]
-    }
-  },
-  "decorsPage": {
-    "header": {
+  "decorPage": {
+    "hero": {
       "title": "Home-Decos",
-      "subtitle": "Timeless accents and elegance for the home",
-      "image": "url-to-hero-image"
+      "description": "New Collection of decos for the home is available for purchase.",
+      "image": "/decorhero.svg"
     },
-    "newAndPromotions": {
-      "title": "New & Promotions",
+    "promotions": {
+      "heading": "New & Promotions",
       "items": [
         {
-          "name": "Plant Enhancer",
-          "price": "$49",
-          "image": "url-to-product-image-1"
+          "title": "Plant for home",
+          "image": "/Promotion1.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Pendant Vibe",
-          "price": "$89",
-          "image": "url-to-product-image-2"
+          "title": "Plant for home",
+          "image": "/Promotion2.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Metal Clock",
-          "price": "$59",
-          "image": "url-to-product-image-3"
+          "title": "Plant for home",
+          "image": "/Promotion3.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Powder Shelf",
-          "price": "$129",
-          "image": "url-to-product-image-4"
+          "title": "Plant for home",
+          "image": "/Promotion4.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Plant Ball Accent",
-          "price": "$39",
-          "image": "url-to-product-image-5"
+          "title": "Plant for home",
+          "image": "/Promotion5.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         }
       ]
     },
-    "ourProducts": {
+    "decorSection": {
       "title": "Our Products",
-      "items": [
-        { "image": "url-to-product-image-6" },
-        { "image": "url-to-product-image-7" },
-        { "image": "url-to-product-image-8" },
-        { "image": "url-to-product-image-9" },
-        { "image": "url-to-product-image-10" },
-        { "image": "url-to-product-image-11" }
-      ]
-    },
-    "whyNotSection": {
-      "title": "Why Not?",
-      "description": "Enhance your home decor with modern minimalism. We blend soft tones with natural materials, bringing serenity and timeless character to any space. Whether you're redecorating a nook or styling an entire home, we've got you covered."
-    },
-    "newsletter": {
-      "title": "Sign up for the Newsletter",
-      "placeholder": "Email*",
-      "buttonText": "Subscribe"
-    },
-    "footer": {
-      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
-      "email": "contact@interior.com",
-      "phone": "+123 456 7890",
-      "columns": [
+      "products": [
         {
-          "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+          "image": "/ourproduct1.svg",
+          "alt": "Decor 1"
         },
         {
-          "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+          "image": "/ourproduct2.svg",
+          "alt": "Decor 2"
         },
         {
-          "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "image": "/ourproduct3.svg",
+          "alt": "Decor 3"
+        },
+        {
+          "image": "/ourproduct4.svg",
+          "alt": "Decor 4"
+        },
+        {
+          "image": "/ourproduct5.svg",
+          "alt": "Decor 5"
+        },
+        {
+          "image": "/ourproduct6.svg",
+          "alt": "Decor 6"
         }
       ]
+    },
+    "whyWeSection": {
+      "title": "Why We?",
+      "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
     }
   },
   "plantingPage": {
-    "header": {
+    "hero": {
       "title": "Planting",
-      "subtitle": "Eco-Greens that empower the decor for any room",
-      "image": "url-to-header-image"
+      "description": "New Collection of decos for the home is available for purchase",
+      "image": "/planthero.svg"
     },
-    "newAndPromotions": {
-      "title": "New & Promotions",
+    "promotions": {
+      "heading": "New & Promotions",
       "items": [
         {
-          "name": "Potted Fern",
-          "price": "$49",
-          "image": "url-to-image-1"
+          "title": "Plant for home",
+          "image": "/plant1.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Decorative Snake Plant",
-          "price": "$62",
-          "image": "url-to-image-2"
+          "title": "Plant for home",
+          "image": "/plant2.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Modern Pot Set",
-          "price": "$89",
-          "image": "url-to-image-3"
+          "title": "Plant for home",
+          "image": "/plant3.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Plant Set Minimalist",
-          "price": "$105",
-          "image": "url-to-image-4"
+          "title": "Plant for home",
+          "image": "/plant4.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         },
         {
-          "name": "Petite Planter",
-          "price": "$36",
-          "image": "url-to-image-5"
+          "title": "Plant for home",
+          "image": "/plant5.svg",
+          "oldPrice": "$99",
+          "newPrice": "$49"
         }
       ]
     },
-    "ourProducts": {
-      "title": "Our Products",
-      "items": [
-        { "image": "url-to-image-6" },
-        { "image": "url-to-image-7" },
-        { "image": "url-to-image-8" },
-        { "image": "url-to-image-9" },
-        { "image": "url-to-image-10" },
-        { "image": "url-to-image-11" }
+    "plantingProductSection": {
+      "heading": "Our Products",
+      "products": [
+        {
+          "image": "/plantproduct1.svg",
+          "alt": "plant 1"
+        },
+        {
+          "image": "/plantproduct2.svg",
+          "alt": "plant 2"
+        },
+        {
+          "image": "/plantproduct3.svg",
+          "alt": "plant 3"
+        },
+        {
+          "image": "/plantproduct4.svg",
+          "alt": "plant 4"
+        },
+        {
+          "image": "/plantproduct5.svg",
+          "alt": "plant 5"
+        },
+        {
+          "image": "/plantproduct6.svg",
+          "alt": "plant 6"
+        }
+      ],
+      "plantwhyWeSection": {
+        "title": "Why We?",
+        "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
+      }
+    }
+  },
+  "mechanismsPage": {
+    "sectionTitle": "MECHANISMS",
+    "content": {
+      "heading": "Building Better",
+      "paragraph": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+      "image": "/mechanismhero.svg"
+    },
+    "designProcessSection": {
+      "title": "Our Design Process",
+      "paragraphs": [
+        "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I'm a great place for you to tell a story and let your users know a little more about you.",
+        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+      ],
+      "images": [
+        "/designprocess1.svg",
+        "/designprocess2.svg",
+        "/designprocess3.svg"
       ]
     },
-    "whyUs": {
-      "title": "Why Us?",
-      "description": "We provide plants that thrive in your surroundings and add to the harmony and beauty of your decor. Our handpicked selection is curated with style, health, and sustainability in mind — helping you bring your indoor spaces to life naturally."
-    },
-    "newsletter": {
-      "title": "Sign up for the Newsletter",
-      "placeholder": "Email*",
-      "buttonText": "Subscribe"
-    },
-    "footer": {
-      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
-      "email": "contact@interior.com",
-      "phone": "+123 456 7890",
-      "columns": [
+    "toolsSection": {
+      "title": "Tools & Technologies We Use",
+      "tools": [
         {
-          "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+          "image": "/tool1.svg",
+          "label": "CAD Software\n(AutoCAD, SketchUp)"
         },
         {
-          "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+          "image": "/tool2.svg",
+          "label": "3D Visualization Tools"
         },
         {
-          "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "image": "/tool3.svg",
+          "label": "AR/VR for Client Previews"
+        },
+        {
+          "image": "/tool4.svg",
+          "label": "Moodboard & Style Guide Apps"
+        }
+      ]
+    },
+    "testimonialsSection": {
+      "title": "Testimonials",
+      "backgroundImage": "/mechtest.svg",
+      "testimonials": [
+        {
+          "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+          "name": "Tina & James Heart"
+        },
+        {
+          "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+          "name": "Tina & James Heart"
+        },
+        {
+          "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+          "name": "Tina & James Heart"
         }
       ]
     }
   },
-  "blogsPage": {
-    "header": {
-      "title": "A Limited Edition Collection",
-      "subtitle": "Top Interior Designers' Picks",
-      "image": "url-to-header-image"
+  "blogPage": {
+    "hero": {
+      "image": "/blogshero.svg",
+      "title": "Welcome to Our Blog",
+      "subtitle": "Insights, ideas, and inspirations\nfrom our creative journey."
     },
     "latestStories": {
-      "title": "LATEST STORIES",
+      "heading": "LATEST STORIES",
       "stories": [
         {
-          "name": "Anna",
-          "description": "Design fuels her passion. Anna talks about sustainable interiors and nature-inspired aesthetics.",
-          "image": "url-to-anna-image",
-          "button": "Read Story"
+          "id": 1,
+          "image": "/blogstories1.svg",
+          "name": "Anniee",
+          "description": "I'm a paragraph. Click here to add your own text and edit me..."
         },
         {
-          "name": "Simon",
-          "description": "Simon is a lighting expert who shares the balance of form and function in every project.",
-          "image": "url-to-simon-image",
-          "button": "Read Story"
+          "id": 2,
+          "image": "/blogstories2.svg",
+          "name": "Anniee",
+          "description": "I'm a paragraph. Click here to add your own text and edit me..."
         },
         {
-          "name": "Aaron",
-          "description": "Aaron blends vintage charm with modern minimalism. He believes every piece has a history.",
-          "image": "url-to-aaron-image",
-          "button": "Read Story"
+          "id": 3,
+          "image": "/blogstories3.svg",
+          "name": "Anniee",
+          "description": "I'm a paragraph. Click here to add your own text and edit me..."
         },
         {
-          "name": "Isabel",
-          "description": "Isabel talks about minimalist furniture design and how simplicity can elevate any space.",
-          "image": "url-to-isabel-image",
-          "button": "Read Story"
-        }
-      ],
-      "viewAllButton": "View All"
-    },
-    "newsletter": {
-      "title": "Sign up for the Newsletter",
-      "placeholder": "Email*",
-      "buttonText": "Subscribe"
-    },
-    "footer": {
-      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
-      "email": "contact@interior.com",
-      "phone": "+123 456 7890",
-      "columns": [
-        {
-          "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
-        },
-        {
-          "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
-        },
-        {
-          "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "id": 4,
+          "image": "/blogstories4.svg",
+          "name": "Anniee",
+          "description": "I'm a paragraph. Click here to add your own text and edit me..."
         }
       ]
     }
