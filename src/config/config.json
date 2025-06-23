@@ -1,7 +1,7 @@
 {
   "homePage": {
     "heroSection": {
-      "backgroundImageUrl": "/images/homeImages/home-hero.jpg",
+      "backgroundImageUrl": "/images/homeImages/home-hero.svg",
       "headlinePrimary": "Style, Function, and Flow — All in One Space",
       "headlineSecondary": "Home Today",
       "descriptionPrimary": " From modular kitchens to stone-clad walls, we design spaces that reflect how you live and work.",
@@ -11,46 +11,46 @@
       {
         "title": "Hall Decoration",
         "description": " Your hall isn’t just a walkway it’s your home’s first impression. We design it to stand out with thoughtful layouts, eye-catching accents, and lighting that sets the mood. From artistic panels and seating nooks to mirror work and unique textures, every detail is chosen to elevate everyday life. Whether bold or understated, your hall becomes a curated space that feels warm, intentional, and exclusively yours.",
-        "image": "/images/homeImages/our-service-1.jpg"
+        "image": "/images/homeImages/our-service-1.svg"
       },
       {
         "title": "Portrait",
         "description": "Forget generic wall art; your story deserves the spotlight. We create custom portraits that bring emotion, personality, and depth to your space. Whether it’s a stylized sketch, modern digital art, or a painted statement piece, our portraits do more than decorate they speak. Ideal for hallways, living rooms, or workspaces, each piece is designed to feel personal, meaningful, and timeless. Because walls with soul? They start with the faces of your love.",
-        "image": "/images/homeImages/our-service-2.jpg"
+        "image": "/images/homeImages/our-service-2.svg"
       },
       {
         "title": "Balcony Décor",
         "description": "A balcony should feel like a breath of fresh air, not just look like one. We transform dull outdoor corners into personal sanctuaries with smart seating, planters, textiles, and even cozy cradles or swings. Whether you're sipping coffee, journaling, or just soaking up the view, your balcony becomes an extension of your lifestyle. Designed for comfort, mood, and personality, it’s your little getaway, just steps from your living room.",
-        "image": "/images/homeImages/our-service-3.jpg"
+        "image": "/images/homeImages/our-service-3.svg"
       },
       {
         "title": "Lighting",
         "description": " Lighting does more than brighten it sets the entire vibe. From soft glows to dramatic highlights, we design lighting that transforms how your space feels after dark. Be it warm balcony lamps, recessed hall lights, or ambient corners inside your home, we match mood with function. Want cozy? Clean? Cinematic? We’ve got you. Our lighting solutions turn ordinary rooms into experiences because how it feels matters as much as how it looks. ",
-        "image": "/images/homeImages/our-service-4.jpg"
+        "image": "/images/homeImages/our-service-4.svg"
       },
       {
         "title": "Painting",
         "description": " We don’t just place plants, we curate living designs. From lush corners to vertical gardens, we add greenery that transforms how your space feels and breathes. Think calming, air-purifying, energy-lifting without losing style. Whether indoors or balcony-based, our plant styling brings balance, texture, and life to your interiors. Every leaf is chosen for beauty and vibe. Because when nature is placed right, it changes everything.",
-        "image": "/images/homeImages/our-service-5.jpg"
+        "image": "/images/homeImages/our-service-5.svg"
       }
     ],
     "brandData": {
       "sectionTitle": "Brands & Designers",
       "brands": [
         {
-          "image": "/brand1.jpg",
+          "image": "/images/homeImages/brand-logo-1.svg",
           "alt": "Brand 1"
         },
         {
-          "image": "/brand2.jpg",
+          "image": "/images/homeImages/brand-logo-2.svg",
           "alt": "Brand 2"
         },
         {
-          "image": "/brand3.jpg",
+          "image": "/images/homeImages/brand-logo-3.svg",
           "alt": "Brand 3"
         },
         {
-          "image": "/brand4.jpg",
+          "image": "/images/homeImages/brand-logo-4.svg",
           "alt": "Brand 4"
         }
       ]
@@ -59,30 +59,158 @@
       "title": "#ATSETSPACE",
       "images": [
         {
-          "src": "/images/homeImages/space6.png",
+          "src": "/images/homeImages/atsetspace-1.svg",
           "alt": "Left Top Image"
         },
         {
-          "src": "/images/homeImages/space4.png",
+          "src": "/images/homeImages/atsetspace-3.svg",
           "alt": "Large Center Image"
         },
         {
-          "src": "/images/homeImages/space3.png",
+          "src": "/images/homeImages/atsetspace-4.svg",
           "alt": "Right Top Image"
         },
         {
-          "src": "/images/homeImages/space5.png",
+          "src": "/images/homeImages/atsetspace-2.svg",
           "alt": "Left Bottom Image"
         },
         {
-          "src": "/images/homeImages/space2.png",
+          "src": "/images/homeImages/atsetspace-5.svg",
           "alt": "Right Mid Image"
         },
         {
-          "src": "/images/homeImages/space1.png",
+          "src": "/images/homeImages/atsetspace-6.svg",
           "alt": "Right Bottom Image"
         }
       ]
+    }
+  },
+  "artsetpsace": {
+    "inspirationsSection": {
+      "title": "#WATESTSPACE",
+      "images": [
+        { "image": "url-to-inspiration-image-1" },
+        { "image": "url-to-inspiration-image-2" },
+        { "image": "url-to-inspiration-image-3" },
+        { "image": "url-to-inspiration-image-4" },
+        { "image": "url-to-inspiration-image-5" },
+        { "image": "url-to-inspiration-image-6" }
+      ]
+    },
+    "newsletterSection": {
+      "title": "Sign Up for Our Newsletter",
+      "inputPlaceholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footerSection": {
+      "address": "5678, Home Avenue Street, San Francisco, CA 10104",
+      "email": "hello@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "aboutPage": {
+    "heroSection": {
+      "title": "SETSPACE",
+      "subtitle": "Home Essentials for Substainment Livingwith a new collection into your house  Every week",
+      "backgroundImage": "/images/aboutPage/about-hero.svg",
+      "buttonText": "Explore Now"
+    },
+    "newInSection": {
+      "title": "NEW IN",
+      "paragraphs": [
+        "Discover our latest arrivals that bring style and comfort to your home. From furniture to decor, find the perfect pieces to refresh your space. Discover our latest arrivals that bring style and comfort to your home. From furniture to decor, find the perfect pieces to refresh your space.",
+        "Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+      ],
+      "images": [
+        {
+          "src": "/images/aboutPage/chair.svg",
+          "alt": "Chair"
+        },
+        {
+          "src": "/images/aboutPage/sofa.svg",
+          "alt": "Sofa"
+        },
+        {
+          "src": "/images/aboutPage/plant.svg",
+          "alt": "Plant"
+        }
+      ]
+    },
+    "aboutSection": {
+      "title": "ABOUT",
+      "paragraphs": [
+        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+      ],
+      "image": "/images/aboutPage/about-section.svg"
+    },
+    "alsoNewInSection": {
+      "heading": "ALSO NEW IN",
+      "items": [
+        {
+          "title": "Space-Planning",
+          "text": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+          "image": "/images/aboutPage/space-planing.svg"
+        },
+        {
+          "title": "Kids Bed–Makeover",
+          "text": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+          "image": "/images/aboutPage/kids-bed-make.svg"
+        }
+      ]
+    },
+    "aboutMissionData": {
+      "title": "The Set Space Mission",
+      "description": "We believe in ethical and smart shopping. All of our products are carefully selected to ensure they align with our core values.",
+      "icons": [
+        {
+          "label": "Sustainable",
+          "icon": "/tote.png",
+          "alt": "Sustainable"
+        },
+        {
+          "label": "Zero Waste",
+          "icon": "/waste-bin.png",
+          "alt": "Zero Waste"
+        },
+        {
+          "label": "Vegan",
+          "icon": "/vegan.png",
+          "alt": "Vegan"
+        },
+        {
+          "label": "Recycled",
+          "icon": "/recycle.png",
+          "alt": "Recycled"
+        },
+        {
+          "label": "Fair Trade",
+          "icon": "/fair.png",
+          "alt": "Fair Trade"
+        }
+      ],
+      "paragraphs": [
+        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font.",
+        "This is a great space to write a long text about your company and your services. You can use this space to go into more detail about your company. Talk about your team and what services you provide."
+      ],
+      "button": {
+        "label": "View Services",
+        "link": "/portfolio"
+      }
     }
   },
   "portfolioPage": {
@@ -94,19 +222,19 @@
       ],
       "images": [
         {
-          "src": "/images/portfolioImages/interior-design-1.jpg",
+          "src": "/images/portfolioImages/interior-design-3.svg",
           "alt": "Interior 1"
         },
         {
-          "src": "/images/portfolioImages/interior-design-2.jpg",
+          "src": "/images/portfolioImages/interior-design-2.svg",
           "alt": "Interior 2"
         },
         {
-          "src": "/images/portfolioImages/interior-design-3.jpg",
+          "src": "/images/portfolioImages/interior-design-3.svg",
           "alt": "Interior 3"
         },
         {
-          "src": "/images/portfolioImages/interior-design-4.jpg",
+          "src": "/images/portfolioImages/interior-design-4.svg",
           "alt": "Interior 4"
         }
       ]
@@ -116,27 +244,27 @@
       "designers": [
         {
           "alt": "Modern Living Room",
-          "image": "/images/portfolioImages/portfolio-gallery-1.png"
+          "image": "/images/portfolioImages/portfolio-gallery-1.svg"
         },
         {
           "alt": "Elegant Bedroom",
-          "image": "/images/portfolioImages/portfolio-gallery-2.png"
+          "image": "/images/portfolioImages/portfolio-gallery-2.svg"
         },
         {
           "alt": "Contemporary Kitchen",
-          "image": "/images/portfolioImages/portfolio-gallery-3.png"
+          "image": "/images/portfolioImages/portfolio-gallery-4.svg"
         },
         {
           "alt": "Luxury Bathroom",
-          "image": "/images/portfolioImages/portfolio-gallery-4.png"
+          "image": "/images/portfolioImages/portfolio-gallery-5.svg"
         },
         {
           "alt": "Stylish Office",
-          "image": "/images/portfolioImages/portfolio-gallery-5.png"
+          "image": "/images/portfolioImages/portfolio-gallery-3.svg"
         },
         {
           "alt": "Minimalist Design",
-          "image": "/images/portfolioImages/portfolio-gallery-6.png"
+          "image": "/images/portfolioImages/portfolio-gallery-6.svg"
         }
       ]
     }
@@ -146,23 +274,23 @@
       {
         "images": [
           {
-            "src": "/images/collabImages/gallery1.jpg",
+            "src": "/images/collabImages/gallery1.svg",
             "alt": "Image 1"
           },
           {
-            "src": "/images/collabImages/gallery2.jpg",
+            "src": "/images/collabImages/gallery2.svg",
             "alt": "Image 2",
             "background": "#531818",
             "title": "Recent Work, A gentleman's retreat"
           },
           {
-            "src": "/images/collabImages/gallery3.jpg",
+            "src": "/images/collabImages/gallery3.svg",
             "alt": "Image 3",
             "background": "#030303",
             "title": "Recent Work, A gentleman's retreat"
           },
           {
-            "src": "/images/collabImages/gallery4.jpg",
+            "src": "/images/collabImages/gallery4.svg",
             "alt": "Image 4"
           }
         ]
@@ -172,31 +300,31 @@
       "contentBlocks": [
         {
           "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
-          "image": "/arts1.jpg",
+          "image": "/arts1.svg",
           "reverse": false
         },
         {
           "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
-          "image": "/arts2.jpg",
+          "image": "/arts2.svg",
           "reverse": true
         }
       ],
       "gallery": {
         "images": [
-          "/images/collabImages/artsright1.jpg",
-          "/images/collabImages/artsright2.jpg",
-          "/images/collabImages/artsright3.jpg",
-          "/images/collabImages/artsright4.jpg",
-          "/images/collabImages/artsleft1.jpg",
-          "/images/collabImages/artsleft2.jpg",
-          "/images/collabImages/artsleft3.jpg",
-          "/images/collabImages/artsleft4.jpg"
+          "/images/collabImages/artsright1.svg",
+          "/images/collabImages/artsright2.svg",
+          "/images/collabImages/artsright3.svg",
+          "/images/collabImages/artsright4.svg",
+          "/images/collabImages/artsleft1.svg",
+          "/images/collabImages/artsleft2.svg",
+          "/images/collabImages/artsleft3.svg",
+          "/images/collabImages/artsleft4.svg"
         ]
       }
     },
     "collaboration": [
       {
-        "image": "/images/collabImages/collab-image-1.jpg",
+        "image": "/images/collabImages/collab-image-1.svg",
         "text": null
       },
       {
@@ -204,7 +332,7 @@
         "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
       },
       {
-        "image": "/images/collabImages/collab-image-2.jpg",
+        "image": "/images/collabImages/collab-image-2.svg",
         "text": null
       },
       {
@@ -216,7 +344,7 @@
         "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
       },
       {
-        "image": "/images/collabImages/collab-image-3.jpg",
+        "image": "/images/collabImages/collab-image-3.svg",
         "text": null
       },
       {
@@ -224,9 +352,528 @@
         "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
       },
       {
-        "image": "/images/collabImages/collab-image-4.jpg",
+        "image": "/images/collabImages/collab-image-4.svg",
         "text": null
       }
     ]
+  },
+  "marketPage": {
+    "featuresSection": {
+      "introText": "Discover design stories for different areas of the house. Browse by room or category to see the best styling ideas and furniture combinations.",
+      "features": [
+        {
+          "title": "Materials",
+          "description": "Explore textures and finishes that suit your interiors — wood, marble, metal, and more.",
+          "image": "url-to-materials-image"
+        },
+        {
+          "title": "Decor",
+          "description": "Add personality with curated decorative pieces like vases, candles, and sculptures.",
+          "image": "url-to-decor-image"
+        },
+        {
+          "title": "Plants",
+          "description": "Bring the outdoors in with indoor plant ideas for style and freshness.",
+          "image": "url-to-plants-image"
+        }
+      ]
+    },
+    "curatedSpotlight": {
+      "title": "MODERN DESIGN MEETS COZY COMFORT",
+      "description": "Browse this month's pick",
+      "image": "url-to-spotlight-image"
+    },
+    "designProcessSection": {
+      "title": "Explore the process",
+      "description": "Our experts assist in creating a seamless design journey for your home — from conceptualization to execution, combining functionality with style.",
+      "image": "url-to-process-image",
+      "steps": [
+        {
+          "heading": "Step Templates",
+          "images": [
+            { "image": "url-to-template-image-1" },
+            { "image": "url-to-template-image-2" },
+            { "image": "url-to-template-image-3" }
+          ]
+        }
+      ]
+    },
+    "flooringOptions": {
+      "title": "Style Your Foundation",
+      "options": [
+        {
+          "title": "Hardwood",
+          "description": "Classic and durable, available in various shades and grains.",
+          "image": "url-to-hardwood-image"
+        },
+        {
+          "title": "Tile",
+          "description": "Moisture-resistant and versatile for all types of rooms.",
+          "image": "url-to-tile-image"
+        },
+        {
+          "title": "Vinyl",
+          "description": "Budget-friendly, water-resistant, and easy to maintain.",
+          "image": "url-to-vinyl-image"
+        },
+        {
+          "title": "Carpets",
+          "description": "Warm, soft, and perfect for bedrooms or lounges.",
+          "image": "url-to-carpets-image"
+        },
+        {
+          "title": "Cork",
+          "description": "Eco-friendly and provides excellent insulation and comfort.",
+          "image": "url-to-cork-image"
+        },
+        {
+          "title": "Concrete Finish",
+          "description": "Contemporary and raw look that suits industrial styles.",
+          "image": "url-to-concrete-image"
+        }
+      ]
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Us?",
+      "points": [
+        {
+          "title": "AI",
+          "description": "Leverage artificial intelligence to preview designs before execution."
+        },
+        {
+          "title": "VR",
+          "description": "Visualize room setups in 3D with our virtual reality experience."
+        },
+        {
+          "title": "Expert Support",
+          "description": "Our team of designers and consultants guide you through every step."
+        }
+      ]
+    },
+    "inspirationGallery": {
+      "title": "What's your vision?",
+      "description": "Pick from our sample room designs to draw inspiration. Whether you love cozy, minimal, or maximalist styles, we've got it covered.",
+      "images": [
+        { "image": "url-to-inspiration-image-1" },
+        { "image": "url-to-inspiration-image-2" }
+      ]
+    },
+    "newsletter": {
+      "title": "Need a design for your room?",
+      "description": "Let us know your space and preferences. We'll send tailored ideas to your inbox.",
+      "inputPlaceholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footer": {
+      "address": "121 Interior Street, New York, NY 10013",
+      "email": "contact@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "mechanisms": {
+    "header": {
+      "title": "MECHANISMS"
+    },
+    "heroSection": {
+      "headline": "Building Better",
+      "description": "From concept to completion, we ensure spaces reflect style and functionality through curated processes and expert insight.",
+      "image": "url-to-hero-image"
+    },
+    "designProcess": {
+      "title": "Our Design Process",
+      "description": "We blend innovative ideas with practical execution. Our team uses 3D visualization and high-touch consultation to develop custom interiors that work for every lifestyle. From sketches to final installation, we craft spaces that stand the test of time.",
+      "supportingImages": [
+        { "image": "url-to-process-image-1" },
+        { "image": "url-to-process-image-2" }
+      ]
+    },
+    "toolsAndTech": {
+      "title": "Tools & Technologies We Use",
+      "images": [
+        { "image": "url-to-tool-image-1" },
+        { "image": "url-to-tool-image-2" }
+      ]
+    },
+    "trademarksSection": {
+      "title": "Trademarks",
+      "items": [
+        {
+          "title": "Material Integrity",
+          "description": "Only sustainable and quality-assured materials make it to your home.",
+          "image": "url-to-trademark-image-1"
+        },
+        {
+          "title": "Signature Details",
+          "description": "We believe in statement finishes — artisanal, elegant, and lasting.",
+          "image": "url-to-trademark-image-2"
+        },
+        {
+          "title": "Balanced Composition",
+          "description": "Every room is an experience — layered, thoughtful, and holistic.",
+          "image": "url-to-trademark-image-3"
+        }
+      ]
+    },
+    "newsletter": {
+      "title": "Sign up for the Newsletter",
+      "placeholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footer": {
+      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
+      "email": "contact@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "decorsPage": {
+    "header": {
+      "title": "Home-Decos",
+      "subtitle": "Timeless accents and elegance for the home",
+      "image": "url-to-hero-image"
+    },
+    "newAndPromotions": {
+      "title": "New & Promotions",
+      "items": [
+        {
+          "name": "Plant Enhancer",
+          "price": "$49",
+          "image": "url-to-product-image-1"
+        },
+        {
+          "name": "Pendant Vibe",
+          "price": "$89",
+          "image": "url-to-product-image-2"
+        },
+        {
+          "name": "Metal Clock",
+          "price": "$59",
+          "image": "url-to-product-image-3"
+        },
+        {
+          "name": "Powder Shelf",
+          "price": "$129",
+          "image": "url-to-product-image-4"
+        },
+        {
+          "name": "Plant Ball Accent",
+          "price": "$39",
+          "image": "url-to-product-image-5"
+        }
+      ]
+    },
+    "ourProducts": {
+      "title": "Our Products",
+      "items": [
+        { "image": "url-to-product-image-6" },
+        { "image": "url-to-product-image-7" },
+        { "image": "url-to-product-image-8" },
+        { "image": "url-to-product-image-9" },
+        { "image": "url-to-product-image-10" },
+        { "image": "url-to-product-image-11" }
+      ]
+    },
+    "whyNotSection": {
+      "title": "Why Not?",
+      "description": "Enhance your home decor with modern minimalism. We blend soft tones with natural materials, bringing serenity and timeless character to any space. Whether you're redecorating a nook or styling an entire home, we've got you covered."
+    },
+    "newsletter": {
+      "title": "Sign up for the Newsletter",
+      "placeholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footer": {
+      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
+      "email": "contact@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "plantingPage": {
+    "header": {
+      "title": "Planting",
+      "subtitle": "Eco-Greens that empower the decor for any room",
+      "image": "url-to-header-image"
+    },
+    "newAndPromotions": {
+      "title": "New & Promotions",
+      "items": [
+        {
+          "name": "Potted Fern",
+          "price": "$49",
+          "image": "url-to-image-1"
+        },
+        {
+          "name": "Decorative Snake Plant",
+          "price": "$62",
+          "image": "url-to-image-2"
+        },
+        {
+          "name": "Modern Pot Set",
+          "price": "$89",
+          "image": "url-to-image-3"
+        },
+        {
+          "name": "Plant Set Minimalist",
+          "price": "$105",
+          "image": "url-to-image-4"
+        },
+        {
+          "name": "Petite Planter",
+          "price": "$36",
+          "image": "url-to-image-5"
+        }
+      ]
+    },
+    "ourProducts": {
+      "title": "Our Products",
+      "items": [
+        { "image": "url-to-image-6" },
+        { "image": "url-to-image-7" },
+        { "image": "url-to-image-8" },
+        { "image": "url-to-image-9" },
+        { "image": "url-to-image-10" },
+        { "image": "url-to-image-11" }
+      ]
+    },
+    "whyUs": {
+      "title": "Why Us?",
+      "description": "We provide plants that thrive in your surroundings and add to the harmony and beauty of your decor. Our handpicked selection is curated with style, health, and sustainability in mind — helping you bring your indoor spaces to life naturally."
+    },
+    "newsletter": {
+      "title": "Sign up for the Newsletter",
+      "placeholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footer": {
+      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
+      "email": "contact@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "blogsPage": {
+    "header": {
+      "title": "A Limited Edition Collection",
+      "subtitle": "Top Interior Designers' Picks",
+      "image": "url-to-header-image"
+    },
+    "latestStories": {
+      "title": "LATEST STORIES",
+      "stories": [
+        {
+          "name": "Anna",
+          "description": "Design fuels her passion. Anna talks about sustainable interiors and nature-inspired aesthetics.",
+          "image": "url-to-anna-image",
+          "button": "Read Story"
+        },
+        {
+          "name": "Simon",
+          "description": "Simon is a lighting expert who shares the balance of form and function in every project.",
+          "image": "url-to-simon-image",
+          "button": "Read Story"
+        },
+        {
+          "name": "Aaron",
+          "description": "Aaron blends vintage charm with modern minimalism. He believes every piece has a history.",
+          "image": "url-to-aaron-image",
+          "button": "Read Story"
+        },
+        {
+          "name": "Isabel",
+          "description": "Isabel talks about minimalist furniture design and how simplicity can elevate any space.",
+          "image": "url-to-isabel-image",
+          "button": "Read Story"
+        }
+      ],
+      "viewAllButton": "View All"
+    },
+    "newsletter": {
+      "title": "Sign up for the Newsletter",
+      "placeholder": "Email*",
+      "buttonText": "Subscribe"
+    },
+    "footer": {
+      "address": "121 Interior Avenue, Downtown, San Francisco, CA 94104",
+      "email": "contact@interior.com",
+      "phone": "+123 456 7890",
+      "columns": [
+        {
+          "heading": "Shop",
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+        },
+        {
+          "heading": "Customer Service",
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+        },
+        {
+          "heading": "About Interior",
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+        }
+      ]
+    }
+  },
+  "contactPage": {
+    "title": "GET IN TOUCH",
+    "description": "Send a message. Got a question, idea or just want to say hi? We love to chat. Don't let us stop, click over and send your message fast. Expect a miracle in 72 hours.",
+    "sections": [
+      {
+        "name": "Customer Service",
+        "content": {
+          "heading": "Customer Service",
+          "text": "We're happy to help. Please use this form for any general inquiries. Our customer service team is available Mon – Fri: 10am – 5pm EST (Excluding Holidays)",
+          "contact": {
+            "phone": "123-456-7890",
+            "email": "email@sample-email.com"
+          }
+        }
+      },
+      {
+        "name": "Contact Form",
+        "formFields": [
+          {
+            "label": "First Name",
+            "type": "text",
+            "name": "firstName"
+          },
+          {
+            "label": "Last Name",
+            "type": "text",
+            "name": "lastName"
+          },
+          {
+            "label": "Email",
+            "type": "email",
+            "name": "email"
+          },
+          {
+            "label": "Your Message",
+            "type": "textarea",
+            "name": "message"
+          }
+        ],
+        "submitButton": {
+          "text": "Send Message"
+        }
+      }
+    ]
+  },
+  "clickHerePage": {
+    "designPage": {
+      "title": "What do we require from you?",
+      "subtitle": "Impressive isn't it? Just fill up the details and create your own design",
+      "instructions": [
+        "The minimum sketch is sufficient for us to design your design.",
+        "Please include rough section placement, appliance/washing machine/dryer locations, electric points, etc.",
+        "Also include where the windows/doors are and sizes.",
+        "Don't forget to send the rough sketch and room dimensions."
+      ],
+      "uploadSection": {
+        "title": "Upload Your Drawing (Optional)",
+        "fields": [
+          {
+            "label": "Upload File",
+            "type": "file",
+            "name": "fileUpload"
+          },
+          {
+            "label": "Add Your Measurements (Optional)",
+            "type": "file",
+            "name": "measurementUpload"
+          }
+        ],
+        "note": "Please attach a scanned image/photo of your hand-drawn sketch, or a file containing room dimensions."
+      },
+      "formSection": {
+        "title": "Form",
+        "fields": [
+          {
+            "label": "Name*",
+            "type": "text",
+            "name": "name"
+          },
+          {
+            "label": "Email*",
+            "type": "email",
+            "name": "email"
+          },
+          {
+            "label": "Phone*",
+            "type": "tel",
+            "name": "phone"
+          },
+          {
+            "label": "City/Customer*",
+            "type": "text",
+            "name": "cityOrCustomer"
+          },
+          {
+            "label": "Message*",
+            "type": "textarea",
+            "name": "message"
+          }
+        ],
+        "submitButton": {
+          "text": "Send"
+        }
+      },
+      "imageSection": {
+        "title": "3D Viewpoint",
+        "imageDescription": "A preview of the 3D design result."
+      }
+    }
   }
 }

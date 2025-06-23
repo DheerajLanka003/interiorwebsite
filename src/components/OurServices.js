@@ -3,7 +3,7 @@ import React from "react";
 const OurServices = ({ services = [] }) => {
     return (
         <section className="text-white py-6 md:py-10">
-            <div className="max-w-7xl mx-auto border-8">
+            <div className="max-w-7xl mx-auto">
                 <h2 className="text-center text-2xl font-bold mb-8">OUR SERVICES</h2>
                 <div className="md:space-y-4">
                     {services.map((service, index) => (
