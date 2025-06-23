@@ -1,8 +1,8 @@
 import React from "react";
-import config from "../config/config.json";
 
-const ToolsSection = () => {
-  const { title, tools } = config.pages.mechanismsPage.toolsSection;
+
+const ToolsSection = ({ data }) => {
+  const { title, tools } = data;
 
   return (
     <section className="bg-[#010822] text-white py-12 px-4 md:px-12">

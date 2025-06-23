@@ -1,13 +1,11 @@
 import React from "react";
 import config from "../config/config.json";
 
-const MechanismsSection = () => {
-  const { sectionTitle, content } = config.pages.mechanismsPage;
-
+const MechanismsSection = ({ title, content }) => {
   return (
     <section className="bg-[#010822] text-white py-10">
       <div className="text-center text-white text-sm tracking-[0.3em] uppercase mb-6 mt-28 px-4">
-        {sectionTitle}
+        {title}
       </div>
 
       <div className="max-w-7xl mx-auto px-4 md:px-8">

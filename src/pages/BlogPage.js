@@ -5,7 +5,7 @@ import BlogHeroSection from '../components/BlogHeroSection';
 import BlogStoriesSection from '../components/BlogStoriesSection';
 
 const BlogPage = () => {
-  const blogData = config.pages.blogPage;
+  const blogData = config?.blogPage;
   const heroSectionData = blogData?.hero;
   const blogStoriesSectionData = blogData?.latestStories;
 

@@ -1,9 +1,8 @@
 import React from "react";
-import config from "../config/config.json";
 
-const DesignProcessSection = () => {
-  const { title, paragraphs, images } =
-    config.pages.mechanismsPage.designProcessSection;
+
+const DesignProcessSection = ({data}) => {
+  const { title, paragraphs, images } = data;
 
   return (
     <section className="bg-[#010822] text-white py-12 px-4 md:px-12 overflow-x-hidden">

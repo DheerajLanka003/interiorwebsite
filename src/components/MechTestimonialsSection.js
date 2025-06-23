@@ -1,9 +1,9 @@
 import React from "react";
-import config from "../config/config.json";
 
-const MechTestimonialsSection = () => {
+
+const MechTestimonialsSection = ({data}) => {
   const { title, backgroundImage, testimonials } =
-    config.pages.mechanismsPage.testimonialsSection;
+    data
 
   return (
     <section
