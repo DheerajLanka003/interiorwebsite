@@ -1,8 +1,8 @@
 import React from "react";
 import config from "../config/config.json";
 
-const DecorProductsSection = () => {
-  const { title, products } = config.pages.decorPage.decorSection;
+const DecorProductsSection = ({decorSection}) => {
+  const { title, products } = decorSection;
 
   return (
     <section className="bg-[#010822] py-12 px-4 sm:px-6 lg:px-8 font-inter">

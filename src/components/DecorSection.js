@@ -1,6 +1,8 @@
-import React from 'react';
+import React from 'react'
 
-const DecorSection = ({ title, description, image }) => (
+const DecorSection = ({hero}) => {
+  const {image,title,description} = hero || {};
+  return (
   <div
     className="relative w-full h-[60vh] md:h-screen bg-cover bg-center flex items-center"
     style={{ backgroundImage: `url(${image})` }}
@@ -17,7 +19,7 @@ const DecorSection = ({ title, description, image }) => (
         {description}
       </p>
     </div>
-  </div>
-);
+  </div>  )
+}
 
-export default DecorSection;
+export default DecorSection

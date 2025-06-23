@@ -1,8 +1,7 @@
 import React from "react";
-import config from "../config/config.json";
 
-const PlantingPromotionsSection = () => {
-  const { heading, items } = config.pages.plantingPage.promotions;
+const PlantingPromotionsSection = ({promotions}) => {
+  const { heading, items=[] } = promotions;
 
   return (
     <section className="bg-[#010822] text-white py-10">

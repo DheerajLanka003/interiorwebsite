@@ -1,8 +1,7 @@
 import React from "react";
-import config from "../config/config.json";
 
-const WhyWeSection = () => {
-  const { title, description } = config.pages.decorPage.whyWeSection;
+const WhyWeSection = ({ whyWeSection }) => {
+  const { title, description } = whyWeSection || {};
 
   return (
     <section className="bg-[#010822] py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">

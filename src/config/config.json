@@ -89,12 +89,24 @@
     "inspirationsSection": {
       "title": "#WATESTSPACE",
       "images": [
-        { "image": "url-to-inspiration-image-1" },
-        { "image": "url-to-inspiration-image-2" },
-        { "image": "url-to-inspiration-image-3" },
-        { "image": "url-to-inspiration-image-4" },
-        { "image": "url-to-inspiration-image-5" },
-        { "image": "url-to-inspiration-image-6" }
+        {
+          "image": "url-to-inspiration-image-1"
+        },
+        {
+          "image": "url-to-inspiration-image-2"
+        },
+        {
+          "image": "url-to-inspiration-image-3"
+        },
+        {
+          "image": "url-to-inspiration-image-4"
+        },
+        {
+          "image": "url-to-inspiration-image-5"
+        },
+        {
+          "image": "url-to-inspiration-image-6"
+        }
       ]
     },
     "newsletterSection": {
@@ -109,15 +121,30 @@
       "columns": [
         {
           "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+          "links": [
+            "Furniture",
+            "Lighting",
+            "Decor",
+            "Rugs"
+          ]
         },
         {
           "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+          "links": [
+            "Contact Us",
+            "FAQ",
+            "Returns",
+            "Shipping"
+          ]
         },
         {
           "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "links": [
+            "Our Story",
+            "Press",
+            "Brands & Designers",
+            "Careers"
+          ]
         }
       ]
     }
@@ -525,11 +552,11 @@
           "image": "/plantproduct6.svg",
           "alt": "plant 6"
         }
-      ],
-      "plantwhyWeSection": {
-        "title": "Why We?",
-        "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
-      }
+      ]
+    },
+    "plantwhyWeSection": {
+      "title": "Why We?",
+      "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
     }
   },
   "mechanismsPage": {
