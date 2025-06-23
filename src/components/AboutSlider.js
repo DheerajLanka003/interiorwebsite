@@ -48,9 +48,9 @@ const AboutSlider = () => {
       alt: "Wall Design",
     },
     {
-      name: "landscape",
+      name: "Landscape",
       image: "/landscape.jpg",
-      alt: "landscape",
+      alt: "Landscape",
     },
     {
       name: "Mirror Deco",

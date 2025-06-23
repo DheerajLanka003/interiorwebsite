@@ -12,7 +12,7 @@ const Footer = () => {
       // Send the subscription request
       const response = await sendSubscribeRequest(email);
 
-      console.log(response,"response")
+      console.log(response, "response");
 
       // Check if the subscription was successful
       if (response.success) {
@@ -36,18 +36,18 @@ const Footer = () => {
         toast.error("This email is already subscribed.");
         setEmail("");
       } else {
-        toast.error("Subscription failed.This email is already subscribed. Please try with new email again.");
+        toast.error(
+          "Subscription failed.This email is already subscribed. Please try with new email again."
+        );
         setEmail("");
       }
     }
   };
 
   return (
-    <footer className="text-white font-semibold my-20 px-4">
-      <div className="max-w-7xl mx-auto pt-10 border-t-2 border-white">
-        <h2 className="text-2xl font-bold mb-4 pb-4">
-          Sign Up to Our Newsletter
-        </h2>
+    <footer className="text-white py-6 px-4 bg-[#061233]  border-t-2 border-white">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-2xl  mb-4 pb-4">Sign Up to Our Newsletter</h2>
         <div className="grid gap-8 md:grid-cols-4">
           {/* Newsletter Section */}
           <div className="md:col-span-1">
@@ -66,14 +66,13 @@ const Footer = () => {
               />
               <button
                 type="submit"
-                className="w-32 text-white py-2 font-bold border-2 border-white hover:bg-white hover:text-black transition"
+                className="w-32 text-white py-2  border-2 border-white hover:bg-white hover:text-black transition"
               >
                 Subscribe
               </button>
               {status === "success" && (
                 <p className="text-green-400">Subscribed successfully!</p>
               )}
-              
             </form>
           </div>
 
@@ -81,7 +80,7 @@ const Footer = () => {
           <div className="md:col-span-3 grid gap-8 sm:grid-cols-2 md:grid-cols-3 md:ml-10">
             {/* Shop Links */}
             <div>
-              <h3 className="font-bold mb-2">Shop</h3>
+              <h3 className=" mb-2">Shop</h3>
               <ul className="space-y-1">
                 <li>Furniture</li>
                 <li>Lighting</li>
@@ -93,7 +92,7 @@ const Footer = () => {
 
             {/* Customer Service Links */}
             <div>
-              <h3 className="font-bold mb-2">Customer Service</h3>
+              <h3 className=" mb-2">Customer Service</h3>
               <ul className="space-y-1">
                 <li>Shipping & Returns</li>
                 <li>Store Policy</li>
@@ -104,7 +103,7 @@ const Footer = () => {
 
             {/* About & Contact */}
             <div>
-              <h3 className="font-bold mb-2">About SetSpace</h3>
+              <h3 className=" mb-2">About SetSpace</h3>
               <ul className="space-y-1">
                 <li>Our Story</li>
                 <li>Brands & Designers</li>
@@ -117,9 +116,21 @@ const Footer = () => {
 
         {/* Footer Bottom */}
         <div className="mt-10 text-center md:text-left space-y-1">
-          <p className="font-bold text-lg">SetSpace</p>
+          <p className=" text-lg">SetSpace</p>
           <p>Flat E4, Floor 2, CMC Enclave, Kondapur, Hyderabad.</p>
           <p>+91 89 776 69976</p>
+        </div>
+        <div className="text-center text-md pt-6 border-t-2 border-white mt-6">
+          © 2025 <span className="font-semibold">Set Space Interior</span>. All
+          Rights Reserved. Designed by{" "}
+          <a
+            href="https://www.glowtechsolutions.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className=" hover:text-gray-300 font-semibold"
+          >
+            Glowtech
+          </a>
         </div>
       </div>
     </footer>

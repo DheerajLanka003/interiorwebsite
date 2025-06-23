@@ -1,22 +1,27 @@
 import React from "react";
 
-const AboutHeroSection = () => {
+const AboutHeroSection = ({ heroSection }) => {
+  const { title, subtitle, backgroundImage, buttonText } = heroSection || {};
+
   return (
-    <div
-      className="relative h-screen bg-cover bg-center flex items-center justify-center"
-      style={{ backgroundImage: "url('/about-hero.jpg')" }}
-    >
-      <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center ">
-        <div className="text-center text-white px-4">
-          <h1 className="text-4xl md:text-6xl font-bold mb-4 animate-slide-in font-megrim">
-            SETSPACE
+    <section className="min-h-screen flex items-center px-6 md:px-20" style={{ backgroundImage:  `url(${backgroundImage})`, backgroundSize: 'cover', backgroundPosition: 'center' }}>
+      <div className="grid md:grid-cols-2 items-center w-full max-w-7xl mx-auto">
+        {/* Left Content */}
+        <div className="space-y-6 text-white">
+          <h1 className="text-4xl md:text-6xl font-extrabold tracking-widest animate-slide-in">
+            {title}
           </h1>
-          <p className="text-lg md:text-2xl animate-fade-in delay-500 font-macondo">
-            Home Essentials for Substainment Living
+          <p className="text-lg md:text-xl leading-relaxed animate-fade-in delay-500 max-w-md">
+            {subtitle}
           </p>
+          {buttonText && (
+            <button className="bg-black text-white px-6 py-3 font-medium rounded hover:bg-gray-800 transition">
+              {buttonText}
+            </button>
+          )}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
