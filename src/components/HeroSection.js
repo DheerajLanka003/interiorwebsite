@@ -1,38 +1,40 @@
 import React from "react";
 
-const HeroSection = () => {
+const HeroSection = ({ heroSection }) => {
+  const {
+    backgroundImageUrl,
+    headlinePrimary,
+    descriptionPrimary,
+    descriptionSecondary,
+  } = heroSection || {};
+
   return (
-    <>
-      <div className="relative w-full  h-screen flex items-center justify-center text-white">
-        {/* Background Image */}
-        <img
-          src="/herobanner.jpg"
-          alt="Real estate property background"
-          className="object-cover absolute inset-0 size-full"
-        />
+    <div className="relative w-full h-screen flex items-center justify-center text-white">
+      {/* Background Image */}
+      <img
+        src={backgroundImageUrl}
+        alt="Luxury real estate property banner"
+        className="object-cover absolute inset-0 w-full h-full"
+      />
 
-        {/* Content */}
-        <div className="relative flex flex-col items-start w-full max-w-7xl max-md:max-w-full">
+      {/* Mobile Overlay */}
+      <div className="absolute inset-0 bg-black bg-opacity-60 md:bg-transparent" />
 
-          <h1 className="mt-2 text-6xl text-white max-md:mt-10 max-md:max-w-full max-md:text-4xl font-josefin">
-            Find Your Dream
+      {/* Content */}
+      <div className="relative z-10 flex flex-col items-center w-full max-w-7xl px-4 text-center">
+        <h1 className="mt-2 font-josefin text-white text-3xl md:text-5xl lg:text-6xl leading-tight">
+          {headlinePrimary}
+        </h1>
+
+        <div className="flex flex-col mt-5 text-base text-md md:text-xl font-josefin text-white max-w-3xl">
+          <p>
+            {descriptionPrimary}
             <br />
-            Home Today
-          </h1>
-
-          <div className="flex flex-col mt-5 max-w-full text-xl w-[615px]">
-            <p className="text-white max-md:max-w-full font-josefin text-md">
-              Welcome to our real estate agency, where your dream home awaits.
-              <br />
-              Browse our listings and find the perfect property for you.
-            </p>
-
-
-          </div>
+            <span className="block md:pt-2">{descriptionSecondary}</span>
+          </p>
         </div>
       </div>
-
-    </>
+    </div>
   );
 };
 

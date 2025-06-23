@@ -140,7 +140,7 @@ const Dropdown = ({ label, to = "#", options }) => {
         to={to}
         className={({ isActive }) =>
           `flex items-center gap-1 ${
-            isActive ? "text-yellow-400 font-semibold" : ""
+            isActive ? "text-blue-400 font-semibold" : ""
           }`
         }
       >
@@ -216,7 +216,7 @@ const CustomNavLink = ({
   to,
   children,
   className = "",
-  activeClassName = "text-yellow-400 font-semibold",
+  activeClassName = "text-[#E0CD95] font-semibold",
   onClick = () => {},
 }) => {
   return (

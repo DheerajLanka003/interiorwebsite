@@ -1,16 +1,23 @@
 import React from "react";
 import HeroSection from "../components/HeroSection";
-import HomeServiceSection from "../components/HomeServiceSection";
 import BrandsLandingSection from "../components/BrandsLandingSection";
 import ImageGrid from "../components/ImageGrid";
+import config from "../config/config.json";
+import OurServices from "../components/OurServices";
 
 const HomePage = () => {
+  const {
+    heroSection,
+    ourServices,
+    brandData,
+    galleryData
+  } = config.homePage;
   return (
-    <section className="flex overflow-hidden relative flex-col items-center font-semibold   max-md:pb-24">
-      <HeroSection />
-      <HomeServiceSection />
-      <BrandsLandingSection />
-      <ImageGrid />
+    <section className="flex overflow-hidden relative flex-col items-center font-semibold max-md:pb-24">
+      <HeroSection heroSection={heroSection} />
+      <OurServices services={ourServices} />
+      <BrandsLandingSection brandData={brandData} />
+      <ImageGrid galleryData={galleryData} />
     </section>
   );
 };
