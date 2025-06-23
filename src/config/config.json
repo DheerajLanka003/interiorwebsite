@@ -1,0 +1,396 @@
+{
+    "pages": {
+        "homePage": {
+            "heroSection": {
+                "backgroundImage": "/herobanner.jpg",
+                "heading": "Find Your Dream\nHome Today",
+                "description": "Welcome to our real estate agency, where your dream home awaits.\nBrowse our listings and find the perfect property for you."
+            },
+            "homeServiceSection": {
+                "title": "OUR SERVICES",
+                "services": [
+                    {
+                        "img": "/our1.jpg",
+                        "name": "Hall Decorations"
+                    },
+                    {
+                        "img": "/our2.jpg",
+                        "name": "Portraits"
+                    },
+                    {
+                        "img": "/our3.jpg",
+                        "name": "Balcony Decor"
+                    },
+                    {
+                        "img": "/our4.jpg",
+                        "name": "Lightings"
+                    },
+                    {
+                        "img": "/our5.jpg",
+                        "name": "Planting"
+                    }
+                ]
+            },
+            "brandsLandingSection": {
+                "title": "Brands & Designers",
+                "images": [
+                    "/brand1.jpg",
+                    "/brand2.jpg",
+                    "/brand3.jpg",
+                    "/brand4.jpg"
+                ]
+            },
+            "galleryGrid": {
+                "images": [
+                    "/space6.png",
+                    "/space4.png",
+                    "/space3.png",
+                    "/space5.png",
+                    "/space2.png",
+                    "/space1.png"
+                ]
+            }
+        },
+        "aboutPage": {
+            "heroSection": {
+                "image": "/about-hero.jpg",
+                "title": "SETSPACE",
+                "subtitle": "Home Essentials for Substainment Living"
+            },
+            "aboutSlider": {
+                "title": "NEW IN",
+                "slides": [
+                    {
+                        "name": "Plant Pot",
+                        "image": "/plantpot.png",
+                        "alt": "Plant Pot"
+                    },
+                    {
+                        "name": "Wall Design",
+                        "image": "/wall-design.png",
+                        "alt": "Wall Design"
+                    },
+                    {
+                        "name": "Landscape",
+                        "image": "/landscape.jpg",
+                        "alt": "Landscape"
+                    },
+                    {
+                        "name": "Mirror Deco",
+                        "image": "/mirror-deco.jpg",
+                        "alt": "Mirror Deco"
+                    }
+                ]
+            },
+            "spacePlanning": {
+                "image": "/space-planning.png",
+                "title": "Space\nPlanning"
+            },
+            "kidsBedroom": {
+                "image": "/kids-bedroom.png",
+                "title": "Kids Bedroom\nDesigning"
+            },
+            "mission": {
+                "title": "The Set Space Mission",
+                "description": "We believe in ethical and smart shopping...",
+                "iconGrid": [
+                    {
+                        "icon": "/tote.png",
+                        "label": "Sustainable"
+                    },
+                    {
+                        "icon": "/waste-bin.png",
+                        "label": "Zero Waste"
+                    },
+                    {
+                        "icon": "/vegan.png",
+                        "label": "Vegan"
+                    },
+                    {
+                        "icon": "/recycle.png",
+                        "label": "Recycled"
+                    },
+                    {
+                        "icon": "/fair.png",
+                        "label": "Fair Trade"
+                    }
+                ],
+                "paragraphs": [
+                    "I'm a paragraph. Click here to add your own text...",
+                    "This is a great space to write a long text about your company..."
+                ],
+                "buttonText": "View Services"
+            }
+        },
+        "blogPage": {
+            "hero": {
+                "image": "/blogshero.svg",
+                "title": "Welcome to Our Blog",
+                "subtitle": "Insights, ideas, and inspirations\nfrom our creative journey."
+            },
+            "latestStories": {
+                "heading": "LATEST STORIES",
+                "stories": [
+                    {
+                        "id": 1,
+                        "image": "/blogstories1.svg",
+                        "name": "Anniee",
+                        "description": "I'm a paragraph. Click here to add your own text and edit me..."
+                    },
+                    {
+                        "id": 2,
+                        "image": "/blogstories2.svg",
+                        "name": "Anniee",
+                        "description": "I'm a paragraph. Click here to add your own text and edit me..."
+                    },
+                    {
+                        "id": 3,
+                        "image": "/blogstories3.svg",
+                        "name": "Anniee",
+                        "description": "I'm a paragraph. Click here to add your own text and edit me..."
+                    },
+                    {
+                        "id": 4,
+                        "image": "/blogstories4.svg",
+                        "name": "Anniee",
+                        "description": "I'm a paragraph. Click here to add your own text and edit me..."
+                    }
+                ]
+            }
+        },
+         "marketPage": {
+    "featuresSection": {
+      "introText": "Discover design stories for different areas of the house...",
+      "features": [
+        {
+          "title": "Mechanisms",
+          "description": "Explore textures and finishes that suit your interiors...",
+          "image": "/mechanismsimg.svg",
+          "link": "/mechanism"
+        },
+        {
+          "title": "Decor",
+          "description": "Add personality with curated decorative pieces...",
+          "image": "/decorimg.svg",
+          "link": "/decor"
+        },
+        {
+          "title": "Planting",
+          "description": "Bring the outdoors in with indoor plant ideas...",
+          "image": "/plantingimg.svg",
+          "link": "/planting"
+                    }
+                ]
+            }
+        },
+        "decorPage": {
+            "hero": {
+                "title": "Home-Decos",
+                "description": "New Collection of decos for the home is available for purchase.",
+                "image": "/decorhero.svg"
+            },
+            "promotions": {
+                "heading": "New & Promotions",
+                "items": [
+                    {
+                        "title": "Plant for home",
+                        "image": "/Promotion1.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/Promotion2.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/Promotion3.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/Promotion4.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/Promotion5.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    }
+                ]
+            },
+            "decorSection": {
+                "title": "Our Products",
+                "products": [
+                    {
+                        "image": "/ourproduct1.svg",
+                        "alt": "Decor 1"
+                    },
+                    {
+                        "image": "/ourproduct2.svg",
+                        "alt": "Decor 2"
+                    },
+                    {
+                        "image": "/ourproduct3.svg",
+                        "alt": "Decor 3"
+                    },
+                    {
+                        "image": "/ourproduct4.svg",
+                        "alt": "Decor 4"
+                    },
+                    {
+                        "image": "/ourproduct5.svg",
+                        "alt": "Decor 5"
+                    },
+                    {
+                        "image": "/ourproduct6.svg",
+                        "alt": "Decor 6"
+                    }
+                ]
+            },
+            "whyWeSection": {
+                "title": "Why We?",
+                "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
+            }
+        },
+        "plantingPage": {
+            "hero": {
+                "title": "Planting",
+                "description": "New Collection of decos for the home is available for purchase",
+                "image": "/planthero.svg"
+            },
+            "promotions": {
+                "heading": "New & Promotions",
+                "items": [
+                    {
+                        "title": "Plant for home",
+                        "image": "/plant1.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/plant2.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/plant3.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/plant4.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    },
+                    {
+                        "title": "Plant for home",
+                        "image": "/plant5.svg",
+                        "oldPrice": "$99",
+                        "newPrice": "$49"
+                    }
+                ]
+            },
+            "plantingProductSection": {
+                "heading": "Our Products",
+                "products": [
+                    {
+                        "image": "/plantproduct1.svg",
+                        "alt": "plant 1"
+                    },
+                    {
+                        "image": "/plantproduct2.svg",
+                        "alt": "plant 2"
+                    },
+                    {
+                        "image": "/plantproduct3.svg",
+                        "alt": "plant 3"
+                    },
+                    {
+                        "image": "/plantproduct4.svg",
+                        "alt": "plant 4"
+                    },
+                    {
+                        "image": "/plantproduct5.svg",
+                        "alt": "plant 5"
+                    },
+                    {
+                        "image": "/plantproduct6.svg",
+                        "alt": "plant 6"
+                    }
+                ],
+                "plantwhyWeSection": {
+                    "title": "Why We?",
+                    "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
+                }
+            }
+        },
+        "mechanismsPage": {
+            "sectionTitle": "MECHANISMS",
+            "content": {
+                "heading": "Building Better",
+                "paragraph": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+                "image": "/mechanismhero.svg"
+            },
+            "designProcessSection": {
+                "title": "Our Design Process",
+                "paragraphs": [
+                    "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I'm a great place for you to tell a story and let your users know a little more about you.",
+                    "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+                ],
+                "images": [
+                    "/designprocess1.svg",
+                    "/designprocess2.svg",
+                    "/designprocess3.svg"
+                ]
+            },
+            "toolsSection": {
+                "title": "Tools & Technologies We Use",
+                "tools": [
+                    {
+                        "image": "/tool1.svg",
+                        "label": "CAD Software\n(AutoCAD, SketchUp)"
+                    },
+                    {
+                        "image": "/tool2.svg",
+                        "label": "3D Visualization Tools"
+                    },
+                    {
+                        "image": "/tool3.svg",
+                        "label": "AR/VR for Client Previews"
+                    },
+                    {
+                        "image": "/tool4.svg",
+                        "label": "Moodboard & Style Guide Apps"
+                    }
+                ]
+            },
+            "testimonialsSection": {
+                "title": "Testimonials",
+                "backgroundImage": "/mechtest.svg",
+                "testimonials": [
+                    {
+                        "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+                        "name": "Tina & James Heart"
+                    },
+                    {
+                        "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+                        "name": "Tina & James Heart"
+                    },
+                    {
+                        "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
+                        "name": "Tina & James Heart"
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,161 +1,220 @@
-import React, { useState } from "react";
-import { toast } from "react-toastify";
-import { sendContactRequest } from "../utils/api";
+import React, { useState } from 'react';
+import { validateContactForm } from '../utils/validate';
+import { motion, AnimatePresence } from 'framer-motion';
 
-const ContactPage = () => {
+export default function ContactSection() {
   const [formData, setFormData] = useState({
-    first_name: "",
-    last_name: "",
-    email: "",
-    phone: "",
-    message: "",
+    first_name: '',
+    last_name: '',
+    email: '',
+    phone: '',
+    message: '',
   });
 
+  const [errors, setErrors] = useState({});
+  const [submitted, setSubmitted] = useState(false);
+
   const handleChange = (e) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
-  
-    try {
-      await sendContactRequest(formData);
-      toast.success("Message sent successfully!");
+    const validationErrors = validateContactForm(formData);
+    setErrors(validationErrors);
+
+    if (Object.keys(validationErrors).length === 0) {
+      setSubmitted(true);
       setFormData({
-        first_name: "",
-        last_name: "",
-        email: "",
-        phone: "",
-        message: "",
+        first_name: '',
+        last_name: '',
+        email: '',
+        phone: '',
+        message: '',
       });
-    } catch (error) {
-      setFormData({
-        first_name: "",
-        last_name: "",
-        email: "",
-        phone: "",
-        message: "",
-      });
-      toast.error(error.message || "Failed to send message.");
+      setTimeout(() => setSubmitted(false), 4000);
+    } else {
+      setSubmitted(false);
     }
   };
 
   return (
-    <div className="bg-[#020B23] text-white min-h-screen px-4 py-28">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-[44px] font-bold font-Josefin Sans text-center mb-6 mt-1">
-          GET IN TOUCH
-        </h2>
-        <p className="text-start mb-12 max-w-2xl font-Josefin Sans font-sm mt-8 mx-auto">
-          I'm a paragraph. Click here to add your own text and edit me. It's
-          easy. Just click "Edit Text" or double click me to add your own
-          content and make changes to the font.
-        </p>
-
-        <div className="grid md:grid-cols-2 gap-0 border border-gray-500 rounded overflow-hidden bg-[#1c2233]">
-          {/* Left Side */}
-          <div className="bg-gray-500 text-white p-8">
-            <h3 className="text-xl font-semibold mb-4 mt-12">
-              Customer Service
-            </h3>
-            <p className="mb-4">
-              I'm a paragraph. Click here to add your own text and edit me. It's
-              easy. Just click “Edit Text” or double click me to add your own
-              content and make changes to the font. I'm a great place for you to
-              tell a story and let your users know a little more about you.
-            </p>
-            <p className="font-semibold mt-10">
-              Tel: <span className="font-Josefin Sans">+91 89 776 69976</span>
-            </p>
-            <p className="font-semibold">
-              Email:{" "}
-              <span className="font-Josefin Sans">
-                setspace.interiordesign@gmail.com
-              </span>
-            </p>
-          </div>
-
-          {/* Right Side - Form */}
-          <form
-            onSubmit={handleSubmit}
-            className="p-8 space-y-4 text-white font-Josefin Sans"
+    <section className="relative bg-white pt-20 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
+      {/* Background Thank You Animation */}
+      <AnimatePresence>
+        {submitted && (
+          <motion.div
+            className="fixed inset-0 bg-black/70 z-50 flex items-center justify-center"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
           >
-            <div className="grid md:grid-cols-2 gap-4">
-              <div>
-                <label className="block mb-1 text-sm">First Name*</label>
+            <motion.div
+              className="relative w-full h-full"
+              initial={{ scale: 1.1 }}
+              animate={{ scale: 1 }}
+              transition={{ duration: 0.6, ease: 'easeOut' }}
+            >
+              <img
+                src="/interior-thankyou.jpg" // Replace with your image
+                alt="Thank You Interior"
+                className="w-full h-full object-cover opacity-70"
+              />
+              <div className="absolute inset-0 flex flex-col items-center justify-center text-white text-center">
+                <motion.h2
+                  className="text-4xl md:text-6xl font-extrabold drop-shadow-lg"
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.3 }}
+                >
+                  Thank You!
+                </motion.h2>
+                <motion.p
+                  className="mt-4 text-lg md:text-xl"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.5 }}
+                >
+                  We’ll be in touch shortly about your interior dreams.
+                </motion.p>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Header Section */}
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 mb-10">
+        <div className="flex justify-center">
+          <img
+            src="/contactplant.svg"
+            alt="Succulents"
+            className="w-64 md:w-80 object-contain"
+          />
+        </div>
+        <div className="text-center md:text-left">
+          <h2 className="text-sm font-semibold tracking-widest text-gray-700 uppercase">
+            Get in Touch
+          </h2>
+          <h3 className="text-xl font-bold mt-2 mb-2">Send a message</h3>
+          <p className="text-sm text-gray-600 max-w-md mx-auto md:mx-0">
+            I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click
+            “Edit Text” or double click me to add your own content and make changes to the font.
+          </p>
+        </div>
+      </div>
+
+      {/* Form Section */}
+      <div className="relative max-w-5xl mx-auto bg-gray-50 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
+        {/* Left Box */}
+        <div className="bg-gray-900 text-white p-8 md:w-1/2">
+          <h2 className="text-xl font-semibold mb-4">Customer Service</h2>
+          <p className="text-sm mb-6">
+            I’m a paragraph. Click here to add your own text and edit me. Just click “Edit Text” or
+            double click to make changes. I'm a great place for you to tell a story and let users
+            know more about you.
+          </p>
+          <p className="text-sm font-medium">Tel: 123‑456‑7890</p>
+          <p className="text-sm font-medium mt-1">Email: info@my‑domain.com</p>
+        </div>
+
+        {/* Form */}
+        <div className="p-8 md:w-1/2 bg-white">
+          <form className="space-y-4" onSubmit={handleSubmit} noValidate>
+            <div className="flex flex-col md:flex-row md:space-x-4 space-y-4 md:space-y-0">
+              <div className="flex-1">
                 <input
                   type="text"
                   name="first_name"
                   value={formData.first_name}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 border border-white bg-transparent rounded text-white"
-                  required
+                  placeholder="First Name*"
+                  className={`p-2 border rounded w-full ${
+                    errors.first_name ? 'border-red-500' : ''
+                  }`}
                 />
+                {errors.first_name && (
+                  <p className="text-red-500 text-xs mt-1">{errors.first_name}</p>
+                )}
               </div>
-              <div>
-                <label className="block mb-1 text-sm">Last Name*</label>
+              <div className="flex-1">
                 <input
                   type="text"
                   name="last_name"
                   value={formData.last_name}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 border border-white bg-transparent rounded text-white"
-                  required
+                  placeholder="Last Name*"
+                  className={`p-2 border rounded w-full ${
+                    errors.last_name ? 'border-red-500' : ''
+                  }`}
                 />
+                {errors.last_name && (
+                  <p className="text-red-500 text-xs mt-1">{errors.last_name}</p>
+                )}
               </div>
             </div>
 
-            <div className="grid md:grid-cols-2 gap-4">
-              <div>
-                <label className="block mb-1 text-sm">E-mail*</label>
+            <div className="flex flex-col md:flex-row md:space-x-4 space-y-4 md:space-y-0">
+              <div className="flex-1">
                 <input
                   type="email"
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 border border-white bg-transparent rounded text-white"
-                  required
+                  placeholder="E-mail*"
+                  className={`p-2 border rounded w-full ${
+                    errors.email ? 'border-red-500' : ''
+                  }`}
                 />
+                {errors.email && (
+                  <p className="text-red-500 text-xs mt-1">{errors.email}</p>
+                )}
               </div>
-              <div>
-                <label className="block mb-2 text-sm">Phone</label>
+              <div className="flex-1">
                 <input
                   type="tel"
                   name="phone"
                   value={formData.phone}
                   onChange={handleChange}
-                  className="w-full px-3 py-2 border border-white bg-transparent rounded text-white"
+                  placeholder="Phone*"
+                  inputMode="numeric"
+                  maxLength="10"
+                  onKeyDown={(e) => {
+                    if (
+                      !/[0-9]/.test(e.key) &&
+                      !['Backspace', 'Delete', 'ArrowLeft', 'ArrowRight', 'Tab'].includes(e.key)
+                    ) {
+                      e.preventDefault();
+                    }
+                  }}
+                  className={`p-2 border rounded w-full ${
+                    errors.phone ? 'border-red-500' : ''
+                  }`}
                 />
+                {errors.phone && (
+                  <p className="text-red-500 text-xs mt-1">{errors.phone}</p>
+                )}
               </div>
             </div>
 
-            <div>
-              <label className="block mb-2 text-sm">
-                Type Your Message here
-              </label>
-              <textarea
-                name="message"
-                rows="4"
-                value={formData.message}
-                onChange={handleChange}
-                className="w-full px-3 py-2 border border-white bg-transparent rounded text-white"
-              ></textarea>
-            </div>
+            <textarea
+              name="message"
+              value={formData.message}
+              onChange={handleChange}
+              placeholder="Type Your Message here"
+              className="w-full p-2 h-32 border rounded resize-none"
+            />
 
             <button
               type="submit"
-              className="w-full bg-gray-300 text-black font-semibold py-2 rounded hover:bg-gray-400 transition"
+              className="bg-gray-900 text-white py-2 px-6 rounded hover:bg-gray-800 transition"
             >
               Submit
             </button>
           </form>
         </div>
       </div>
-    </div>
+    </section>
   );
-};
-
-export default ContactPage;
+}
