@@ -1,43 +1,36 @@
 import React from "react";
-import marketData from "../data/Marketdata.json";
+import config from "../config/config.json";
 
 const MechanismsSection = () => {
-  const mechanism = marketData.mechanisms[0];
+  const { sectionTitle, content } = config.pages.mechanismsPage;
 
   return (
-    <div className="relative  text-white px-4 py-16 lg:py-28 overflow-hidden">
-      {/* Title */}
-      <h2 className="text-2xl md:text-3xl font-semibold text-center mb-10">
-        {mechanism.title}
-      </h2>
-
-      {/* Background shape – only visible on large screens */}
-      <div className="hidden lg:block absolute top-48 left-48 w-[400px] h-[358px] bg-[#D9D9D91F]  z-0" />
-
-      {/* Main content */}
-      <div className="relative z-10 max-w-6xl mx-auto flex flex-col lg:flex-row gap-8 items-start">
-        {/* Image */}
-        <div className="w-full lg:w-2/3 flex justify-center lg:justify-start lg:ml-48 rounded-lg">
-          <img
-            src="/mechanisms.jpg"
-            alt="Kitchen"
-            className="w-[220px] sm:w-[250px] lg:w-[300px]  object-cover"
-          />
-        </div>
-
-        {/* Top Text */}
-        <div className="w-full lg:w-2/3 text-sm md:text-base pt-6 lg:pt-24 leading-relaxed flex items-center px-2 lg:px-0 lg:mr-52">
-          <p className="text-center lg:text-left">{mechanism.topText}</p>
-        </div>
+    <section className="bg-[#010822] text-white py-10">
+      <div className="text-center text-white text-sm tracking-[0.3em] uppercase mb-6 mt-28 px-4">
+        {sectionTitle}
       </div>
 
-      {/* Bottom Text – position varies by screen size */}
-      <div className="relative mt-10 lg:absolute lg:top-[510px] lg:left-48 lg:w-[1200px] lg:h-[280px] bg-[#D9D9D91F]  p-6 lg:p-24 flex items-end justify-end z-0">
-        <p className="text-sm md:text-base leading-relaxed text-left max-w-xl">
-          {mechanism.bottomText}
-        </p>
+      <div className="max-w-7xl mx-auto px-4 md:px-8">
+        <div className="flex flex-col md:flex-row items-center gap-6">
+          {/* Left - Text Block */}
+          <div className="bg-gray-400 text-black p-6 md:p-10 w-full md:w-1/2 rounded-lg">
+            <h2 className="text-2xl md:text-3xl font-bold mb-6 leading-snug">
+              {content.heading}
+            </h2>
+            <p className="text-sm md:text-base">{content.paragraph}</p>
+          </div>
+
+          {/* Right - Image */}
+          <div className="w-full md:w-1/2">
+            <img
+              src={content.image}
+              alt="Mechanism"
+              className="w-full h-auto object-cover rounded-lg"
+            />
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 
