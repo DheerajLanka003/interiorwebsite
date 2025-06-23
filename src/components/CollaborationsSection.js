@@ -1,36 +1,34 @@
 import React from 'react';
-import Collabdata from "../data/Collabdata.json";
 
-const CollaborationsSection = () => {
+const CollaborationsSection = ({ collaboration }) => {
     return (
         <div className="pt-12 text-white px-4 flex flex-col items-center">
             <h2 className="text-2xl md:text-3xl font-semibold text-center mb-2 md:mb-12 font-josefin">
-               COLLABORATIONS
+                COLLABORATIONS
             </h2>
 
-            <div className=" grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full">
-                {Collabdata.imagegallery[0].collaboration.map((item, index) => (
+            <div className="grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full">
+                {collaboration.map((item, index) => (
                     <div
                         key={index}
                         className="p-8 h-full flex flex-col justify-between border"
                     >
-                        {item.image && (
+                        {item.image ? (
                             <img
                                 src={item.image}
-                                alt={`Decor ${index + 1}`}
+                                alt={`Collaboration ${index + 1}`}
                                 className="w-full object-cover mb-3 rounded h-[200px]"
                             />
-                        )}
-                        {item.text && (
-                            <p className="text-sm leading-snug flex items-center justify-center h-full">
+                        ) : item.text ? (
+                            <p className="text-sm leading-snug flex items-center justify-center h-full text-center">
                                 {item.text}
                             </p>
-                        )}
+                        ) : null}
                     </div>
                 ))}
             </div>
         </div>
     );
-}
+};
 
 export default CollaborationsSection;

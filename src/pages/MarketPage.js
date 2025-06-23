@@ -9,6 +9,7 @@ const MarketPage = () => {
       <MechanismsSection />
       <DecorsSection />
       <PlantingSection />
+      <imageCarosuel/>
     </div>
   )
 }
