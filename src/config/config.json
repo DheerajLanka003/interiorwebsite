@@ -370,7 +370,7 @@
   },
   "marketPage": {
     "featuresSection": {
-      "introText": "Discover design stories for different areas of the house...",
+      "introText": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
       "features": [
         {
           "title": "Mechanisms",
@@ -389,6 +389,144 @@
           "description": "Bring the outdoors in with indoor plant ideas...",
           "image": "/images/marketImages/plantingimg.svg",
           "link": "/planting"
+        }
+      ]
+    },
+    "customCabinetryData": {
+      "label": "We also Provide",
+      "sectionHeading": "Custom Cabinetry",
+      "mainTitle": "MODERN\nDESIGN\nMEETS COZY\nCOMFORT",
+      "supportingText": "Create the perfect design",
+      "description": "Are you seeking a budget-friendly solution for a bespoke walk-in robe or custom joinery? At Adorn, we craft luxurious cabinetry tailored to your needs.",
+      "image": {
+        "url": "/images/marketImages/cabinetry.svg",
+        "altText": "Cabinet Design"
+      },
+      "showDecorativeDots": true
+    },
+    "ourProcess": {
+      "processSteps": [
+        {
+          "description": "Provide us with accurate room measurements and photos."
+        },
+        {
+          "description": "Our design team creates detailed drawings and 3D renders for your approval, allowing adjustments until you’re satisfied."
+        },
+        {
+          "description": "Once approved, we manufacture your custom robes using high-quality materials and precision craftsmanship. Once complete, we will send you a photo to confirm you're happy with everything before shipping."
+        },
+        {
+          "description": "Your order is flat-packed and delivered to your doorstep, ready for easy assembly or professional installation."
+        }
+      ],
+      "sampleImages": [
+        {
+          "url": "/images/marketImages/our-sample-4.svg",
+          "title": "Modern Study Desk",
+          "alt": "Wooden study desk with built-in shelves and drawers"
+        },
+        {
+          "url": "/images/marketImages/our-sample-6.svg",
+          "title": "Custom Wardrobe",
+          "alt": "Spacious white closet with compartments and drawers"
+        },
+        {
+          "url": "/images/marketImages/our-sample-3.svg",
+          "title": "Interior Wooden Door",
+          "alt": "Simple brown wooden door with vertical grain texture"
+        },
+        {
+          "url": "/images/marketImages/our-sample-4.svg",
+          "title": "Handle Detail",
+          "alt": "Close-up of a stylish circular wooden cabinet handle"
+        },
+        {
+          "url": "/images/marketImages/our-sample-5.svg",
+          "title": "Workstation Setup",
+          "alt": "Compact home office furniture set with open shelving"
+        },
+        {
+          "url": "/images/marketImages/our-sample-6.svg",
+          "title": "Stylish Wardrobe",
+          "alt": "Elegant wardrobe design with a wooden finish and display area"
+        },
+        {
+          "url": "/images/marketImages/our-sample-7.svg",
+          "title": "Decor Shelf",
+          "alt": "Wall shelf with decorative items and books"
+        }
+      ]
+    },
+    "services": {
+      "title": "We Offer",
+      "items": [
+        {
+          "icon": "🛠️",
+          "title": "Installations",
+          "description": "We handle all types of installations quickly and professionally."
+        },
+        {
+          "icon": "🔧",
+          "title": "Repairs",
+          "description": "Fast and reliable repair services to get things running again."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Maintenance",
+          "description": "Regular maintenance to keep your systems in top condition."
+        }
+      ]
+    },
+    "visionSection": {
+      "heading": "What is your vision?",
+      "paragraphs": [
+        "How do you envision your robes? We offer two main options for the fronts: Glass or Solid. While most aluminum robe manufacturers use 2mm thick framing, Adorn stands out by using 2.8mm aluminum framing for a sturdier, more durable feel.",
+        "For solid doors, we provide three types of fronts: Melamine, which is the most affordable option, followed by premium finishes such as real timber veneer and 2-pack painted fronts."
+      ],
+      "buttonText": "Get started",
+      "bottomText": "Want to design on your own?",
+      "bottomLink": {
+        "text": "Click Here",
+        "url": "#"
+      },
+      "images": [
+        "/images/marketImages/vision-1.svg",
+        "/images/marketImages/vision-2.svg",
+        "/images/marketImages/vision-3.svg"
+      ]
+    },
+    "specialtiesSection": {
+      "title": "We Specialize In",
+      "items": [
+        {
+          "title": "Hardwood",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-2.svg"
+        },
+        {
+          "title": "Tiles",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-1.svg"
+        },
+        {
+          "title": "Vinyl",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-6.svg"
+        },
+        {
+          "title": "Carpets",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-5.svg"
+        },
+        {
+          "title": "Cork",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-4.svg"
+        },
+        {
+          "title": "Concrete Floors",
+          "description": "Describe your image here. Use catchy text to tell people the story behind the photo. Go to 'Manage Media' to add your content.",
+          "image": "/images/marketImages/specialize-3.svg"
         }
       ]
     }
