@@ -121,30 +121,15 @@
       "columns": [
         {
           "heading": "Shop",
-          "links": [
-            "Furniture",
-            "Lighting",
-            "Decor",
-            "Rugs"
-          ]
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
         },
         {
           "heading": "Customer Service",
-          "links": [
-            "Contact Us",
-            "FAQ",
-            "Returns",
-            "Shipping"
-          ]
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
         },
         {
           "heading": "About Interior",
-          "links": [
-            "Our Story",
-            "Press",
-            "Brands & Designers",
-            "Careers"
-          ]
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
         }
       ]
     }
@@ -159,8 +144,8 @@
     "newInSection": {
       "title": "NEW IN",
       "paragraphs": [
-        "Discover our latest arrivals that bring style and comfort to your home. From furniture to decor, find the perfect pieces to refresh your space. Discover our latest arrivals that bring style and comfort to your home. From furniture to decor, find the perfect pieces to refresh your space.",
-        "Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+        " We don’t do an ordinary. Our newest arrivals are here to shift the vibe, think bold textures, lighting that speaks, hall pieces that don’t just fill space but define it. These aren’t updates. They’re upgrades.",
+        "Cradles for your balcony, portraits that stop time, plants that feel like sculpture every new piece is made to turn heads and elevate daily living. This is design with presence. Come see what just landed."
       ],
       "images": [
         {
@@ -180,8 +165,7 @@
     "aboutSection": {
       "title": "ABOUT",
       "paragraphs": [
-        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
-        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+        "At SetSpace, we design more than interiors, we design how you live and work. Our mission is simple: turn everyday spaces into inspired environments that reflect your style, needs, and energy. From modular kitchens to curated decor, custom furniture to lighting that sets the tone we bring form, function, and creativity together under one roof. Every project is personal, and every detail matters. Your space tells your story. We’re here to help you write it beautifully. "
       ],
       "image": "/images/aboutPage/about-section.svg"
     },
@@ -190,12 +174,12 @@
       "items": [
         {
           "title": "Space-Planning",
-          "text": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+          "text": "Smart design starts with smart space. At SetSpace, we specialize in optimizing layouts that look good and live better. Whether it’s a cozy apartment or a spacious office, we map out every inch to work harder, feel smoother, and flow naturally. It's not just about fitting furniture, it’s about unlocking potential. Efficient. Thoughtful. Tailored to you. That’s space-planning, done right. ",
           "image": "/images/aboutPage/space-planing.svg"
         },
         {
           "title": "Kids Bed–Makeover",
-          "text": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
+          "text": "Dreams deserve better backdrops. Our kid’s bed-makeover service blends fun, function, and creativity to transform ordinary sleep spaces into playful, personalized zones they’ll love. Whether it's themed beds, built-in storage, or cozy nooks for reading and resting, we design with both imagination and practicality in mind. Safe materials, vibrant styles, and clever use of space are everything tailored for growing minds and big dreams.",
           "image": "/images/aboutPage/kids-bed-make.svg"
         }
       ]
@@ -231,8 +215,8 @@
         }
       ],
       "paragraphs": [
-        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font.",
-        "This is a great space to write a long text about your company and your services. You can use this space to go into more detail about your company. Talk about your team and what services you provide."
+        "At SetSpace, we don’t just design interiors, we shape how people live and work. Specializing in home and office transformations, our team delivers end-to-end interior solutions tailored to fit your space, lifestyle, and goals. ",
+        "From modular kitchens and custom wardrobes to smart space management and full-scale makeovers, we turn ideas into functional, beautiful environments. Our services cover everything from detailed decor (wallpapers, murals, micro cement finishes, and stone cladding) to home and office furniture, flooring, and balcony upgrades. "
       ],
       "button": {
         "label": "View Services",
@@ -244,8 +228,8 @@
     "interiorDesignSection": {
       "title": "INTERIOR DESIGN",
       "paragraphs": [
-        "I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you.",
-        "I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+        "Set-Space has a diverse and evolving portfolio of projects that reflect our passion for thoughtful design and functional spaces. From private residences to real estate collaborations, our work is defined by quality, customization, and attention to detail.",
+        "Each project begins with understanding how a space should feel and function. We work closely with clients to bring ideas to life through smart layouts, material choices, and finishing touches that elevate everyday living. At Set-Space, we don’t follow trends — we design spaces that last, serve, and inspire. Whether it’s a compact home or a large-scale development, our approach stays personal, practical, and creatively driven. Every detail counts, and every space tells a story. "
       ],
       "images": [
         {
@@ -326,12 +310,12 @@
     "artsSection": {
       "contentBlocks": [
         {
-          "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+          "text": "We collaborate with talented artists and curators to integrate bespoke art into our interior designs. From hand-painted murals and contemporary installations to traditional art pieces and custom sculptures, our curated artwork adds emotion, depth, and storytelling to the spaces we create. ",
           "image": "/arts1.svg",
           "reverse": false
         },
         {
-          "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+          "text": "Art breathes life into a space. Our partnerships ensure every corner reflects identity and intention.",
           "image": "/arts2.svg",
           "reverse": true
         }
@@ -356,7 +340,7 @@
       },
       {
         "image": null,
-        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+        "text": "At Set-Space, we collaborate with industry-leading artists, manufacturers, and architects to bring comprehensive and cohesive design solutions to life."
       },
       {
         "image": "/images/collabImages/collab-image-2.svg",
@@ -364,11 +348,11 @@
       },
       {
         "image": null,
-        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+        "text": "Our collaborations with top talents—from art to architecture—help us turn interiors into extraordinary, fully integrated environments."
       },
       {
         "image": null,
-        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+        "text": "Through strategic collaborations in art, décor, modular manufacturing, landscaping, and architecture, we deliver holistic design experiences that go beyond interiors."
       },
       {
         "image": "/images/collabImages/collab-image-3.svg",
@@ -376,7 +360,7 @@
       },
       {
         "image": null,
-        "text": "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font."
+        "text": "We believe the best spaces are created through collaboration—with creatives, makers, and visionaries who share our passion for quality and innovation."
       },
       {
         "image": "/images/collabImages/collab-image-4.svg",
@@ -391,19 +375,19 @@
         {
           "title": "Mechanisms",
           "description": "Explore textures and finishes that suit your interiors...",
-          "image": "/mechanismsimg.svg",
+          "image": "/images/marketImages/mechanismsimg.svg",
           "link": "/mechanism"
         },
         {
           "title": "Decor",
           "description": "Add personality with curated decorative pieces...",
-          "image": "/decorimg.svg",
+          "image": "/images/marketImages/decorimg.svg",
           "link": "/decor"
         },
         {
           "title": "Planting",
           "description": "Bring the outdoors in with indoor plant ideas...",
-          "image": "/plantingimg.svg",
+          "image": "/images/marketImages/plantingimg.svg",
           "link": "/planting"
         }
       ]
@@ -413,38 +397,38 @@
     "hero": {
       "title": "Home-Decos",
       "description": "New Collection of decos for the home is available for purchase.",
-      "image": "/decorhero.svg"
+      "image": "/images/decorImages/decorhero.svg"
     },
     "promotions": {
       "heading": "New & Promotions",
       "items": [
         {
           "title": "Plant for home",
-          "image": "/Promotion1.svg",
+          "image": "/images/decorImages/Promotion1.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/Promotion2.svg",
+          "image": "/images/decorImages/Promotion2.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/Promotion3.svg",
+          "image": "/images/decorImages/Promotion3.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/Promotion4.svg",
+          "image": "/images/decorImages/Promotion4.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/Promotion5.svg",
+          "image": "/images/decorImages/Promotion5.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         }
@@ -454,27 +438,27 @@
       "title": "Our Products",
       "products": [
         {
-          "image": "/ourproduct1.svg",
+          "image": "/images/decorImages/ourproduct1.svg",
           "alt": "Decor 1"
         },
         {
-          "image": "/ourproduct2.svg",
+          "image": "/images/decorImages/ourproduct2.svg",
           "alt": "Decor 2"
         },
         {
-          "image": "/ourproduct3.svg",
+          "image": "/images/decorImages/ourproduct3.svg",
           "alt": "Decor 3"
         },
         {
-          "image": "/ourproduct4.svg",
+          "image": "/images/decorImages/ourproduct4.svg",
           "alt": "Decor 4"
         },
         {
-          "image": "/ourproduct5.svg",
+          "image": "/images/decorImages/ourproduct5.svg",
           "alt": "Decor 5"
         },
         {
-          "image": "/ourproduct6.svg",
+          "image": "/images/decorImages/ourproduct6.svg",
           "alt": "Decor 6"
         }
       ]
@@ -488,38 +472,38 @@
     "hero": {
       "title": "Planting",
       "description": "New Collection of decos for the home is available for purchase",
-      "image": "/planthero.svg"
+      "image": "/images/plantingImages/planthero.svg"
     },
     "promotions": {
       "heading": "New & Promotions",
       "items": [
         {
           "title": "Plant for home",
-          "image": "/plant1.svg",
+          "image": "/images/plantingImages/plant1.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/plant2.svg",
+          "image": "/images/plantingImages/plant2.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/plant3.svg",
+          "image": "/images/plantingImages/plant3.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/plant4.svg",
+          "image": "/images/plantingImages/plant4.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         },
         {
           "title": "Plant for home",
-          "image": "/plant5.svg",
+          "image": "/images/plantingImages/plant5.svg",
           "oldPrice": "$99",
           "newPrice": "$49"
         }
@@ -529,27 +513,27 @@
       "heading": "Our Products",
       "products": [
         {
-          "image": "/plantproduct1.svg",
+          "image": "/images/plantingImages/plantproduct1.svg",
           "alt": "plant 1"
         },
         {
-          "image": "/plantproduct2.svg",
+          "image": "/images/plantingImages/plantproduct2.svg",
           "alt": "plant 2"
         },
         {
-          "image": "/plantproduct3.svg",
+          "image": "/images/plantingImages/plantproduct3.svg",
           "alt": "plant 3"
         },
         {
-          "image": "/plantproduct4.svg",
+          "image": "/images/plantingImages/plantproduct4.svg",
           "alt": "plant 4"
         },
         {
-          "image": "/plantproduct5.svg",
+          "image": "/images/plantingImages/plantproduct5.svg",
           "alt": "plant 5"
         },
         {
-          "image": "/plantproduct6.svg",
+          "image": "/images/plantingImages/plantproduct6.svg",
           "alt": "plant 6"
         }
       ]
@@ -564,7 +548,7 @@
     "content": {
       "heading": "Building Better",
       "paragraph": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
-      "image": "/mechanismhero.svg"
+      "image": "/images/mechanismImages/mechanismhero.svg"
     },
     "designProcessSection": {
       "title": "Our Design Process",
@@ -573,35 +557,35 @@
         "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
       ],
       "images": [
-        "/designprocess1.svg",
-        "/designprocess2.svg",
-        "/designprocess3.svg"
+        "/images/mechanismImages/designprocess1.svg",
+        "/images/mechanismImages/designprocess2.svg",
+        "/images/mechanismImages/designprocess3.svg"
       ]
     },
     "toolsSection": {
       "title": "Tools & Technologies We Use",
       "tools": [
         {
-          "image": "/tool1.svg",
+          "image": "/images/mechanismImages/tool1.svg",
           "label": "CAD Software\n(AutoCAD, SketchUp)"
         },
         {
-          "image": "/tool2.svg",
+          "image": "/images/mechanismImages/tool2.svg",
           "label": "3D Visualization Tools"
         },
         {
-          "image": "/tool3.svg",
+          "image": "/images/mechanismImages/tool3.svg",
           "label": "AR/VR for Client Previews"
         },
         {
-          "image": "/tool4.svg",
+          "image": "/images/mechanismImages/tool4.svg",
           "label": "Moodboard & Style Guide Apps"
         }
       ]
     },
     "testimonialsSection": {
       "title": "Testimonials",
-      "backgroundImage": "/mechtest.svg",
+      "backgroundImage": "/images/mechanismImages/mechtest.svg",
       "testimonials": [
         {
           "quote": "I'm a testimonial. Click to edit me and add text that says something nice about you and your services.",
@@ -620,36 +604,36 @@
   },
   "blogPage": {
     "hero": {
-      "image": "/blogshero.svg",
-      "title": "Welcome to Our Blog",
-      "subtitle": "Insights, ideas, and inspirations\nfrom our creative journey."
+      "image": "/images/blogImages/blogshero.svg",
+      "title": "Beyond the Surface: The Thinking Behind Design",
+      "subtitle": "Our blog dives into the strategy, emotion, and artistry behind modern interiors — from residential to commercial spaces"
     },
     "latestStories": {
       "heading": "LATEST STORIES",
       "stories": [
         {
           "id": 1,
-          "image": "/blogstories1.svg",
+          "image": "/images/blogImages/blogstories1.svg",
           "name": "Anniee",
-          "description": "I'm a paragraph. Click here to add your own text and edit me..."
+          "description": ""
         },
         {
           "id": 2,
-          "image": "/blogstories2.svg",
+          "image": "/images/blogImages/blogstories2.svg",
           "name": "Anniee",
-          "description": "I'm a paragraph. Click here to add your own text and edit me..."
+          "description": ""
         },
         {
           "id": 3,
-          "image": "/blogstories3.svg",
+          "image": "/images/blogImages/blogstories3.svg",
           "name": "Anniee",
-          "description": "I'm a paragraph. Click here to add your own text and edit me..."
+          "description": ""
         },
         {
           "id": 4,
-          "image": "/blogstories4.svg",
+          "image": "/images/blogImages/blogstories4.svg",
           "name": "Anniee",
-          "description": "I'm a paragraph. Click here to add your own text and edit me..."
+          "description": ""
         }
       ]
     }
@@ -763,5 +747,86 @@
         "imageDescription": "A preview of the 3D design result."
       }
     }
+  },
+  "footerPage": {
+    "newsletterHeading": "Sign Up to Our Newsletter",
+    "footerAddress": {
+      "brand": "SetSpace",
+      "address": "Flat E4, Floor 2, CMC Enclave, Kondapur, Hyderabad.",
+      "phone": "+91 89 776 69976"
+    },
+    "copyright": {
+      "year": 2025,
+      "brand": "Set Space Interior",
+      "by": {
+        "name": "Glowtech",
+        "url": "https://www.glowtechsolutions.in/"
+      }
+    },
+    "links": [
+      {
+        "title": "Shop",
+        "items": [
+          {
+            "label": "About Us",
+            "path": "/about-us"
+          },
+          {
+            "label": "Portfolio",
+            "path": "/Portfolio"
+          },
+          {
+            "label": "Collab",
+            "path": "/collab"
+          },
+          {
+            "label": "Market",
+            "path": "/market"
+          },
+          {
+            "label": "Blog",
+            "path": "/blog"
+          },
+          {
+            "label": "Contact Us",
+            "path": "/contact"
+          }
+        ]
+      },
+      {
+        "title": "About Set Space",
+        "items": [
+          {
+            "label": "Space Planning",
+            "path": "/about-us"
+          },
+          {
+            "label": "Kids Bed Market",
+            "path": "/Portfolio"
+          }
+        ]
+      },
+      {
+        "title": "Market Service Set Space",
+        "items": [
+          {
+            "label": "Mechanisms",
+            "path": "/about-us"
+          },
+          {
+            "label": "Decors",
+            "path": "/about-us"
+          },
+          {
+            "label": "Planting",
+            "path": "/about-us"
+          },
+          {
+            "label": "Custom Cabinetry",
+            "path": "/Portfolio"
+          }
+        ]
+      }
+    ]
   }
 }

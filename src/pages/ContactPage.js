@@ -88,7 +88,7 @@ export default function ContactSection() {
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 mb-10">
         <div className="flex justify-center">
           <img
-            src="/contactplant.svg"
+            src="/images/contactImages/contactplant.svg"
             alt="Succulents"
             className="w-64 md:w-80 object-contain"
           />

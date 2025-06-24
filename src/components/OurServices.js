@@ -2,7 +2,7 @@ import React from "react";
 
 const OurServices = ({ services = [] }) => {
     return (
-        <section className="text-white py-6 md:py-10">
+        <section className="text-white py-6 md:py-10 ">
             <div className="max-w-7xl mx-auto">
                 <h2 className="text-center text-2xl font-bold mb-8">OUR SERVICES</h2>
                 <div className="md:space-y-4">
@@ -19,8 +19,8 @@ const OurServices = ({ services = [] }) => {
                                 className="w-[350px] h-[200px] object-cover rounded-md shadow-lg border-4 "
                             />
                             <div className="text-left md:text-left max-w-xl">
-                                <h3 className="text-lg font-semibold mb-2 md:mb-4">{service.title}</h3>
-                                <p className="text-sm text-gray-300">{service.description}</p>
+                                <h3 className="text-lg  mb-2 md:mb-4">{service.title}</h3>
+                                <p className="text-sm font-thin text-gray-300">{service.description}</p>
                             </div>
                         </div>
                     ))}

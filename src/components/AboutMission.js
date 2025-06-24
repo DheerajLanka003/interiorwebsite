@@ -10,7 +10,7 @@ const AboutMission = ({ data }) => {
       <h2 className="text-2xl md:text-3xl font-bold mb-4">{title}</h2>
 
       {/* Subtitle */}
-      <p className="max-w-4xl mx-auto mb-12 text-sm md:text-md">
+      <p className="max-w-4xl mx-auto mb-12 text-md md:text-md">
         {description}
       </p>
 
@@ -32,7 +32,7 @@ const AboutMission = ({ data }) => {
       </div>
 
       {/* Paragraphs */}
-      <div className="max-w-2xl mx-auto text-sm md:text-md space-y-4 mb-10">
+      <div className="max-w-4xl mx-auto text-md md:text-md space-y-4 mb-10">
         {paragraphs.map((para, idx) => (
           <p key={idx} className="leading-relaxed">
             {para}
