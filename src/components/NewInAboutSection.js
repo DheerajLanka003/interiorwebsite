@@ -17,7 +17,7 @@ const NewInAboutSection = ({ newInSection }) => {
               <img
                 src={img.src}
                 alt={`Image ${index + 1}`}
-                className="w-full max-w-[300px] border-8 border-white object-cover"
+                className="w-full max-w-[300px]  object-cover"
               />
             </div>
           ))}
