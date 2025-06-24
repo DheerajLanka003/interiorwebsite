@@ -20,7 +20,7 @@ const Navbar = () => {
       <nav className="bg-black text-white px-6 py-4 fixed top-0 w-full z-50 shadow-lg">
         <div className="max-w-7xl mx-auto flex items-center justify-between md:justify-evenly">
           {/* Left Menu (Desktop) */}
-          <div className="hidden md:flex gap-36 text-sm font-bold">
+          <div className="hidden md:flex gap-24 text-sm font-bold">
             <Dropdown
               label="About"
               to="/about-us"
@@ -35,11 +35,11 @@ const Navbar = () => {
 
           {/* Logo */}
           <div className="flex justify-center">
-            <img src="/logo.png" alt="Logo" className="h-12" />
+            <img src="/logo.svg" alt="Logo" className="h-12" />
           </div>
 
           {/* Right Menu (Desktop) */}
-          <div className="hidden md:flex gap-36 text-sm font-bold">
+          <div className="hidden md:flex gap-24 text-sm font-bold">
             <Dropdown
               label="Market"
               to="/market"
@@ -133,9 +133,14 @@ const Navbar = () => {
 
 // Desktop Dropdown
 const Dropdown = ({ label, to = "#", options }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
-    <div className="group relative cursor-pointer">
-      {/* Trigger NavLink with caret */}
+    <div
+      className="relative cursor-pointer"
+      onMouseEnter={() => setIsOpen(true)}
+      onMouseLeave={() => setIsOpen(false)}
+    >
       <NavLink
         to={to}
         className={({ isActive }) =>
@@ -146,7 +151,9 @@ const Dropdown = ({ label, to = "#", options }) => {
       >
         <span>{label}</span>
         <svg
-          className="w-3 h-3 transform group-hover:rotate-180 transition duration-300 delay-100"
+          className={`w-3 h-3 transform transition duration-300 ${
+            isOpen ? "rotate-180" : ""
+          }`}
           fill="none"
           stroke="currentColor"
           strokeWidth="2"
@@ -160,22 +167,23 @@ const Dropdown = ({ label, to = "#", options }) => {
         </svg>
       </NavLink>
 
-      {/* Dropdown Menu */}
-      <div className="absolute left-0 mt-2 w-40 bg-white text-black rounded shadow-md opacity-0 group-hover:opacity-100 invisible group-hover:visible transition z-50">
-        {options.map((option, index) => (
-          <NavLink
-            key={index}
-            to={option.to}
-            className={({ isActive }) =>
-              `block px-4 py-2 hover:bg-gray-100 ${
-                isActive ? "text-yellow-500 font-medium" : ""
-              }`
-            }
-          >
-            {option.label}
-          </NavLink>
-        ))}
-      </div>
+      {isOpen && (
+        <div className="absolute left-0 mt-1 w-40 bg-white text-black rounded shadow-md z-50">
+          {options.map((option, index) => (
+            <NavLink
+              key={index}
+              to={option.to}
+              className={({ isActive }) =>
+                `block px-4 py-2 hover:bg-gray-100 ${
+                  isActive ? "text-yellow-500 font-medium" : ""
+                }`
+              }
+            >
+              {option.label}
+            </NavLink>
+          ))}
+        </div>
+      )}
     </div>
   );
 };

@@ -14,13 +14,13 @@ const BlogStoryCard = ({ image, name, description }) => {
       <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
       {/* Right-aligned content */}
-      <div className="relative z-10 h-full w-full flex items-end justify-end p-6">
+      <div className="relative z-10 h-full w-full flex items-start justify-end p-6">
         <div className="text-white text-right max-w-[50%]">
           <h3 className="text-base font-semibold mb-1">{name}</h3>
           <p className="text-xs leading-relaxed mb-2">{description}</p>
-          <button className="border border-white px-3 py-1 text-xs hover:bg-white hover:text-black transition">
+          {/* <button className="border border-white px-3 py-1 text-xs hover:bg-white hover:text-black transition">
             More
-          </button>
+          </button> */}
         </div>
       </div>
     </div>

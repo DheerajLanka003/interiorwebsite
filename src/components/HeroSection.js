@@ -14,11 +14,11 @@ const HeroSection = ({ heroSection }) => {
       <img
         src={backgroundImageUrl}
         alt="Luxury real estate property banner"
-        className="object-cover absolute inset-0 w-full h-full"
+        className="object-cover absolute inset-0 w-full h-full "
       />
 
       {/* Mobile Overlay */}
-      <div className="absolute inset-0 bg-black bg-opacity-60 md:bg-transparent" />
+      <div className="absolute inset-0 bg-black bg-opacity-40 " />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center w-full max-w-7xl px-4 text-center">
