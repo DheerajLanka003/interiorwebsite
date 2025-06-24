@@ -26,7 +26,7 @@ const AboutSection = ({ data }) => {
         </div>
 
         {/* Image Section */}
-        <div className="rounded-lg overflow-hidden border border-white max-h-[500px]">
+        <div className=" overflow-hidden max-h-[500px]">
           <img
             src={image}
             alt="Interior"

@@ -39,8 +39,8 @@ const Navbar = () => {
               label="About"
               to="/about-us"
               options={[
-                { label: "Space Planning", to: "/space-planning" },
-                { label: "Kids Bed Market", to: "/kids-bed-market" },
+                { label: "Space Planning", to: "#space-planning" },
+                { label: "Kids Bed Market", to: "#kids-bed–makeover" },
               ]}
               isOpen={openDropdown === "about"}
               toggle={() => toggleDropdown("about")}
@@ -63,8 +63,8 @@ const Navbar = () => {
               label="Market"
               to="/market"
               options={[
-                { label: "Mechanisms", to: "/mechanisms" },
-                { label: "Decors", to: "/decors" },
+                { label: "Mechanisms", to: "/mechanism" },
+                { label: "Decors", to: "/decor" },
                 { label: "Planting", to: "/planting" },
               ]}
               isOpen={openDropdown === "market"}

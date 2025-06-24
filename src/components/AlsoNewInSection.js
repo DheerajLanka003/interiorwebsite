@@ -18,16 +18,20 @@ const AlsoNewInSection = ({ data }) => {
         {/* Cards */}
         {items.map((item, index) => {
           const isImageLeft = index % 2 === 0;
+          const sectionId = item.title.toLowerCase().replace(/\s+/g, "-"); // e.g., "New Feature" → "new-feature"
+
+        
 
           return (
             <div
               key={index}
+              id={sectionId}
               className={`flex flex-col ${
                 isImageLeft ? "md:flex-row" : "md:flex-row-reverse"
               } items-center gap-8 mb-16`}
             >
               {/* Image */}
-              <div className="md:w-1/2 w-full border border-white rounded-lg overflow-hidden">
+              <div className="md:w-1/2 w-full rounded overflow-hidden">
                 <img
                   src={item.image}
                   alt={item.title}
@@ -37,7 +41,9 @@ const AlsoNewInSection = ({ data }) => {
 
               {/* Text */}
               <div className="md:w-1/2 w-full">
-                <h3 className="text-xl md:text-2xl font-semibold mb-4">{item.title}</h3>
+                <h3 className="text-xl md:text-2xl font-semibold mb-4">
+                  {item.title}
+                </h3>
                 <p className="text-gray-300 text-sm md:text-base leading-relaxed">
                   {item.text}
                 </p>
