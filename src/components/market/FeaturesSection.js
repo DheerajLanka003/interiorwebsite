@@ -10,7 +10,7 @@ const FeaturesSection = ({ section }) => {
   return (
     <section className="max-w-7xl mx-auto mt-6 px-4 sm:px-6 lg:px-8 py-16 text-white">
       {introText && (
-        <p className="mb-10 text-center max-w-3xl mx-auto text-base sm:text-lg md:text-xl leading-relaxed px-2">
+        <p className="mb-10 text-center max-w-3xl mx-auto text-base sm:text-lg md:text-[16px] leading-relaxed px-2">
           {introText}
         </p>
       )}
