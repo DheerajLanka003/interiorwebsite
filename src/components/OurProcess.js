@@ -15,21 +15,7 @@ const OurProcess = ({ ourProcess }) => {
         </ul>
       </div>
 
-      {/* Samples Section */}
-      <div>
-        <h3 className="text-xl md:text-2xl font-bold mb-6">Our Samples</h3>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-          {sampleImages.map((sample, index) => (
-            <img
-              key={index}
-              src={sample.url}
-              alt={sample.alt}
-              title={sample.title}
-              className="rounded shadow-md object-cover w-full h-[200px]"
-            />
-          ))}
-        </div>
-      </div>
+      
     </div>
   );
 };
