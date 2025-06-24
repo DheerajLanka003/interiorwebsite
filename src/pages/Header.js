@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 const Navbar = () => {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
@@ -25,8 +25,8 @@ const Navbar = () => {
               label="About"
               to="/about-us"
               options={[
-                { label: "Space Planning", to: "/space-planning" },
-                { label: "Kids Bed Market", to: "/kids-bed-market" },
+                { label: "Space Planning", to: "#space-planning" },
+                { label: "Kids Bed Market", to: "#kids-bed–makeover" },
               ]}
             />
             <CustomNavLink to="/portfolio">Portfolio</CustomNavLink>
@@ -35,7 +35,9 @@ const Navbar = () => {
 
           {/* Logo */}
           <div className="flex justify-center">
-            <img src="/logo.svg" alt="Logo" className="h-12" />
+            <Link to="/">
+              <img src="/logo.svg" alt="Logo" className="h-12" />
+            </Link>
           </div>
 
           {/* Right Menu (Desktop) */}
@@ -44,8 +46,8 @@ const Navbar = () => {
               label="Market"
               to="/market"
               options={[
-                { label: "Mechanisms", to: "/mechanisms" },
-                { label: "Decors", to: "/decors" },
+                { label: "Mechanisms", to: "/mechanism" },
+                { label: "Decors", to: "/decor" },
                 { label: "Planting", to: "/planting" },
               ]}
             />

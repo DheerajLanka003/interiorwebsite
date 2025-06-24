@@ -190,27 +190,27 @@
       "icons": [
         {
           "label": "Sustainable",
-          "icon": "/tote.png",
+          "icon": "/images/aboutPage/tote-bag.svg",
           "alt": "Sustainable"
         },
         {
           "label": "Zero Waste",
-          "icon": "/waste-bin.png",
+          "icon": "/images/aboutPage/waste-bin.svg",
           "alt": "Zero Waste"
         },
         {
           "label": "Vegan",
-          "icon": "/vegan.png",
+          "icon": "/images/aboutPage/vegan.svg",
           "alt": "Vegan"
         },
         {
           "label": "Recycled",
-          "icon": "/recycle.png",
+          "icon": "/images/aboutPage/recycle.svg",
           "alt": "Recycled"
         },
         {
           "label": "Fair Trade",
-          "icon": "/fair.png",
+          "icon": "/images/aboutPage/fair-trade.svg",
           "alt": "Fair Trade"
         }
       ],
@@ -219,7 +219,7 @@
         "From modular kitchens and custom wardrobes to smart space management and full-scale makeovers, we turn ideas into functional, beautiful environments. Our services cover everything from detailed decor (wallpapers, murals, micro cement finishes, and stone cladding) to home and office furniture, flooring, and balcony upgrades. "
       ],
       "button": {
-        "label": "View Services",
+        "label": "Learn More",
         "link": "/portfolio"
       }
     }
