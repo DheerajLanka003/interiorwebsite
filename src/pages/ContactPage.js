@@ -85,7 +85,7 @@ export default function ContactSection() {
       </AnimatePresence>
 
       {/* Header Section */}
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 mb-10">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 mb-4 mt-10">
         <div className="flex justify-center">
           <img
             src="/images/contactImages/contactplant.svg"
@@ -94,29 +94,27 @@ export default function ContactSection() {
           />
         </div>
         <div className="text-center md:text-left">
-          <h2 className="text-sm font-semibold tracking-widest text-gray-700 uppercase">
+          <h2 className="text-2xl font-semibold tracking-widest text-gray-700 uppercase mb-4">
             Get in Touch
           </h2>
-          <h3 className="text-xl font-bold mt-2 mb-2">Send a message</h3>
           <p className="text-sm text-gray-600 max-w-md mx-auto md:mx-0">
-            I’m a paragraph. Click here to add your own text and edit me. It’s easy. Just click
-            “Edit Text” or double click me to add your own content and make changes to the font.
+         At Set-Space, we’re committed to delivering exceptional service, from the first consultation to the final touch of your design. Whether you have a question, need assistance, or want to discuss your upcoming project, our team is here to help. 
           </p>
         </div>
       </div>
 
       {/* Form Section */}
-      <div className="relative max-w-5xl mx-auto bg-gray-50 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
+      <div className="relative max-w-6xl mx-auto bg-gray-50 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
         {/* Left Box */}
         <div className="bg-gray-900 text-white p-8 md:w-1/2">
-          <h2 className="text-xl font-semibold mb-4">Customer Service</h2>
-          <p className="text-sm mb-6">
-            I’m a paragraph. Click here to add your own text and edit me. Just click “Edit Text” or
-            double click to make changes. I'm a great place for you to tell a story and let users
-            know more about you.
-          </p>
-          <p className="text-sm font-medium">Tel: 123‑456‑7890</p>
-          <p className="text-sm font-medium mt-1">Email: info@my‑domain.com</p>
+          
+           <h2 className="text-2xl font-semibold mt-6 mb-4"> Customer Service </h2>
+           <p className="text-sm mb-10 mt-2">
+            For any inquiries, support, or feedback, feel free to reach out to our customer service team. We're here to make your experience with us smooth and enjoyable. 
+           </p>
+          <p className="text-sm font-medium mt-4">Phone: 8977669976 </p>
+          <p className="text-sm font-medium mt-2">Email: setspace.interiordesign@gmail.com </p>
+          <p className="text-sm font-medium mt-2">Operating Hours: Everyday | 9 AM - 8 PM </p>
         </div>
 
         {/* Form */}
