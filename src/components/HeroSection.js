@@ -9,7 +9,7 @@ const HeroSection = ({ heroSection }) => {
   } = heroSection || {};
 
   return (
-    <div className="relative w-full h-screen flex items-center justify-center text-white">
+    <div className="bg-[#061233] relative w-full h-screen flex items-center justify-center text-white">
       {/* Background Image */}
       <img
         src={backgroundImageUrl}
@@ -26,7 +26,7 @@ const HeroSection = ({ heroSection }) => {
           {headlinePrimary}
         </h1>
 
-        <div className="flex flex-col mt-5 text-base text-md md:text-xl font-josefin text-white max-w-3xl">
+        <div className="flex flex-col mt-5 text-md md:text-xl font-josefin text-white max-w-3xl">
           <p>
             {descriptionPrimary}
             <br />

@@ -5,7 +5,7 @@ const BlogStoriesSection = ({ blogStoriesSectionData }) => {
   const { heading, stories } = blogStoriesSectionData;
 
   return (
-    <section className="bg-[#030c26] py-16 px-4 text-center">
+    <section className="bg-[#061233] py-16 px-4 text-center">
       <h2 className="text-white text-2xl font-semibold mb-12">{heading}</h2>
 
       {/* 7xl container & two‑column grid */}

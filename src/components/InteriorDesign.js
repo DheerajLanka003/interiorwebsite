@@ -4,7 +4,7 @@ const InteriorDesign = ({ interiorDesignSection }) => {
     const { title, paragraphs = [], images = [] } = interiorDesignSection || {};
 
     return (
-        <section className="relative bg-[#020B23] text-white py-20 overflow-hidden">
+        <section className="relative bg-[#061233] text-white md:py-24 py-24 overflow-hidden">
             <h2 className="text-center text-3xl md:text-4xl font-bold mb-12 z-10 relative">
                 {title}
             </h2>
@@ -19,7 +19,7 @@ const InteriorDesign = ({ interiorDesignSection }) => {
                 {/* Section 1: Images Left, Text Right */}
                 <div className="flex flex-col md:flex-row justify-between items-start gap-10 mb-16">
                     {/* Images */}
-                    <div className="w-full md:w-auto flex flex-col sm:flex-row gap-8 md:pt-32">
+                    <div className="w-full flex flex-col items-center justify-center md:pt-16 gap-8 md:items-start md:justify-start md:flex-row md:w-auto">
                         {images.slice(0, 2).map((img, index) => (
                             <img
                                 key={index}
@@ -45,7 +45,7 @@ const InteriorDesign = ({ interiorDesignSection }) => {
                     </div>
 
                     {/* Images */}
-                    <div className="w-full md:w-auto flex flex-col sm:flex-row gap-8">
+                    <div className="w-full flex flex-col items-center justify-center gap-8 md:items-start md:justify-start md:flex-row md:w-auto">
                         {images.slice(2, 4).map((img, index) => (
                             <img
                                 key={index + 2}

@@ -1,5 +1,4 @@
 import React from "react";
-import config from "../config/config.json";
 
 const DecorProductsSection = ({decorSection}) => {
   const { title, products } = decorSection;

@@ -4,6 +4,7 @@ const GalleryGrid = ({ galleryData }) => {
   const { title, images = [] } = galleryData || {};
 
   return (
+    <div className="bg-[#061233]">
     <div className="md:pt-6 mb-10">
       <h3 className="text-white text-center text-2xl">{title}</h3>
 
@@ -72,6 +73,7 @@ const GalleryGrid = ({ galleryData }) => {
           ))}
         </div>
       </div>
+    </div>
     </div>
   );
 };

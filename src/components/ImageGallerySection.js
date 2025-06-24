@@ -4,7 +4,7 @@ const ImageGallerySection = ({ heroBanner }) => {
     const images = heroBanner?.[0]?.images || [];
 
     return (
-        <div className="py-16 w-full">
+        <div className="py-16 w-full bg-[#061233]">
             {/* Section Heading */}
             <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-center mb-10 text-white">
                 {/* Optional heading */}

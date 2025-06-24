@@ -2,12 +2,12 @@ import React from 'react';
 
 const CollaborationsSection = ({ collaboration }) => {
     return (
-        <div className="pt-12 text-white px-4 flex flex-col items-center mb-10">
+        <div className="pt-12 text-white px-4 flex flex-col items-center mb-10 bg-[#061233]">
             <h2 className="text-2xl md:text-3xl font-semibold text-center mb-2 md:mb-12 font-josefin">
                 COLLABORATIONS
             </h2>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full">
+            <div className="grid grid-cols-2 md:grid-cols-4 max-w-7xl w-full ">
                 {collaboration.map((item, index) => (
                     <div
                         key={index}
