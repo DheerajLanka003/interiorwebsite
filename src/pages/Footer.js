@@ -1,8 +1,14 @@
 import React, { useState } from "react";
-import { sendSubscribeRequest } from "../utils/api";
 import { toast } from "react-toastify";
 import { Link } from "react-router-dom";
-import  config  from "../config/config.json";
+import {
+  FaFacebookF,
+  FaInstagram,
+  FaLinkedinIn,
+  FaYoutube,
+} from "react-icons/fa";
+import { sendSubscribeRequest } from "../utils/api";
+import config from "../config/config.json";
 
 const Footer = () => {
   const [email, setEmail] = useState("");
@@ -21,23 +27,35 @@ const Footer = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setStatus("loading");
+
     try {
       const response = await sendSubscribeRequest(email);
-      if (response.success) {
-        setStatus("success");
-        setEmail("");
+      console.log("Subscription Response:", response);
+
+      if (response?.success) {
         toast.success(response.message || "Subscribed successfully!");
+        setEmail("");
+        setStatus("success");
       } else {
-        toast.error(response.message || "Subscription failed. Please try again.");
+        const errorMessage =
+          response?.message ||
+          response?.data?.message ||
+          "Subscription failed. Please try again.";
+        toast.error(errorMessage);
+        setStatus("error");
       }
     } catch (error) {
-      setStatus("error");
-      if (error.response?.data?.error === "Email is already subscribed.") {
+      console.error("Subscribe Error:", error);
+      const serverMessage = error?.response?.data?.error || error?.message;
+
+      if (serverMessage === "Email is already subscribed.") {
         toast.error("This email is already subscribed.");
       } else {
-        toast.error("Subscription failed. Try again.");
+        toast.error("Something went wrong. Please try again.");
       }
-      setEmail("");
+
+      setStatus("error");
     }
   };
 
@@ -67,9 +85,6 @@ const Footer = () => {
               >
                 Subscribe
               </button>
-              {status === "success" && (
-                <p className="text-green-400">Subscribed successfully!</p>
-              )}
             </form>
           </div>
 
@@ -91,10 +106,49 @@ const Footer = () => {
         </div>
 
         {/* Address */}
-        <div className="mt-10 text-center md:text-left space-y-1">
-          <p className="text-lg">{brand}</p>
-          <p>{address}</p>
-          <p>{phone}</p>
+        <div className="mt-10 text-center md:text-left space-y-1 flex justify-between items-center flex-col md:flex-row">
+          <div>
+            <p className="text-lg font-semibold">{brand}</p>
+            <p>{address}</p>
+            <p>{phone}</p>
+          </div>
+
+          {/* Social media links */}
+          <div className="flex justify-center md:justify-start space-x-4 mt-4">
+            <a
+              href="https://facebook.com/yourbrand"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white hover:text-blue-600"
+            >
+              <FaFacebookF size={24} />
+            </a>
+            <a
+              href="https://instagram.com/yourbrand"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white hover:text-pink-500"
+            >
+              <FaInstagram size={24} />
+            </a>
+
+            <a
+              href="https://linkedin.com/company/yourbrand"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white hover:text-blue-700"
+            >
+              <FaLinkedinIn size={24} />
+            </a>
+            <a
+              href="https://youtube.com/yourbrand"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white hover:text-red-600"
+            >
+              <FaYoutube size={24} />
+            </a>
+          </div>
         </div>
 
         {/* Footer Bottom */}

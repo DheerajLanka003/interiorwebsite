@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE = "http://localhost:9001"; 
+const API_BASE = "http://localhost:9001";
 
 export const sendContactRequest = async (data) => {
   try {
@@ -16,6 +16,12 @@ export const sendSubscribeRequest = async (email) => {
     const response = await axios.post(`${API_BASE}/subscribe`, { email });
     return response.data;
   } catch (error) {
-    throw error.response?.data || { message: "Subscription failed" };
+    if (error.response && error.response.data) {
+      return error.response.data;
+    }
+    return {
+      success: false,
+      message: "Network or server error. Please try again.",
+    };
   }
 };

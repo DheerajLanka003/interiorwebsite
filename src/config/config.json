@@ -121,30 +121,15 @@
       "columns": [
         {
           "heading": "Shop",
-          "links": [
-            "Furniture",
-            "Lighting",
-            "Decor",
-            "Rugs"
-          ]
+          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
         },
         {
           "heading": "Customer Service",
-          "links": [
-            "Contact Us",
-            "FAQ",
-            "Returns",
-            "Shipping"
-          ]
+          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
         },
         {
           "heading": "About Interior",
-          "links": [
-            "Our Story",
-            "Press",
-            "Brands & Designers",
-            "Careers"
-          ]
+          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
         }
       ]
     }
@@ -490,25 +475,25 @@
         {
           "icon": "🛠️",
           "title": "Installations",
-          "description": "We handle all types of installations quickly and professionally."
+          "description": "From modular kitchens to custom furniture, we handle end-to-end installations with precision and care. Our team ensures every piece fits perfectly and functions flawlessly — so your space comes together seamlessly. "
         },
         {
           "icon": "🔧",
           "title": "Repairs",
-          "description": "Fast and reliable repair services to get things running again."
+          "description": "Things break — we fix them. Whether it’s furniture, fixtures, or fittings, our repair services restore functionality and finish, getting your interiors back in shape without the stress."
         },
         {
           "icon": "⚙️",
           "title": "Maintenance",
-          "description": "Regular maintenance to keep your systems in top condition."
+          "description": "Keep your space looking and working like new. Our maintenance plans cover everything from routine checkups to deep fixes, so your interiors stay fresh, functional, and future-ready."
         }
       ]
     },
     "visionSection": {
       "heading": "What is your vision?",
       "paragraphs": [
-        "How do you envision your robes? We offer two main options for the fronts: Glass or Solid. While most aluminum robe manufacturers use 2mm thick framing, Adorn stands out by using 2.8mm aluminum framing for a sturdier, more durable feel.",
-        "For solid doors, we provide three types of fronts: Melamine, which is the most affordable option, followed by premium finishes such as real timber veneer and 2-pack painted fronts."
+        "At Set-Space, we envision a world where interior design is not just about how a space looks but how it lives, moves, and feels. Our goal is to create environments that are functional, personal, and deeply connected to the people who use them. Whether it's a home, an office, or a single corner, we believe great design should make life easier and more inspiring. ",
+        "We strive to be a trusted name in thoughtful interiors known for quality, customization, and spaces that truly reflect individuality. With every project, we aim to blend creativity with practicality, turning everyday spaces into places that feel truly yours."
       ],
       "buttonText": "Get started",
       "bottomText": "Want to design on your own?",
@@ -628,31 +613,31 @@
         }
       ]
     },
-  "whyWeSection": {
-  "title": "Why We?",
-  "points": [
-    {
-      "heading": "Custom-Crafted Solutions",
-      "description": "Every project is tailored to your lifestyle, space, and vision."
-    },
-    {
-      "heading": "End-to-End Expertise",
-      "description": "From planning to execution, we manage it all, so you don’t have to."
-    },
-    {
-      "heading": "High-Quality Materials",
-      "description": "We use durable, premium finishes that last and impress."
-    },
-    {
-      "heading": "Smart Design Thinking",
-      "description": "We focus on function as much as form, maximizing every inch."
-    },
-    {
-      "heading": "Reliable Timelines",
-      "description": "We respect your time and deliver with professionalism and care."
+    "whyWeSection": {
+      "title": "Why We?",
+      "points": [
+        {
+          "heading": "Custom-Crafted Solutions",
+          "description": "Every project is tailored to your lifestyle, space, and vision."
+        },
+        {
+          "heading": "End-to-End Expertise",
+          "description": "From planning to execution, we manage it all, so you don’t have to."
+        },
+        {
+          "heading": "High-Quality Materials",
+          "description": "We use durable, premium finishes that last and impress."
+        },
+        {
+          "heading": "Smart Design Thinking",
+          "description": "We focus on function as much as form, maximizing every inch."
+        },
+        {
+          "heading": "Reliable Timelines",
+          "description": "We respect your time and deliver with professionalism and care."
+        }
+      ]
     }
-  ]
-}
   },
   "plantingPage": {
     "hero": {
@@ -726,42 +711,42 @@
     },
     "plantwhyWeSection": {
       "title": "Why We?",
-       "points": [
-    {
-      "heading": "Custom-Crafted Solutions",
-      "description": "Every project is tailored to your lifestyle, space, and vision."
-    },
-    {
-      "heading": "End-to-End Expertise",
-      "description": "From planning to execution, we manage it all, so you don’t have to."
-    },
-    {
-      "heading": "High-Quality Materials",
-      "description": "We use durable, premium finishes that last and impress."
-    },
-    {
-      "heading": "Smart Design Thinking",
-      "description": "We focus on function as much as form, maximizing every inch."
-    },
-    {
-      "heading": "Reliable Timelines",
-      "description": "We respect your time and deliver with professionalism and care."
-    }
-  ]
+      "points": [
+        {
+          "heading": "Custom-Crafted Solutions",
+          "description": "Every project is tailored to your lifestyle, space, and vision."
+        },
+        {
+          "heading": "End-to-End Expertise",
+          "description": "From planning to execution, we manage it all, so you don’t have to."
+        },
+        {
+          "heading": "High-Quality Materials",
+          "description": "We use durable, premium finishes that last and impress."
+        },
+        {
+          "heading": "Smart Design Thinking",
+          "description": "We focus on function as much as form, maximizing every inch."
+        },
+        {
+          "heading": "Reliable Timelines",
+          "description": "We respect your time and deliver with professionalism and care."
+        }
+      ]
     }
   },
   "mechanismsPage": {
     "sectionTitle": "MECHANISMS",
     "content": {
-      "heading": "Building Better",
-      "paragraph": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click 'Edit Text' or double click me to add your own content and make changes to the font.",
+      "heading": "Smart Mechanisms for Seamless Living",
+      "paragraph": "Set-Space integrates advanced kitchen and storage mechanisms that enhance comfort, save space, and make daily routines effortless.",
       "image": "/images/mechanismImages/mechanismhero.svg"
     },
     "designProcessSection": {
       "title": "Our Design Process",
       "paragraphs": [
-        "I'm a paragraph. Click here to add your own text and edit me. It's easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I'm a great place for you to tell a story and let your users know a little more about you.",
-        "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. Feel free to drag and drop me anywhere you like on your page. I’m a great place for you to tell a story and let your users know a little more about you."
+        "Our design process begins with a deep understanding of the client’s needs, goals, and target audience. We start by gathering insights through research and collaboration, ensuring every detail aligns with the brand’s vision. This phase includes brainstorming ideas, sketching initial concepts, and creating wireframes to establish the structure and flow. Client feedback is integral at this stage to refine the direction and ensure the design resonates with their expectations. ",
+        "Once the foundation is set, we move into the development of high-fidelity designs, incorporating aesthetics, usability, and functionality. We focus on creating visually appealing layouts, selecting appropriate colors, typography, and imagery that enhance the overall user experience. Throughout the process, iterative reviews and testing are conducted to polish the final product, ensuring it is both engaging and effective. Our goal is to deliver a design solution that not only looks great but also drives results. "
       ],
       "images": [
         "/images/mechanismImages/designprocess1.svg",
@@ -812,8 +797,8 @@
   "blogPage": {
     "hero": {
       "image": "/images/blogImages/blogshero.svg",
-      "title": "Beyond the Surface: The Thinking Behind Design",
-      "subtitle": "Our blog dives into the strategy, emotion, and artistry behind modern interiors — from residential to commercial spaces"
+      "title": "Beyond the Surface",
+      "subtitle": "— from residential to commercial spaces"
     },
     "latestStories": {
       "heading": "LATEST STORIES",
@@ -1005,7 +990,7 @@
         "items": [
           {
             "label": "Space Planning",
-            "path": "/about-us"
+            "path": "/space-planning"
           },
           {
             "label": "Kids Bed Market",
@@ -1018,19 +1003,19 @@
         "items": [
           {
             "label": "Mechanisms",
-            "path": "/about-us"
+            "path": "/mechanism"
           },
           {
             "label": "Decors",
-            "path": "/about-us"
+            "path": "/decor"
           },
           {
             "label": "Planting",
-            "path": "/about-us"
+            "path": "/planting"
           },
           {
             "label": "Custom Cabinetry",
-            "path": "/Portfolio"
+            "path": "/custom-cabinetry"
           }
         ]
       }

@@ -39,9 +39,9 @@ const MarketPage = () => {
     <div className='bg-[#061233]'>
       <FeaturesSection section={featuresSection} />
       <CustomCabinetry customCabinetryData={customCabinetryData} />
-      <OurProcess ourProcess={ourProcess} />
+      {/* <OurProcess ourProcess={ourProcess} /> */}
       <SamplesSection title={samplesSection?.title} images={samplesSection?.images} />
-      <div id="specialties" className="pt-6">
+      <div id="specialties" className="md:pt-6">
         <SpecialtiesSection data={specialtiesSection} />
       </div>
       <MarketServices data={services} />

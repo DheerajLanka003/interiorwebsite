@@ -17,21 +17,21 @@ const SpecialtiesSection = ({ data }) => {
             {items.map((item, idx) => (
               <div
                 key={item.id || idx}
-                className="flex flex-col sm:flex-row items-center sm:items-start gap-4 md:gap-6 transition-transform hover:scale-[1.02] duration-300"
+                className="flex items-center gap-4 md:gap-6 transition-transform hover:scale-[1.02] duration-300"
               >
                 <img
                   src={item.image}
                   alt={item.title || "Item"}
                   loading="lazy"
-                  className="w-34 h-20 md:w-24 md:h-24 lg:w-48 lg:h-48 object-contain"
+                  className="w-20 h-20 md:w-36 md:h-36 lg:w-48 lg:h-48 object-contain"
                 />
-                <div className="text-center sm:text-left pt-6">
+                <div className="text-left">
                   <h3 className="text-base md:text-lg font-semibold text-black mb-1">
                     {item.title || "Untitled"}
                   </h3>
-                  <p className="text-sm md:text-base text-black">
-                    {item.description || "No description available."}
-                  </p>
+                  {/* <p className="text-sm md:text-base text-black">
+          {item.description || "No description available."}
+        </p> */}
                 </div>
               </div>
             ))}

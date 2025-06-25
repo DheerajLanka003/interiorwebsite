@@ -42,8 +42,10 @@ const Navbar = () => {
       <nav className="bg-black text-white px-6 py-4 fixed top-0 w-full z-50 shadow-lg">
         <div className="max-w-7xl mx-auto flex items-center justify-between md:justify-evenly">
           {/* Left - Desktop */}
-          <div className="hidden md:flex gap-24 text-sm font-bold" ref={leftDesktopRef}>
-
+          <div
+            className="hidden md:flex gap-24 text-sm font-bold"
+            ref={leftDesktopRef}
+          >
             <CustomNavLink to="/about-us">About</CustomNavLink>
             <CustomNavLink to="/portfolio">Portfolio</CustomNavLink>
             <CustomNavLink to="/collab">Collab</CustomNavLink>
@@ -57,7 +59,10 @@ const Navbar = () => {
           </div>
 
           {/* Right - Desktop */}
-          <div className="hidden md:flex gap-24 text-sm font-bold" ref={rightDesktopRef}>
+          <div
+            className="hidden md:flex gap-24 text-sm font-bold"
+            ref={rightDesktopRef}
+          >
             <Dropdown
               label="Market"
               to="/market"
@@ -84,8 +89,12 @@ const Navbar = () => {
                 stroke="currentColor"
                 viewBox="0 0 24 24"
               >
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
-                  d="M4 6h16M4 12h16M4 18h16" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
               </svg>
             </button>
           </div>
@@ -94,26 +103,25 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`fixed top-0 right-0 w-1/2 h-full bg-black text-white z-50 transform transition-transform duration-300 ${isMobileOpen ? "translate-x-0" : "translate-x-full"
-          }`}
+        className={`fixed top-0 right-0 w-1/2 h-full bg-black text-white z-50 transform transition-transform duration-300 ${
+          isMobileOpen ? "translate-x-0" : "translate-x-full"
+        }`}
         ref={mobileMenuRef}
       >
         <div className="p-6 pt-20 flex flex-col gap-4 text-lg font-semibold">
-          <button className="self-end mb-4" onClick={closeMenu}>✕</button>
+          <button className="self-end mb-4" onClick={closeMenu}>
+            ✕
+          </button>
 
-          <MobileDropdown
-            label="About"
-            to="/about-us"
-            isOpen={openDropdown === "about"}
-            toggle={() => toggleDropdown("about")}
-            options={[
-              { label: "Space Planning", to: "/space-planning" },
-              { label: "Kids Bed Market", to: "/kids-bed-market" },
-            ]}
-            closeMenu={closeMenu}
-          />
-          <CustomNavLink to="/portfolio" onClick={closeMenu}>Portfolio</CustomNavLink>
-          <CustomNavLink to="/collab" onClick={closeMenu}>Collab</CustomNavLink>
+          <CustomNavLink to="/about-us" onClick={closeMenu}>
+            About
+          </CustomNavLink>
+          <CustomNavLink to="/portfolio" onClick={closeMenu}>
+            Portfolio
+          </CustomNavLink>
+          <CustomNavLink to="/collab" onClick={closeMenu}>
+            Collab
+          </CustomNavLink>
 
           <MobileDropdown
             label="Market"
@@ -124,25 +132,39 @@ const Navbar = () => {
               { label: "Mechanisms", to: "/mechanism" },
               { label: "Decors", to: "/decor" },
               { label: "Planting", to: "/planting" },
-              { label: "Custom Cabinetry", to: "/custom-cabinetry" },
+              { label: "Custom Cabinetry", to: "/market#specialties" },
             ]}
             closeMenu={closeMenu}
           />
-          <CustomNavLink to="/blogs" onClick={closeMenu}>Blogs</CustomNavLink>
-          <CustomNavLink to="/contact" onClick={closeMenu}>Contact</CustomNavLink>
+          <CustomNavLink to="/blogs" onClick={closeMenu}>
+            Blogs
+          </CustomNavLink>
+          <CustomNavLink to="/contact" onClick={closeMenu}>
+            Contact
+          </CustomNavLink>
         </div>
       </div>
     </>
   );
 };
 
-const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown }) => (
+const Dropdown = ({
+  label,
+  to = "#",
+  options,
+  isOpen,
+  toggle,
+  setOpenDropdown,
+}) => (
   <div className="relative cursor-pointer group">
     <div className="flex items-center gap-1">
       <NavLink
         to={to}
         className={({ isActive }) =>
-          `flex items-center gap-1 transition-colors duration-300 ${isActive ? "text-yellow-400 font-semibold" : "text-white hover:text-yellow-300"
+          `flex items-center gap-1 transition-colors duration-300 ${
+            isActive
+              ? "text-yellow-400 font-semibold"
+              : "text-white hover:text-yellow-300"
           }`
         }
         onClick={() => setOpenDropdown(null)}
@@ -159,14 +181,19 @@ const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown })
         className="focus:outline-none"
       >
         <svg
-          className={`w-4 h-4 transition-transform duration-300 stroke-white ${isOpen ? "rotate-180 text-yellow-300" : ""
-            }`}
+          className={`w-4 h-4 transition-transform duration-300 stroke-white ${
+            isOpen ? "rotate-180 text-yellow-300" : ""
+          }`}
           fill="none"
           stroke="currentColor"
           strokeWidth="2"
           viewBox="0 0 24 24"
         >
-          <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="M19 9l-7 7-7-7"
+          />
         </svg>
       </button>
     </div>
@@ -178,9 +205,10 @@ const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown })
             key={index}
             to={option.to}
             className={({ isActive }) =>
-              `block px-5 py-3 text-sm transition duration-200 ${isActive
-                ? "bg-yellow-100 text-yellow-600 font-medium"
-                : "hover:bg-yellow-50 hover:text-yellow-600"
+              `block px-5 py-3 text-sm transition duration-200 ${
+                isActive
+                  ? "bg-yellow-100 text-yellow-600 font-medium"
+                  : "hover:bg-yellow-50 hover:text-yellow-600"
               }`
             }
           >
@@ -195,7 +223,9 @@ const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown })
 const MobileDropdown = ({ label, to, options, isOpen, toggle, closeMenu }) => (
   <div className="w-full">
     <div className="flex items-center justify-between">
-      <NavLink to={to} className="text-lg font-semibold">{label}</NavLink>
+      <NavLink to={to} className="text-lg font-semibold">
+        {label}
+      </NavLink>
       <button onClick={toggle} className="text-2xl font-bold">
         {isOpen ? "−" : "+"}
       </button>
@@ -217,7 +247,7 @@ const CustomNavLink = ({
   children,
   className = "",
   activeClassName = "text-[#E0CD95] font-semibold",
-  onClick = () => { },
+  onClick = () => {},
 }) => (
   <NavLink
     to={to}
