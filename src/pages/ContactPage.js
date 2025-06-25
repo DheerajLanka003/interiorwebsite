@@ -1,14 +1,16 @@
-import React, { useState } from 'react';
-import { validateContactForm } from '../utils/validate';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useState } from "react";
+import { validateContactForm } from "../utils/validate";
+import { motion, AnimatePresence } from "framer-motion";
+import { toast } from "react-toastify";
+import { sendContactRequest } from "../utils/api";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
-    first_name: '',
-    last_name: '',
-    email: '',
-    phone: '',
-    message: '',
+    first_name: "",
+    last_name: "",
+    email: "",
+    phone: "",
+    message: "",
   });
 
   const [errors, setErrors] = useState({});
@@ -19,22 +21,48 @@ export default function ContactSection() {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+
+    // Validate fields
     const validationErrors = validateContactForm(formData);
     setErrors(validationErrors);
 
-    if (Object.keys(validationErrors).length === 0) {
+    if (Object.keys(validationErrors).length > 0) {
+      toast.error("Please fill in all required fields.");
+      setSubmitted(false);
+      return;
+    }
+
+    try {
       setSubmitted(true);
+
+      const response = await sendContactRequest(formData);
+      console.log("Contact Request Response:", response);
+
+      // Show success message
+      toast.success(response?.message || "Message sent successfully!");
+
+      // Reset form
       setFormData({
-        first_name: '',
-        last_name: '',
-        email: '',
-        phone: '',
-        message: '',
+        first_name: "",
+        last_name: "",
+        email: "",
+        phone: "",
+        message: "",
       });
+
+      // Hide submitted flag after delay
       setTimeout(() => setSubmitted(false), 4000);
-    } else {
+    } catch (error) {
+      console.error("Contact Request Error:", error);
+
+      const errorMessage =
+        error?.error ||
+        error?.message ||
+        "Failed to send contact request. Please try again.";
+
+      toast.error(errorMessage);
       setSubmitted(false);
     }
   };
@@ -54,7 +82,7 @@ export default function ContactSection() {
               className="relative w-full h-full"
               initial={{ scale: 1.1 }}
               animate={{ scale: 1 }}
-              transition={{ duration: 0.6, ease: 'easeOut' }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
             >
               <img
                 src="/interior-thankyou.jpg" // Replace with your image
@@ -85,12 +113,12 @@ export default function ContactSection() {
       </AnimatePresence>
 
       {/* Header Section */}
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10 mb-4 mt-10">
-        <div className="flex justify-center">
+      <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-10 ">
+        <div className="flex justify-start">
           <img
             src="/images/contactImages/contactplant.svg"
             alt="Succulents"
-            className="w-64 md:w-80 object-contain"
+            className="w-64  h-96 md:w-full object-contain"
           />
         </div>
         <div className="text-center md:text-left">
@@ -98,7 +126,10 @@ export default function ContactSection() {
             Get in Touch
           </h2>
           <p className="text-sm text-gray-600 max-w-md mx-auto md:mx-0">
-         At Set-Space, we’re committed to delivering exceptional service, from the first consultation to the final touch of your design. Whether you have a question, need assistance, or want to discuss your upcoming project, our team is here to help. 
+            At Set-Space, we’re committed to delivering exceptional service,
+            from the first consultation to the final touch of your design.
+            Whether you have a question, need assistance, or want to discuss
+            your upcoming project, our team is here to help.
           </p>
         </div>
       </div>
@@ -106,15 +137,23 @@ export default function ContactSection() {
       {/* Form Section */}
       <div className="relative max-w-6xl mx-auto bg-gray-50 rounded-lg shadow-lg overflow-hidden flex flex-col md:flex-row">
         {/* Left Box */}
-        <div className="bg-gray-900 text-white p-8 md:w-1/2">
-          
-           <h2 className="text-2xl font-semibold mt-6 mb-4"> Customer Service </h2>
-           <p className="text-sm mb-10 mt-2">
-            For any inquiries, support, or feedback, feel free to reach out to our customer service team. We're here to make your experience with us smooth and enjoyable. 
-           </p>
+        <div className="bg-[#061233] text-white p-8 md:w-1/2">
+          <h2 className="text-2xl font-semibold mt-6 mb-4">
+            {" "}
+            Customer Service{" "}
+          </h2>
+          <p className="text-sm mb-10 mt-2">
+            For any inquiries, support, or feedback, feel free to reach out to
+            our customer service team. We're here to make your experience with
+            us smooth and enjoyable.
+          </p>
           <p className="text-sm font-medium mt-4">Phone: 8977669976 </p>
-          <p className="text-sm font-medium mt-2">Email: setspace.interiordesign@gmail.com </p>
-          <p className="text-sm font-medium mt-2">Operating Hours: Everyday | 9 AM - 8 PM </p>
+          <p className="text-sm font-medium mt-2">
+            Email: setspace.interiordesign@gmail.com{" "}
+          </p>
+          <p className="text-sm font-medium mt-2">
+            Operating Hours: Everyday | 9 AM - 8 PM{" "}
+          </p>
         </div>
 
         {/* Form */}
@@ -129,11 +168,13 @@ export default function ContactSection() {
                   onChange={handleChange}
                   placeholder="First Name*"
                   className={`p-2 border rounded w-full ${
-                    errors.first_name ? 'border-red-500' : ''
+                    errors.first_name ? "border-red-500" : ""
                   }`}
                 />
                 {errors.first_name && (
-                  <p className="text-red-500 text-xs mt-1">{errors.first_name}</p>
+                  <p className="text-red-500 text-xs mt-1">
+                    {errors.first_name}
+                  </p>
                 )}
               </div>
               <div className="flex-1">
@@ -144,11 +185,13 @@ export default function ContactSection() {
                   onChange={handleChange}
                   placeholder="Last Name*"
                   className={`p-2 border rounded w-full ${
-                    errors.last_name ? 'border-red-500' : ''
+                    errors.last_name ? "border-red-500" : ""
                   }`}
                 />
                 {errors.last_name && (
-                  <p className="text-red-500 text-xs mt-1">{errors.last_name}</p>
+                  <p className="text-red-500 text-xs mt-1">
+                    {errors.last_name}
+                  </p>
                 )}
               </div>
             </div>
@@ -162,7 +205,7 @@ export default function ContactSection() {
                   onChange={handleChange}
                   placeholder="E-mail*"
                   className={`p-2 border rounded w-full ${
-                    errors.email ? 'border-red-500' : ''
+                    errors.email ? "border-red-500" : ""
                   }`}
                 />
                 {errors.email && (
@@ -181,13 +224,19 @@ export default function ContactSection() {
                   onKeyDown={(e) => {
                     if (
                       !/[0-9]/.test(e.key) &&
-                      !['Backspace', 'Delete', 'ArrowLeft', 'ArrowRight', 'Tab'].includes(e.key)
+                      ![
+                        "Backspace",
+                        "Delete",
+                        "ArrowLeft",
+                        "ArrowRight",
+                        "Tab",
+                      ].includes(e.key)
                     ) {
                       e.preventDefault();
                     }
                   }}
                   className={`p-2 border rounded w-full ${
-                    errors.phone ? 'border-red-500' : ''
+                    errors.phone ? "border-red-500" : ""
                   }`}
                 />
                 {errors.phone && (
@@ -206,7 +255,7 @@ export default function ContactSection() {
 
             <button
               type="submit"
-              className="bg-gray-900 text-white py-2 px-6 rounded hover:bg-gray-800 transition"
+              className="bg-[#061233] text-white py-2 px-6 rounded transition"
             >
               Submit
             </button>

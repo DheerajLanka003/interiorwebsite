@@ -14,11 +14,7 @@ const AboutHeroSection = ({ heroSection }) => {
           <p className="text-lg md:text-xl leading-relaxed animate-fade-in delay-500 max-w-md">
             {subtitle}
           </p>
-          {buttonText && (
-            <button className="bg-black text-white px-6 py-3 font-medium rounded hover:bg-gray-800 transition">
-              {buttonText}
-            </button>
-          )}
+          
         </div>
       </div>
     </section>
