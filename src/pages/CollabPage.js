@@ -9,7 +9,7 @@ import config from "../config/config.json";
 const CollabPage = () => {
   const {heroBanner, artsSection, collaboration } = config.collabPage
   return (
-    <div>
+    <div className="bg-[#061233]">
       <ImageGallerySection heroBanner={heroBanner} />
       <ArtsSection artsSection={artsSection} />
       <CollaborationsSection collaboration={collaboration} />

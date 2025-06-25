@@ -13,7 +13,7 @@ const HomePage = () => {
     galleryData
   } = config.homePage;
   return (
-    <section className="flex overflow-hidden relative flex-col items-center font-semibold max-md:pb-24">
+    <section className="flex bg-[#061233] overflow-hidden relative flex-col items-center font-semibold max-md:pb-24">
       <HeroSection heroSection={heroSection} />
       <OurServices services={ourServices} />
       <BrandsLandingSection brandData={brandData} />

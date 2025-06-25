@@ -2,8 +2,8 @@ import React from "react";
 
 const MechanismsSection = ({ title, content }) => {
   return (
-    <section className="bg-[#010822] text-white py-24">
-      <div className="text-center text-white text-2xl tracking-[0.3em] uppercase py-6 px-4">
+    <section className="text-white py-10">
+      <div className="text-center text-white text-2xl tracking-[0.3em] uppercase mb-6 mt-28 px-4">
         {title}
       </div>
 
