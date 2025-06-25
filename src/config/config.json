@@ -121,15 +121,30 @@
       "columns": [
         {
           "heading": "Shop",
-          "links": ["Furniture", "Lighting", "Decor", "Rugs"]
+          "links": [
+            "Furniture",
+            "Lighting",
+            "Decor",
+            "Rugs"
+          ]
         },
         {
           "heading": "Customer Service",
-          "links": ["Contact Us", "FAQ", "Returns", "Shipping"]
+          "links": [
+            "Contact Us",
+            "FAQ",
+            "Returns",
+            "Shipping"
+          ]
         },
         {
           "heading": "About Interior",
-          "links": ["Our Story", "Press", "Brands & Designers", "Careers"]
+          "links": [
+            "Our Story",
+            "Press",
+            "Brands & Designers",
+            "Careers"
+          ]
         }
       ]
     }
@@ -419,7 +434,6 @@
           "description": "Your order is flat-packed and delivered to your doorstep, ready for easy assembly or professional installation."
         }
       ],
-
       "sampleImages": [
         {
           "url": "/images/marketImages/our-sample-4.svg",
@@ -546,8 +560,8 @@
   },
   "decorPage": {
     "hero": {
-      "title": "Home-Decos",
-      "description": "New Collection of decos for the home is available for purchase.",
+      "title": "More Than Decor — It’s Expression ",
+      "description": "Whether it’s wallpaper, stone cladding, micro cement, or handcrafted murals, we create moments that make your space memorable.",
       "image": "/images/decorImages/decorhero.svg"
     },
     "promotions": {
@@ -555,31 +569,33 @@
       "items": [
         {
           "title": "Plant for home",
-          "image": "/images/decorImages/Promotion1.svg"
+          "image": "/images/decorImages/Promotion1.svg",
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/decorImages/Promotion2.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/decorImages/Promotion3.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/decorImages/Promotion4.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/decorImages/Promotion5.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         }
       ]
     },
@@ -612,15 +628,36 @@
         }
       ]
     },
-    "whyWeSection": {
-      "title": "Why We?",
-      "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
+  "whyWeSection": {
+  "title": "Why We?",
+  "points": [
+    {
+      "heading": "Custom-Crafted Solutions",
+      "description": "Every project is tailored to your lifestyle, space, and vision."
+    },
+    {
+      "heading": "End-to-End Expertise",
+      "description": "From planning to execution, we manage it all, so you don’t have to."
+    },
+    {
+      "heading": "High-Quality Materials",
+      "description": "We use durable, premium finishes that last and impress."
+    },
+    {
+      "heading": "Smart Design Thinking",
+      "description": "We focus on function as much as form, maximizing every inch."
+    },
+    {
+      "heading": "Reliable Timelines",
+      "description": "We respect your time and deliver with professionalism and care."
     }
+  ]
+}
   },
   "plantingPage": {
     "hero": {
-      "title": "Planting",
-      "description": "New Collection of decos for the home is available for purchase",
+      "title": "Designed Greenery, Styled Spaces",
+      "description": " We blend nature with design through curated plantscapes that feel as good as they look. ",
       "image": "/images/plantingImages/planthero.svg"
     },
     "promotions": {
@@ -629,32 +666,32 @@
         {
           "title": "Plant for home",
           "image": "/images/plantingImages/plant1.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/plantingImages/plant2.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/plantingImages/plant3.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/plantingImages/plant4.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         },
         {
           "title": "Plant for home",
           "image": "/images/plantingImages/plant5.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "oldPrice": "",
+          "newPrice": ""
         }
       ]
     },
@@ -689,7 +726,28 @@
     },
     "plantwhyWeSection": {
       "title": "Why We?",
-      "description": "I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font. I'm a paragraph. Click here to add your own text and edit me. It’s easy. Just click “Edit Text” or double click me to add your own content and make changes to the font."
+       "points": [
+    {
+      "heading": "Custom-Crafted Solutions",
+      "description": "Every project is tailored to your lifestyle, space, and vision."
+    },
+    {
+      "heading": "End-to-End Expertise",
+      "description": "From planning to execution, we manage it all, so you don’t have to."
+    },
+    {
+      "heading": "High-Quality Materials",
+      "description": "We use durable, premium finishes that last and impress."
+    },
+    {
+      "heading": "Smart Design Thinking",
+      "description": "We focus on function as much as form, maximizing every inch."
+    },
+    {
+      "heading": "Reliable Timelines",
+      "description": "We respect your time and deliver with professionalism and care."
+    }
+  ]
     }
   },
   "mechanismsPage": {
@@ -795,7 +853,7 @@
         "name": "Customer Service",
         "content": {
           "heading": "Customer Service",
-          "text": "We're happy to help. Please use this form for any general inquiries. Our customer service team is available Mon – Fri: 10am – 5pm EST (Excluding Holidays)",
+          "text": "At Set-Space, we’re committed to delivering exceptional service, from the first consultation to the final touch of your design. Whether you have a question, need assistance, or want to discuss your upcoming project, our team is here to help. ",
           "contact": {
             "phone": "123-456-7890",
             "email": "email@sample-email.com"

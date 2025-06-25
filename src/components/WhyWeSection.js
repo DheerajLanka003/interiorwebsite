@@ -1,7 +1,7 @@
 import React from "react";
 
 const WhyWeSection = ({ whyWeSection }) => {
-  const { title, description } = whyWeSection || {};
+  const { title, points } = whyWeSection || {};
 
   return (
     <section className="py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">
@@ -14,10 +14,17 @@ const WhyWeSection = ({ whyWeSection }) => {
           <div className="flex-grow h-[1px] bg-gray-400" />
         </div>
 
-        {/* Paragraph Text */}
-        <p className="text-sm sm:text-base leading-relaxed max-w-3xl mx-auto text-gray-200">
-          {description}
-        </p>
+        {/* Points with big dot */}
+        <div className="max-w-3xl space-y-4 text-left text-sm sm:text-base text-gray-200">
+          {points?.map((point, index) => (
+            <div key={index} className="flex items-start gap-2">
+              <div className="text-lg leading-5 text-white bold ">➡</div>
+              <div>
+                <span className="font-semibold text-white">{point.heading}:</span> {point.description}
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );
