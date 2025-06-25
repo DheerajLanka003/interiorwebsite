@@ -4,7 +4,7 @@ const InteriorDesign = ({ interiorDesignSection }) => {
     const { title, paragraphs = [], images = [] } = interiorDesignSection || {};
 
     return (
-        <section className="relative bg-[#061233] text-white md:py-24 py-24 overflow-hidden">
+        <section className="relative  text-white md:py-24 py-24 overflow-hidden">
             <h2 className="text-center text-3xl md:text-4xl font-bold mb-12 z-10 relative">
                 {title}
             </h2>

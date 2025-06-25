@@ -9,7 +9,7 @@ const HeroSection = ({ heroSection }) => {
   } = heroSection || {};
 
   return (
-    <div className="bg-[#061233] relative w-full h-screen flex items-center justify-center text-white">
+    <div className=" relative w-full h-screen flex items-center justify-center text-white">
       {/* Background Image */}
       <img
         src={backgroundImageUrl}

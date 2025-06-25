@@ -4,7 +4,7 @@ const PortfolioGallery = ({ data }) => {
   const { title, designers = [] } = data || {};
 
   return (
-    <div className="max-w-7xl mx-auto px-4 md:py-2 bg-[#061233]">
+    <div className="max-w-7xl mx-auto px-4 md:py-2">
       {/* Section Title */}
       <div className="mb-10 text-center">
         <h2 className="text-4xl sm:text-5xl font-bold uppercase tracking-wider text-white">

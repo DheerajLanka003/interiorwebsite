@@ -4,7 +4,7 @@ const SamplesSection = ({ title, images }) => {
   if (!images || images.length < 7) return null;
  
   return (
-    <section className="bg-[#010822] py-10 px-4 text-white">
+    <section className="py-10 px-4 text-white">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-2xl font-bold mb-8 text-center md:text-left">{title}</h2>
  

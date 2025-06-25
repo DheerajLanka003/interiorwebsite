@@ -4,17 +4,25 @@ import { Link, NavLink } from "react-router-dom";
 const Navbar = () => {
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState(null);
-  const dropdownRef = useRef(null);
+
+  const leftDesktopRef = useRef(null);
+  const rightDesktopRef = useRef(null);
+  const mobileMenuRef = useRef(null);
 
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (
-        dropdownRef.current &&
-        !dropdownRef.current.contains(event.target)
+        leftDesktopRef.current &&
+        !leftDesktopRef.current.contains(event.target) &&
+        rightDesktopRef.current &&
+        !rightDesktopRef.current.contains(event.target) &&
+        mobileMenuRef.current &&
+        !mobileMenuRef.current.contains(event.target)
       ) {
         setOpenDropdown(null);
       }
     };
+
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
@@ -34,18 +42,9 @@ const Navbar = () => {
       <nav className="bg-black text-white px-6 py-4 fixed top-0 w-full z-50 shadow-lg">
         <div className="max-w-7xl mx-auto flex items-center justify-between md:justify-evenly">
           {/* Left - Desktop */}
-          <div className="hidden md:flex gap-24 text-sm font-bold" ref={dropdownRef}>
-            <Dropdown
-              label="About"
-              to="/about-us"
-              options={[
-                { label: "Space Planning", to: "#space-planning" },
-                { label: "Kids Bed Market", to: "#kids-bed–makeover" },
-              ]}
-              isOpen={openDropdown === "about"}
-              toggle={() => toggleDropdown("about")}
-              setOpenDropdown={setOpenDropdown}
-            />
+          <div className="hidden md:flex gap-24 text-sm font-bold" ref={leftDesktopRef}>
+
+            <CustomNavLink to="/about-us">About</CustomNavLink>
             <CustomNavLink to="/portfolio">Portfolio</CustomNavLink>
             <CustomNavLink to="/collab">Collab</CustomNavLink>
           </div>
@@ -58,7 +57,7 @@ const Navbar = () => {
           </div>
 
           {/* Right - Desktop */}
-          <div className="hidden md:flex gap-24 text-sm font-bold" ref={dropdownRef}>
+          <div className="hidden md:flex gap-24 text-sm font-bold" ref={rightDesktopRef}>
             <Dropdown
               label="Market"
               to="/market"
@@ -66,6 +65,7 @@ const Navbar = () => {
                 { label: "Mechanisms", to: "/mechanism" },
                 { label: "Decors", to: "/decor" },
                 { label: "Planting", to: "/planting" },
+                { label: "Custom Cabinetry", to: "/market#specialties" },
               ]}
               isOpen={openDropdown === "market"}
               toggle={() => toggleDropdown("market")}
@@ -96,12 +96,11 @@ const Navbar = () => {
       <div
         className={`fixed top-0 right-0 w-1/2 h-full bg-black text-white z-50 transform transition-transform duration-300 ${isMobileOpen ? "translate-x-0" : "translate-x-full"
           }`}
-        ref={dropdownRef}
+        ref={mobileMenuRef}
       >
-        <div className="p-6 flex flex-col gap-4 text-md">
-          <button className="self-end mb-6" onClick={closeMenu}>✕</button>
+        <div className="p-6 pt-20 flex flex-col gap-4 text-lg font-semibold">
+          <button className="self-end mb-4" onClick={closeMenu}>✕</button>
 
-          <CustomNavLink to="/" onClick={closeMenu}>Home</CustomNavLink>
           <MobileDropdown
             label="About"
             to="/about-us"
@@ -122,9 +121,10 @@ const Navbar = () => {
             isOpen={openDropdown === "market"}
             toggle={() => toggleDropdown("market")}
             options={[
-              { label: "Mechanisms", to: "/mechanisms" },
-              { label: "Decors", to: "/decors" },
+              { label: "Mechanisms", to: "/mechanism" },
+              { label: "Decors", to: "/decor" },
               { label: "Planting", to: "/planting" },
+              { label: "Custom Cabinetry", to: "/custom-cabinetry" },
             ]}
             closeMenu={closeMenu}
           />
@@ -145,12 +145,11 @@ const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown })
           `flex items-center gap-1 transition-colors duration-300 ${isActive ? "text-yellow-400 font-semibold" : "text-white hover:text-yellow-300"
           }`
         }
-        onClick={() => setOpenDropdown(null)} 
+        onClick={() => setOpenDropdown(null)}
       >
         {label}
       </NavLink>
 
-      {/* Arrow toggle */}
       <button
         type="button"
         onClick={(e) => {
@@ -172,7 +171,6 @@ const Dropdown = ({ label, to = "#", options, isOpen, toggle, setOpenDropdown })
       </button>
     </div>
 
-    {/* Dropdown content */}
     {isOpen && (
       <div className="absolute left-0 mt-3 w-52 bg-white text-black rounded-xl shadow-lg z-50 transition-all duration-300">
         {options.map((option, index) => (

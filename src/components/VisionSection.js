@@ -9,7 +9,7 @@ const VisionSection = ({ data }) => {
   } = data || {};
 
   return (
-    <section className="bg-[#020B23] text-white py-10 px-4 sm:px-6 md:px-10 lg:px-16">
+    <section className="text-white py-10 px-4 sm:px-6 md:px-10 lg:px-16">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
         <div>
           <h2 className="text-xl sm:text-2xl font-semibold mb-4">{heading}</h2>

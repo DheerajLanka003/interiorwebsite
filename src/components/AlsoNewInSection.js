@@ -18,10 +18,8 @@ const AlsoNewInSection = ({ data }) => {
         {/* Cards */}
         {items.map((item, index) => {
           const isImageLeft = index % 2 === 0;
-          const sectionId = item.title.toLowerCase().replace(/\s+/g, "-"); // e.g., "New Feature" → "new-feature"
-
-        
-
+          const sectionId = item.title.toLowerCase().replace(/\s+/g, "-");
+          console.log(sectionId,"id ")
           return (
             <div
               key={index}

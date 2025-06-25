@@ -9,12 +9,12 @@ const DecorPage = () => {
   const { hero, promotions, decorSection, whyWeSection } = config?.decorPage || {};
 
   return (
-    <>
+    <div className='bg-[#061233]'>
       <DecorSection hero={hero} />
       <PromotionsSection promotions={promotions} />
       <DecorProductsSection decorSection={decorSection} />
       <WhyWeSection whyWeSection={whyWeSection} />
-    </>
+    </div>
   );
 };
 

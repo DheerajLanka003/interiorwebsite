@@ -8,6 +8,7 @@ import AlsoNewInSection from "../components/AlsoNewInSection";
 
 const AboutPage = () => {
   const {heroSection,newInSection,aboutSection,alsoNewInSection,aboutMissionData} = config?.aboutPage || {};
+  
   return (
     <>
       <AboutHeroSection heroSection={heroSection}/>

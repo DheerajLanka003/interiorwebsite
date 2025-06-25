@@ -5,7 +5,7 @@ const ToolsSection = ({ data }) => {
   const { title, tools } = data;
 
   return (
-    <section className="bg-[#010822] text-white py-12 px-4 md:px-12">
+    <section className="text-white py-12 px-4 md:px-12">
       <div className="max-w-6xl mx-auto text-center">
         {/* Section Title */}
         <h2 className="text-2xl md:text-3xl font-semibold mb-6">{title}</h2>

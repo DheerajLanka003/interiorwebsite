@@ -38,7 +38,7 @@
       "sectionTitle": "Brands & Designers",
       "brands": [
         {
-          "image": "/images/homeImages/brand-logo-1.svg",
+          "image": "/images/homeImages/brand-logo-1.png",
           "alt": "Brand 1"
         },
         {
@@ -555,9 +555,7 @@
       "items": [
         {
           "title": "Plant for home",
-          "image": "/images/decorImages/Promotion1.svg",
-          "oldPrice": "$99",
-          "newPrice": "$49"
+          "image": "/images/decorImages/Promotion1.svg"
         },
         {
           "title": "Plant for home",

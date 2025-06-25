@@ -8,7 +8,7 @@ const MarketServices = ({ data }) => {
   } = data || {};
 
   return (
-    <section className="bg-[#020B23] text-white py-10 px-4">
+    <section className="text-white py-10 px-4">
       <div className='text-2xl text-center mb-6'>{title}</div>
       <div className="max-w-7xl mx-auto">
         {heading && <h2 className="text-lg font-semibold mb-8">{heading}</h2>}

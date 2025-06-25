@@ -4,7 +4,7 @@ const BrandsLandingSection = ({ brandData }) => {
   const { sectionTitle, brands } = brandData || {};
 
   return (
-    <div className="bg-[#061233] text-white py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className=" text-white py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center relative">
         {/* Title */}
         <div className="font-josefin inline-block bg-[#020B23] text-white font-bold uppercase text-3xl px-6 py-3 absolute md:-top-8 -top-12 left-1/2 transform -translate-x-1/2 border border-gray-500 tracking-wide">

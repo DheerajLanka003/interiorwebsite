@@ -7,6 +7,10 @@ import VisionSection from '../components/VisionSection';
 import MarketServices from '../components/MarketServices';
 import SpecialtiesSection from '../components/SpecialtiesSection';
 import SamplesSection from '../components/SamplesSection';
+import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
+
+
 
 const MarketPage = () => {
   const {
@@ -19,15 +23,27 @@ const MarketPage = () => {
     specialtiesSection,
   } = config?.marketPage || {};
 
-  console.log(samplesSection," samplesSection");
+
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const element = document.getElementById(location.hash.substring(1));
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  }, [location]);
 
   return (
-    <div>
+    <div className='bg-[#061233]'>
       <FeaturesSection section={featuresSection} />
       <CustomCabinetry customCabinetryData={customCabinetryData} />
       <OurProcess ourProcess={ourProcess} />
       <SamplesSection title={samplesSection?.title} images={samplesSection?.images} />
-      <SpecialtiesSection data={specialtiesSection} />
+      <div id="specialties" className="pt-6">
+        <SpecialtiesSection data={specialtiesSection} />
+      </div>
       <MarketServices data={services} />
       <VisionSection data={visionSection} />
     </div>

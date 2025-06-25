@@ -5,7 +5,7 @@ const DesignProcessSection = ({data}) => {
   const { title, paragraphs, images } = data;
 
   return (
-    <section className="bg-[#010822] text-white py-12 px-4 md:px-12 overflow-x-hidden">
+    <section className="text-white py-12 px-4 md:px-12 overflow-x-hidden">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row gap-6 items-center md:items-start justify-between">
         {/* Text Section */}
         <div className="md:w-1/2 space-y-4">

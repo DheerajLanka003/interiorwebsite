@@ -1,9 +1,8 @@
 import React from "react";
-import config from "../config/config.json";
 
 const MechanismsSection = ({ title, content }) => {
   return (
-    <section className="bg-[#010822] text-white py-10">
+    <section className="text-white py-10">
       <div className="text-center text-white text-sm tracking-[0.3em] uppercase mb-6 mt-28 px-4">
         {title}
       </div>

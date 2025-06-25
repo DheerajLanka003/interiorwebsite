@@ -4,7 +4,7 @@ const WhyWeSection = ({ whyWeSection }) => {
   const { title, description } = whyWeSection || {};
 
   return (
-    <section className="bg-[#010822] py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">
+    <section className="py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">
       <div className="max-w-7xl mx-auto text-center mt-2">
         {/* Heading with line */}
         <div className="flex items-center justify-center mb-6 mt-4">

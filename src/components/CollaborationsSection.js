@@ -2,7 +2,7 @@ import React from 'react';
 
 const CollaborationsSection = ({ collaboration }) => {
     return (
-        <div className="pt-12 text-white px-4 flex flex-col items-center mb-10 bg-[#061233]">
+        <div className="text-white px-4 flex flex-col items-center py-12">
             <h2 className="text-2xl md:text-3xl font-semibold text-center mb-2 md:mb-12 font-josefin">
                 COLLABORATIONS
             </h2>

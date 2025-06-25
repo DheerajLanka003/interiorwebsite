@@ -4,7 +4,7 @@ const DecorProductsSection = ({decorSection}) => {
   const { title, products } = decorSection;
 
   return (
-    <section className="bg-[#010822] py-12 px-4 sm:px-6 lg:px-8 font-inter">
+    <section className="py-12 px-4 sm:px-6 lg:px-8 font-inter">
       <div className="max-w-7xl mx-auto">
         {/* Section Heading */}
         <div className="flex items-center mb-10">
