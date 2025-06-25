@@ -4,7 +4,6 @@ const VisionSection = ({ data }) => {
   const {
     heading,
     paragraphs = [],
-    buttonText,
     images = [],
   } = data || {};
 
@@ -18,11 +17,7 @@ const VisionSection = ({ data }) => {
               {para}
             </p>
           ))}
-          {buttonText && (
-            <button className="bg-white text-black px-5 py-2 rounded shadow hover:bg-gray-200 transition">
-              {buttonText}
-            </button>
-          )}
+         
         </div>
         <div className="grid grid-cols-2 gap-4 sm:gap-6">
           <div className="flex items-center justify-center">

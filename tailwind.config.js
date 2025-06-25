@@ -20,6 +20,7 @@ module.exports = {
       animation: {
         "slide-in": "slideIn 0.5s ease-out forwards",
         "fade-in": "fadeIn 1s ease-in forwards",
+        fadeIn: "fadeIn 0.6s ease-out forwards",
       },
       keyframes: {
         slideIn: {
