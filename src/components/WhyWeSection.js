@@ -4,11 +4,11 @@ const WhyWeSection = ({ whyWeSection }) => {
   const { title, points } = whyWeSection || {};
 
   return (
-    <section className="bg-[#010822] py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">
-      <div className="max-w-7xl mx-auto mt-2">
-        {/* Left-aligned heading with line */}
-        <div className="flex items-center mb-4 mt-4">
-          <h2 className="text-2xl sm:text-2xl font-semibold tracking-widest uppercase mr-2">
+    <section className="py-12 px-4 sm:px-6 lg:px-8 text-white font-inter">
+      <div className="max-w-7xl mx-auto text-center mt-2">
+        {/* Heading with line */}
+        <div className="flex items-center justify-center mb-6 mt-4">
+          <h2 className="text-xl sm:text-2xl font-semibold tracking-widest uppercase mr-4">
             {title}
           </h2>
           <div className="flex-grow h-[1px] bg-gray-400" />

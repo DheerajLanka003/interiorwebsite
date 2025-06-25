@@ -29,7 +29,7 @@ function App() {
         <Route path="/market" element={<MarketPage />} />
         <Route path="/decor" element={<DecorPage />} />
         <Route path="/planting" element={<PlantingPage />} />
-        <Route path="/mechanism" element={<MechanismsPage />} /> {/* ✅ FIXED */}
+        <Route path="/mechanism" element={<MechanismsPage />} /> 
         <Route path="/collab" element={<CollabPage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="*" element={<NotFound />} />

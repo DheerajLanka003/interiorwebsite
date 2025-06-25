@@ -4,7 +4,7 @@ const PlantingPromotionsSection = ({promotions}) => {
   const { heading, items=[] } = promotions;
 
   return (
-    <section className="bg-[#010822] text-white py-10">
+    <section className="text-white py-10">
       <div className="max-w-7xl mx-auto px-4">
         {/* Heading with line */}
         <div className="flex items-center mb-8">
@@ -24,12 +24,6 @@ const PlantingPromotionsSection = ({promotions}) => {
                 className="w-full h-72 object-cover mb-4 rounded"
               />
               <p className="font-medium">{item.title}</p>
-              <p>
-                <span className="line-through text-gray-400 mr-2">
-                  {item.oldPrice}
-                </span>
-                <span className="text-white font-semibold">{item.newPrice}</span>
-              </p>
             </div>
           ))}
         </div>

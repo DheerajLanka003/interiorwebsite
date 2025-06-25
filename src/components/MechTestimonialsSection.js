@@ -7,7 +7,7 @@ const MechTestimonialsSection = ({data}) => {
 
   return (
     <section
-      className="bg-[#010822] text-white py-12 px-4 md:px-12 bg-cover bg-center"
+      className="text-white py-12 px-4 md:px-12 bg-cover bg-center"
       style={{ backgroundImage: `url(${backgroundImage})` }}
     >
       <div className="max-w-6xl mx-auto text-center">

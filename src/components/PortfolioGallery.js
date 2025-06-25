@@ -4,7 +4,7 @@ const PortfolioGallery = ({ data }) => {
   const { title, designers = [] } = data || {};
 
   return (
-    <div className="max-w-7xl mx-auto px-4 py-12">
+    <div className="max-w-7xl mx-auto px-4 md:py-2">
       {/* Section Title */}
       <div className="mb-10 text-center">
         <h2 className="text-4xl sm:text-5xl font-bold uppercase tracking-wider text-white">
@@ -18,7 +18,6 @@ const PortfolioGallery = ({ data }) => {
           let className =
             'w-full h-[240px] sm:h-[280px] md:h-[320px] lg:h-full ';
 
-          // Responsive layout rules (only affect lg and above)
           switch (index) {
             case 0:
               className += ' lg:col-span-2 lg:row-span-3';

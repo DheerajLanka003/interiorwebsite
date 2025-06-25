@@ -10,10 +10,10 @@ const BlogPage = () => {
   const blogStoriesSectionData = blogData?.latestStories;
 
   return (
-    <>
+  <div className='bg-[#061233]'>
       <BlogHeroSection heroSectionData={heroSectionData} />
       <BlogStoriesSection blogStoriesSectionData={blogStoriesSectionData} />
-    </>
+  </div>
   );
 };
 

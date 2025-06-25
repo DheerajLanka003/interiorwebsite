@@ -42,7 +42,7 @@ const CustomCabinetry = ({ customCabinetryData }) => {
     };
 
     return (
-        <section className="bg-[#020924] text-white md:py-12 px-4 sm:px-6 lg:px-12 relative">
+        <section className="text-white md:py-12 px-4 sm:px-6 lg:px-12 relative">
             <div className="max-w-7xl mx-auto">
                 <p className="text-sm text-white mb-2">{label}</p>
                 <div className="flex flex-wrap items-center w-full mb-6 sm:mb-8">

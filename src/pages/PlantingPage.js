@@ -14,12 +14,12 @@ const PlantingPage = () => {
   } = config?.plantingPage || {};
 
   return (
-    <>
+    <div className="bg-[#061233]">
       <PlantingHeroSection planthero={hero} />
       <PlantingPromotionsSection promotions={promotions} />
       <PlantingProductSection plantingProductSection={plantingProductSection} />
       <WhyWeSection whyWeSection={plantwhyWeSection} />
-    </>
+    </div>
   );
 };
 
