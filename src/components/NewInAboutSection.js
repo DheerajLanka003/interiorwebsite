@@ -3,7 +3,7 @@ import React from "react";
 const NewInAboutSection = ({ newInSection }) => {
   const { title, paragraphs, images } = newInSection || {};
   return (
-    <section className="bg-[#061233] text-white py-20 px-4 md:px-20">
+    <section className="bg-[#061233] text-white py-20 px-4 md:px-20 ">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start">
         {/* Image Grid */}
         <div className="grid grid-cols-2 gap-4 justify-center items-center">
