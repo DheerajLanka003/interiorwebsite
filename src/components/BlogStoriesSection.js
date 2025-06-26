@@ -1,27 +1,26 @@
 import React from "react";
-import BlogStoryCard from "./BlogStoryCard";
+import { motion } from "framer-motion";
 
-const BlogStoriesSection = ({ blogStoriesSectionData }) => {
-  const { heading, stories } = blogStoriesSectionData;
-
+const BlogStoriesSection = () => {
   return (
-    <section className="py-16 px-4 text-center">
-      <h2 className="text-white text-2xl font-semibold mb-12">{heading}</h2>
-
-      {/* 7xl container & two‑column grid */}
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
-        {stories.map((story) => (
-          <BlogStoryCard key={story.id} {...story} />
-        ))}
-      </div>
-
-      {/* “View More” button */}
-      <button className="mt-12 bg-white text-black px-6 py-2 rounded-full font-semibold hover:bg-gray-200 transition">
-        View More
-      </button>
+    <section className="bg-[#061233] py-32 px-6 text-center">
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 1.2, ease: "easeOut" }}
+        className="max-w-2xl mx-auto"
+      >
+        <h2 className="text-white text-4xl font-semibold mb-6 tracking-wide font-Josefin">
+          The Blog Lounge is Under Construction
+        </h2>
+        <p className="text-gray-300 text-lg leading-relaxed">
+          Stay tuned for exclusive tips, space makeovers, and design secrets —
+          <br className="hidden md:block" />
+          straight from our creative desk.
+        </p>
+      </motion.div>
     </section>
   );
 };
 
 export default BlogStoriesSection;
-

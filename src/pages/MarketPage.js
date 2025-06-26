@@ -44,7 +44,7 @@ const MarketPage = () => {
         <SamplesSection title={samplesSection?.title} images={samplesSection?.images} />
       </AnimatedSection>
       <AnimatedSection>
-        <div id="specialties" className="md:pt-12">
+        <div id="specialties" className="md:pt-12 pt-12">
           <SpecialtiesSection data={specialtiesSection} />
         </div>
       </AnimatedSection>
