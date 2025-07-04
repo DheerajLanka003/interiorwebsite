@@ -38,20 +38,19 @@
       "sectionTitle": "Brands & Designers",
       "brands": [
         {
-          "image": "/images/homeImages/brand-logo-1.png",
-          "alt": "Brand 1"
+          "image": "/images/homeImages/brand-logo-1.svg",
+          "alt": "Brand 1",
+          "link" : "https://www.incor.in/"
         },
         {
           "image": "/images/homeImages/brand-logo-2.svg",
-          "alt": "Brand 2"
+          "alt": "Brand 2",
+          "link" : "https://stonelife.in/"
         },
         {
           "image": "/images/homeImages/brand-logo-3.svg",
-          "alt": "Brand 3"
-        },
-        {
-          "image": "/images/homeImages/brand-logo-4.svg",
-          "alt": "Brand 4"
+          "alt": "Brand 3",
+          "link" : "https://www.nfabustone.com/lander"
         }
       ]
     },

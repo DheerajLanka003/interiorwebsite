@@ -4,7 +4,7 @@ const AlsoNewInSection = ({ data }) => {
   const { heading, items } = data;
 
   return (
-    <section className="bg-[#061233] text-white py-16 px-4 md:px-20">
+    <section className="bg-[#061233] text-white py-10 md:py-16 px-4 md:px-20 ">
       <div className="max-w-7xl mx-auto">
         {/* Section Heading */}
         <div className="grid grid-cols-1 md:grid-cols-2 items-center mb-12">
@@ -38,11 +38,11 @@ const AlsoNewInSection = ({ data }) => {
               </div>
 
               {/* Text */}
-              <div className="md:w-1/2 w-full">
+              <div className="md:w-1/2 w-full ">
                 <h3 className="text-xl md:text-2xl font-semibold mb-4">
                   {item.title}
                 </h3>
-                <p className="text-gray-300 text-sm md:text-base leading-relaxed">
+                <p className="text-gray-300 text-sm md:text-base leading-relaxed ">
                   {item.text}
                 </p>
               </div>
