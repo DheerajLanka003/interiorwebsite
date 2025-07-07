@@ -38,7 +38,6 @@ export default function ContactSection() {
       setSubmitted(true);
 
       const response = await sendContactRequest(formData);
-      console.log("Contact Request Response:", response);
 
       // Show success message
       toast.success(response?.message || "Message sent successfully!");
@@ -252,6 +251,9 @@ export default function ContactSection() {
               placeholder="Type Your Message here"
               className="w-full p-2 h-32 border rounded resize-none"
             />
+            {errors.message && (
+              <p className="text-red-500 text-xs mt-1">{errors.message}</p>
+            )}
 
             <button
               type="submit"
