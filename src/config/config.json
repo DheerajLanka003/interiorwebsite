@@ -1,7 +1,7 @@
 {
   "homePage": {
     "heroSection": {
-      "backgroundImageUrl": "/images/homeImages/home-hero.svg",
+      "backgroundImageUrl": "/images/homeImage/home-hero.svg",
       "headlinePrimary": "Style, Function, and Flow — All in One Space",
       "headlineSecondary": "Home Today",
       "descriptionPrimary": " From modular kitchens to stone-clad walls, we design spaces that reflect how you live and work.",
@@ -11,44 +11,44 @@
       {
         "title": "Hall Decoration",
         "description": " Your hall isn’t just a walkway it’s your home’s first impression. We design it to stand out with thoughtful layouts, eye-catching accents, and lighting that sets the mood. From artistic panels and seating nooks to mirror work and unique textures, every detail is chosen to elevate everyday life. Whether bold or understated, your hall becomes a curated space that feels warm, intentional, and exclusively yours.",
-        "image": "/images/homeImages/our-service-1.svg"
+        "image": "/images/homeImage/our-service-1.svg"
       },
       {
         "title": "Portrait",
         "description": "Forget generic wall art; your story deserves the spotlight. We create custom portraits that bring emotion, personality, and depth to your space. Whether it’s a stylized sketch, modern digital art, or a painted statement piece, our portraits do more than decorate they speak. Ideal for hallways, living rooms, or workspaces, each piece is designed to feel personal, meaningful, and timeless. Because walls with soul? They start with the faces of your love.",
-        "image": "/images/homeImages/our-service-2.svg"
+        "image": "/images/homeImage/our-service-2.svg"
       },
       {
         "title": "Balcony Décor",
         "description": "A balcony should feel like a breath of fresh air, not just look like one. We transform dull outdoor corners into personal sanctuaries with smart seating, planters, textiles, and even cozy cradles or swings. Whether you're sipping coffee, journaling, or just soaking up the view, your balcony becomes an extension of your lifestyle. Designed for comfort, mood, and personality, it’s your little getaway, just steps from your living room.",
-        "image": "/images/homeImages/our-service-3.svg"
+        "image": "/images/homeImage/our-service-3.svg"
       },
       {
         "title": "Lighting",
         "description": " Lighting does more than brighten it sets the entire vibe. From soft glows to dramatic highlights, we design lighting that transforms how your space feels after dark. Be it warm balcony lamps, recessed hall lights, or ambient corners inside your home, we match mood with function. Want cozy? Clean? Cinematic? We’ve got you. Our lighting solutions turn ordinary rooms into experiences because how it feels matters as much as how it looks. ",
-        "image": "/images/homeImages/our-service-4.svg"
+        "image": "/images/homeImage/our-service-4.svg"
       },
       {
         "title": "Painting",
         "description": " We don’t just place plants, we curate living designs. From lush corners to vertical gardens, we add greenery that transforms how your space feels and breathes. Think calming, air-purifying, energy-lifting without losing style. Whether indoors or balcony-based, our plant styling brings balance, texture, and life to your interiors. Every leaf is chosen for beauty and vibe. Because when nature is placed right, it changes everything.",
-        "image": "/images/homeImages/our-service-5.svg"
+        "image": "/images/homeImage/our-service-5.svg"
       }
     ],
     "brandData": {
       "sectionTitle": "Brands & Designers",
       "brands": [
         {
-          "image": "/images/homeImages/brand-logo-1.svg",
+          "image": "/images/homeImage/brand-logo-1.svg",
           "alt": "Brand 1",
           "link": "https://www.incor.in/"
         },
         {
-          "image": "/images/homeImages/brand-logo-2.svg",
+          "image": "/images/homeImage/brand-logo-2.svg",
           "alt": "Brand 2",
           "link": "https://stonelife.in/"
         },
         {
-          "image": "/images/homeImages/brand-logo-3.svg",
+          "image": "/images/homeImage/brand-logo-3.svg",
           "alt": "Brand 3",
           "link": "https://www.nfabustone.com/lander"
         }
@@ -58,27 +58,27 @@
       "title": "#ATSETSPACE",
       "images": [
         {
-          "src": "/images/homeImages/atsetspace-1.svg",
+          "src": "/images/homeImage/atsetspace-1.svg",
           "alt": "Left Top Image"
         },
         {
-          "src": "/images/homeImages/atsetspace-3.svg",
+          "src": "/images/homeImage/atsetspace-3.svg",
           "alt": "Large Center Image"
         },
         {
-          "src": "/images/homeImages/atsetspace-4.svg",
+          "src": "/images/homeImage/atsetspace-4.svg",
           "alt": "Right Top Image"
         },
         {
-          "src": "/images/homeImages/atsetspace-2.svg",
+          "src": "/images/homeImage/atsetspace-2.svg",
           "alt": "Left Bottom Image"
         },
         {
-          "src": "/images/homeImages/atsetspace-5.svg",
+          "src": "/images/homeImage/atsetspace-5.svg",
           "alt": "Right Mid Image"
         },
         {
-          "src": "/images/homeImages/atsetspace-6.svg",
+          "src": "/images/homeImage/atsetspace-6.svg",
           "alt": "Right Bottom Image"
         }
       ]
@@ -232,19 +232,19 @@
       ],
       "images": [
         {
-          "src": "/images/portfolioImages/interior-design-3.svg",
+          "src": "/images/portfolioImage/interior-design-3.svg",
           "alt": "Interior 1"
         },
         {
-          "src": "/images/portfolioImages/interior-design-2.svg",
+          "src": "/images/portfolioImage/interior-design-2.svg",
           "alt": "Interior 2"
         },
         {
-          "src": "/images/portfolioImages/interior-design-3.svg",
+          "src": "/images/portfolioImage/interior-design-3.svg",
           "alt": "Interior 3"
         },
         {
-          "src": "/images/portfolioImages/interior-design-4.svg",
+          "src": "/images/portfolioImage/interior-design-4.svg",
           "alt": "Interior 4"
         }
       ]
@@ -254,27 +254,27 @@
       "designers": [
         {
           "alt": "Modern Living Room",
-          "image": "/images/portfolioImages/portfolio-gallery-1.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-1.svg"
         },
         {
           "alt": "Elegant Bedroom",
-          "image": "/images/portfolioImages/portfolio-gallery-2.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-2.svg"
         },
         {
           "alt": "Contemporary Kitchen",
-          "image": "/images/portfolioImages/portfolio-gallery-4.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-4.svg"
         },
         {
           "alt": "Luxury Bathroom",
-          "image": "/images/portfolioImages/portfolio-gallery-5.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-5.svg"
         },
         {
           "alt": "Stylish Office",
-          "image": "/images/portfolioImages/portfolio-gallery-3.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-3.svg"
         },
         {
           "alt": "Minimalist Design",
-          "image": "/images/portfolioImages/portfolio-gallery-6.svg"
+          "image": "/images/portfolioImage/portfolio-gallery-6.svg"
         }
       ]
     }
@@ -284,23 +284,23 @@
       {
         "images": [
           {
-            "src": "/images/collabImages/gallery1.svg",
+            "src": "/images/collabImage/gallery1.svg",
             "alt": "Image 1"
           },
           {
-            "src": "/images/collabImages/gallery2.svg",
+            "src": "/images/collabImage/gallery2.svg",
             "alt": "Image 2",
             "background": "#531818",
             "title": "Recent Work, A gentleman's retreat"
           },
           {
-            "src": "/images/collabImages/gallery3.svg",
+            "src": "/images/collabImage/gallery3.svg",
             "alt": "Image 3",
             "background": "#030303",
             "title": "Recent Work, A gentleman's retreat"
           },
           {
-            "src": "/images/collabImages/gallery4.svg",
+            "src": "/images/collabImage/gallery4.svg",
             "alt": "Image 4"
           }
         ]
@@ -321,20 +321,20 @@
       ],
       "gallery": {
         "images": [
-          "/images/collabImages/artsright1.svg",
-          "/images/collabImages/artsright2.svg",
-          "/images/collabImages/artsright3.svg",
-          "/images/collabImages/artsright4.svg",
-          "/images/collabImages/artsleft1.svg",
-          "/images/collabImages/artsleft2.svg",
-          "/images/collabImages/artsleft3.svg",
-          "/images/collabImages/artsleft4.svg"
+          "/images/collabImage/artsright1.svg",
+          "/images/collabImage/artsright2.svg",
+          "/images/collabImage/artsright3.svg",
+          "/images/collabImage/artsright4.svg",
+          "/images/collabImage/artsleft1.svg",
+          "/images/collabImage/artsleft2.svg",
+          "/images/collabImage/artsleft3.svg",
+          "/images/collabImage/artsleft4.svg"
         ]
       }
     },
     "collaboration": [
       {
-        "image": "/images/collabImages/collab-image-1.svg",
+        "image": "/images/collabImage/collab-image-1.svg",
         "text": null
       },
       {
@@ -342,7 +342,7 @@
         "text": "At Set-Space, we collaborate with industry-leading artists, manufacturers, and architects to bring comprehensive and cohesive design solutions to life."
       },
       {
-        "image": "/images/collabImages/collab-image-2.svg",
+        "image": "/images/collabImage/collab-image-2.svg",
         "text": null
       },
       {
@@ -354,7 +354,7 @@
         "text": "Through strategic collaborations in art, décor, modular manufacturing, landscaping, and architecture, we deliver holistic design experiences that go beyond interiors."
       },
       {
-        "image": "/images/collabImages/collab-image-3.svg",
+        "image": "/images/collabImage/collab-image-3.svg",
         "text": null
       },
       {
@@ -362,7 +362,7 @@
         "text": "We believe the best spaces are created through collaboration—with creatives, makers, and visionaries who share our passion for quality and innovation."
       },
       {
-        "image": "/images/collabImages/collab-image-4.svg",
+        "image": "/images/collabImage/collab-image-4.svg",
         "text": null
       }
     ]
@@ -696,7 +696,7 @@
         },
         {
           "image": "/images/plantingImages/plantproduct4.svg",
-          "alt": "plant 4"
+          "alt": "plant 4 image."
         },
         {
           "image": "/images/plantingImages/plantproduct5.svg",
