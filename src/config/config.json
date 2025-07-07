@@ -40,17 +40,17 @@
         {
           "image": "/images/homeImages/brand-logo-1.svg",
           "alt": "Brand 1",
-          "link" : "https://www.incor.in/"
+          "link": "https://www.incor.in/"
         },
         {
           "image": "/images/homeImages/brand-logo-2.svg",
           "alt": "Brand 2",
-          "link" : "https://stonelife.in/"
+          "link": "https://stonelife.in/"
         },
         {
           "image": "/images/homeImages/brand-logo-3.svg",
           "alt": "Brand 3",
-          "link" : "https://www.nfabustone.com/lander"
+          "link": "https://www.nfabustone.com/lander"
         }
       ]
     },
@@ -959,6 +959,10 @@
         "title": "Shop",
         "items": [
           {
+            "label": "Home",
+            "path": "/"
+          },
+          {
             "label": "About Us",
             "path": "/about-us"
           },
@@ -976,7 +980,7 @@
           },
           {
             "label": "Blog",
-            "path": "/blog"
+            "path": "/blogs"
           },
           {
             "label": "Contact Us",
@@ -989,7 +993,7 @@
         "items": [
           {
             "label": "Space Planning",
-            "path": "/space-planning"
+            "path": "/Portfolio"
           },
           {
             "label": "Kids Bed Market",
@@ -1014,7 +1018,7 @@
           },
           {
             "label": "Custom Cabinetry",
-            "path": "/custom-cabinetry"
+            "path": "/market#specialties"
           }
         ]
       }

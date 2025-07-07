@@ -4,16 +4,15 @@ import { Link } from "react-router-dom";
 import {
   FaFacebookF,
   FaInstagram,
-  FaLinkedinIn,
   FaYoutube,
 } from "react-icons/fa";
 import { sendSubscribeRequest } from "../utils/api";
 import config from "../config/config.json";
-
+ 
 const Footer = () => {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState(null);
-
+ 
   const {
     newsletterHeading,
     footerAddress: { brand, address, phone },
@@ -24,15 +23,15 @@ const Footer = () => {
     },
     links,
   } = config?.footerPage;
-
+ 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus("loading");
-
+ 
     try {
       const response = await sendSubscribeRequest(email);
       console.log("Subscription Response:", response);
-
+ 
       if (response?.success) {
         toast.success(response.message || "Subscribed successfully!");
         setEmail("");
@@ -48,17 +47,17 @@ const Footer = () => {
     } catch (error) {
       console.error("Subscribe Error:", error);
       const serverMessage = error?.response?.data?.error || error?.message;
-
+ 
       if (serverMessage === "Email is already subscribed.") {
         toast.error("This email is already subscribed.");
       } else {
         toast.error("Something went wrong. Please try again.");
       }
-
+ 
       setStatus("error");
     }
   };
-
+ 
   return (
     <footer className="text-white py-6 px-4 bg-[#061233] border-t-2 border-white">
       <div className="max-w-7xl mx-auto">
@@ -87,7 +86,7 @@ const Footer = () => {
               </button>
             </form>
           </div>
-
+ 
           {/* Links */}
           <div className="md:col-span-3 grid gap-8 sm:grid-cols-2 md:grid-cols-3 md:ml-10">
             {links.map(({ title, items }, idx) => (
@@ -104,7 +103,7 @@ const Footer = () => {
             ))}
           </div>
         </div>
-
+ 
         {/* Address */}
         <div className="mt-10 text-center md:text-left space-y-1 flex justify-between items-center flex-col md:flex-row">
           <div>
@@ -112,11 +111,11 @@ const Footer = () => {
             <p>{address}</p>
             <p>{phone}</p>
           </div>
-
+ 
           {/* Social media links */}
-          <div className="flex justify-center md:justify-start space-x-4 mt-4">
+          <div className="flex justify-center md:justify-start space-x-6 mt-8">
             <a
-              href="https://facebook.com/yourbrand"
+              href="https://www.facebook.com/people/SetSpace-Interiors/61575707416663/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white hover:text-blue-600"
@@ -124,33 +123,26 @@ const Footer = () => {
               <FaFacebookF size={24} />
             </a>
             <a
-              href="https://instagram.com/yourbrand"
+              href="http://instagram.com/setspace_in/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw#"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-pink-500"
+              className="text-white hover:text-pink-600"
             >
               <FaInstagram size={24} />
             </a>
-
+ 
+         
             <a
-              href="https://linkedin.com/company/yourbrand"
+              href="https://www.youtube.com/@setspace_in"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-white hover:text-blue-700"
-            >
-              <FaLinkedinIn size={24} />
-            </a>
-            <a
-              href="https://youtube.com/yourbrand"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white hover:text-red-600"
+              className="text-white hover:text-red-500"
             >
               <FaYoutube size={24} />
             </a>
           </div>
         </div>
-
+ 
         {/* Footer Bottom */}
         <div className="text-center text-md pt-6 border-t-2 border-white mt-6">
           © {year} <span className="font-semibold">{copyrightBrand}</span>. All
@@ -168,5 +160,5 @@ const Footer = () => {
     </footer>
   );
 };
-
+ 
 export default Footer;
