@@ -5,7 +5,7 @@ const fadeInUp = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" },
+    transition: { duration: 0.4, ease: "easeOut" },
   },
 };
 
@@ -13,7 +13,7 @@ const AnimatedSection = ({ children, className = "" }) => (
   <motion.div
     initial="hidden"
     whileInView="visible"
-    viewport={{ once: true, amount: 0.5 }}
+    viewport={{ once: true, amount: 0.2 }}
     variants={fadeInUp}
     className={className}
   >

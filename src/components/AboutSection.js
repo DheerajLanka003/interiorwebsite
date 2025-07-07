@@ -4,7 +4,7 @@ const AboutSection = ({ data }) => {
   const { title, paragraphs, image } = data;
 
   return (
-    <section className="bg-[#061233] text-white py-16 px-4 md:px-20">
+    <section className="bg-[#061233] text-white py-6 md:py-16 px-4 md:px-20">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start">
         {/* Text Section */}
         <div>

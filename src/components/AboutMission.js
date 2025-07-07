@@ -5,7 +5,7 @@ const AboutMission = ({ data }) => {
   const { title, description, icons, paragraphs, button } = data;
 
   return (
-    <section className="bg-[#061233] text-white py-16 px-4 text-center">
+    <section className="bg-[#061233] text-white py-4 md:py-16 px-4 text-center">
       {/* Title */}
       <h2 className="text-2xl md:text-3xl font-bold mb-4">{title}</h2>
 
