@@ -33,6 +33,16 @@ export const validateContactForm = (formData) => {
     errors.phone = "Enter a valid 10-digit Indian mobile number.";
   }
 
+    // Message
+   const message = formData.message?.trim() || "";
+  if (!message) {
+    errors.message = "Message is required.";
+  } else if (message.length < 5) {
+    errors.message = "Message must be at least 5 characters.";
+  } else if (message.length > 1000) {
+    errors.message = "Message can't exceed 1000 characters.";
+  }
+
   return errors;
 };
 

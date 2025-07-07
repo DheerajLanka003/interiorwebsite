@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE = "http://localhost:9001";
+const API_BASE = "https://setspacebackend.in-sciencelabs.com";
 
 export const sendContactRequest = async (data) => {
   try {
